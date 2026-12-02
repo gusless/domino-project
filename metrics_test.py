@@ -1,60 +1,137 @@
+import random
 import time
 from domino.game import Game
 from agents.random_agent import RandomAgent
 from agents.greedy_agent import GreedyAgent
+from agents.minimax_agent import MinimaxAgent
+from agents.monte_carlo_agent import MonteCarloAgent
 
-def executar_torneio_silencioso(rodadas=1000):
-    print(f"Iniciando simulação de {rodadas} rodadas...")
-    print("Aleatório (Jogador 1) vs Guloso (Jogador 2) vs Aleatório (Jogador 3) vs Guloso (Jogador 4)\n")
-    
-    vitorias = {"P1 (Aleatório)": 0, "P2 (Guloso)": 0, "P3 (Aleatório)": 0, "P4 (Guloso)": 0, "Empate": 0}
-    tempos_por_rodada = []
-    
-    agentes_config = [
-        RandomAgent(), # P1
-        GreedyAgent(), # P2
-        RandomAgent(), # P3
-        GreedyAgent()  # P4
-    ]
+
+def _criar_pool():
+    return {
+        "Aleatório": lambda: RandomAgent(),
+        "Guloso": lambda: GreedyAgent(),
+        "Minimax": lambda: MinimaxAgent(),
+        "Monte Carlo": lambda: MonteCarloAgent(simulations=20),
+    }
+
+
+def _imprimir_relatorio(titulo, nomes, vitorias, participacoes, tempos_jogada, empates, rodadas, tempos_rodada):
+    tempo_medio_rodada = sum(tempos_rodada) / len(tempos_rodada)
+    print("-" * 64)
+    print(titulo)
+    print("-" * 64)
+    for nome in nomes:
+        ap = participacoes[nome]
+        vit = vitorias[nome]
+        taxa = (vit / ap) * 100 if ap > 0 else 0.0
+        ms = (sum(tempos_jogada[nome]) / len(tempos_jogada[nome])) * 1000 if tempos_jogada[nome] else 0.0
+        print(f"{nome:13} | Vitórias: {vit:3}/{ap:3} ({taxa:5.2f}%) | Tempo/jogada: {ms:7.3f} ms")
+    print("-" * 64)
+    print(f"Partidas Trancadas s/ Vencedor Único: {(empates / rodadas) * 100:.2f}%")
+    print(f"Tempo médio por partida completa:     {tempo_medio_rodada:.4f} segundos\n")
+
+
+def executar_torneio_fixo(rodadas=100):
+    print(f"\n[1/2] Rodando {rodadas} partidas com ASSENTOS FIXOS (1 de cada na mesa)...")
+    nomes_mesa = ["Aleatório", "Guloso", "Minimax", "Monte Carlo"]
+    pool = _criar_pool()
+
+    vitorias = {nome: 0 for nome in nomes_mesa}
+    tempos_jogada = {nome: [] for nome in nomes_mesa}
+    empates = 0
+    tempos_rodada = []
 
     for _ in range(rodadas):
+        agentes_config = [pool[nome]() for nome in nomes_mesa]
         jogo = Game()
-
         jogo.start_round(n_players=4, tile_count=7, has_stock=True, pull_one=False)
-        
-        inicio_rodada = time.time()
 
+        inicio = time.perf_counter()
         while not jogo.round_over:
-            jogador_atual_idx = jogo.current_player_index
-            agente = agentes_config[jogador_atual_idx]
+            idx = jogo.current_player_index
+            nome_atual = nomes_mesa[idx]
 
-            acao = agente.choose_action(jogo)
+            t0 = time.perf_counter()
+            acao = agentes_config[idx].choose_action(jogo)
+            t1 = time.perf_counter()
 
+            tempos_jogada[nome_atual].append(t1 - t0)
             jogo.apply_action(acao)
-            
-        fim_rodada = time.time()
-        tempos_por_rodada.append(fim_rodada - inicio_rodada)
+
+        tempos_rodada.append(time.perf_counter() - inicio)
 
         if jogo.winner:
-            nome = f"P{jogo.players.index(jogo.winner) + 1}"
-            if nome in ["P1", "P3"]:
-                vitorias[f"{nome} (Aleatório)"] += 1
-            else:
-                vitorias[f"{nome} (Guloso)"] += 1
+            vencedor_idx = jogo.players.index(jogo.winner)
+            vitorias[nomes_mesa[vencedor_idx]] += 1
         else:
-            vitorias["Empate"] += 1
+            empates += 1
 
-    total_aleatorio = vitorias["P1 (Aleatório)"] + vitorias["P3 (Aleatório)"]
-    total_guloso = vitorias["P2 (Guloso)"] + vitorias["P4 (Guloso)"]
-    tempo_medio = sum(tempos_por_rodada) / len(tempos_por_rodada)
-    
-    print("-" * 40)
-    print("MÉTRICAS DE PERFORMANCE DO PROJETO")
-    print("-" * 40)
-    print(f"Taxa de Vitória - Equipe Aleatória (P1, P3): {(total_aleatorio/rodadas)*100:.2f}%")
-    print(f"Taxa de Vitória - Equipe Gulosa    (P2, P4): {(total_guloso/rodadas)*100:.2f}%")
-    print(f"Partidas Trancadas s/ Vencedor Único:        {(vitorias['Empate']/rodadas)*100:.2f}%")
-    print(f"Tempo médio por partida completa:            {tempo_medio:.6f} segundos")
+    _imprimir_relatorio(
+        "MÉTRICAS - ASSENTOS FIXOS",
+        nomes_mesa,
+        vitorias,
+        {n: rodadas for n in nomes_mesa},
+        tempos_jogada,
+        empates,
+        rodadas,
+        tempos_rodada,
+    )
+
+
+def executar_torneio_aleatorio(rodadas=200):
+    print(f"[2/2] Rodando {rodadas} partidas com MESAS ALEATÓRIAS (com reposição)...")
+    pool = _criar_pool()
+    nomes = list(pool.keys())
+
+    vitorias = {nome: 0 for nome in nomes}
+    participacoes = {nome: 0 for nome in nomes}
+    tempos_jogada = {nome: [] for nome in nomes}
+    empates = 0
+    tempos_rodada = []
+
+    for _ in range(rodadas):
+        nomes_mesa = random.choices(nomes, k=4)
+        agentes_config = [pool[nome]() for nome in nomes_mesa]
+
+        for nome in nomes_mesa:
+            participacoes[nome] += 1
+
+        jogo = Game()
+        jogo.start_round(n_players=4, tile_count=7, has_stock=True, pull_one=False)
+
+        inicio = time.perf_counter()
+        while not jogo.round_over:
+            idx = jogo.current_player_index
+            nome_atual = nomes_mesa[idx]
+
+            t0 = time.perf_counter()
+            acao = agentes_config[idx].choose_action(jogo)
+            t1 = time.perf_counter()
+
+            tempos_jogada[nome_atual].append(t1 - t0)
+            jogo.apply_action(acao)
+
+        tempos_rodada.append(time.perf_counter() - inicio)
+
+        if jogo.winner:
+            vencedor_idx = jogo.players.index(jogo.winner)
+            vitorias[nomes_mesa[vencedor_idx]] += 1
+        else:
+            empates += 1
+
+    _imprimir_relatorio(
+        "MÉTRICAS - MESAS ALEATÓRIAS (COM REPOSIÇÃO)",
+        nomes,
+        vitorias,
+        participacoes,
+        tempos_jogada,
+        empates,
+        rodadas,
+        tempos_rodada,
+    )
+
 
 if __name__ == "__main__":
-    executar_torneio_silencioso(1000)
+    executar_torneio_fixo(100)
+    executar_torneio_aleatorio(200)
