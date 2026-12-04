@@ -1,0 +1,126 @@
+{
+  "assentos_fixos": {
+    "titulo": "MÉTRICAS - ASSENTOS FIXOS",
+    "rodadas": 100,
+    "empates": 1,
+    "taxa_empate_pct": 1.0,
+    "turnos_medios_partida": 26.09,
+    "tempo_medio_partida_s": 0.2657,
+    "agentes": {
+      "Aleatório": {
+        "vitorias": 18,
+        "participacoes": 100,
+        "taxa_vitoria_pct": 18.0,
+        "tempo_medio_ms": 0.0056,
+        "tempo_desvio_ms": 0.0028,
+        "nos_expandidos_medio": 1.93,
+        "nos_expandidos_total": 1263,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 0,
+        "pontos_finais_mao_medio": 9.39
+      },
+      "Guloso": {
+        "vitorias": 28,
+        "participacoes": 100,
+        "taxa_vitoria_pct": 28.0,
+        "tempo_medio_ms": 0.0142,
+        "tempo_desvio_ms": 0.0068,
+        "nos_expandidos_medio": 2.07,
+        "nos_expandidos_total": 1359,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 0,
+        "pontos_finais_mao_medio": 6.34
+      },
+      "Minimax": {
+        "vitorias": 27,
+        "participacoes": 100,
+        "taxa_vitoria_pct": 27.0,
+        "tempo_medio_ms": 31.515,
+        "tempo_desvio_ms": 38.3288,
+        "nos_expandidos_medio": 120.19,
+        "nos_expandidos_total": 78242,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 3.94,
+        "pontos_finais_mao_medio": 6.08
+      },
+      "Monte Carlo": {
+        "vitorias": 26,
+        "participacoes": 100,
+        "taxa_vitoria_pct": 26.0,
+        "tempo_medio_ms": 9.209,
+        "tempo_desvio_ms": 11.1479,
+        "nos_expandidos_medio": 734.94,
+        "nos_expandidos_total": 477713,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 44.95,
+        "pontos_finais_mao_medio": 7.87
+      }
+    }
+  },
+  "mesas_aleatorias": {
+    "titulo": "MÉTRICAS - MESAS ALEATÓRIAS (COM REPOSIÇÃO)",
+    "rodadas": 200,
+    "empates": 4,
+    "taxa_empate_pct": 2.0,
+    "turnos_medios_partida": 25.38,
+    "tempo_medio_partida_s": 0.2609,
+    "agentes": {
+      "Aleatório": {
+        "vitorias": 33,
+        "participacoes": 207,
+        "taxa_vitoria_pct": 15.942,
+        "tempo_medio_ms": 0.0051,
+        "tempo_desvio_ms": 0.0026,
+        "nos_expandidos_medio": 1.95,
+        "nos_expandidos_total": 2570,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 0,
+        "pontos_finais_mao_medio": 9.54
+      },
+      "Guloso": {
+        "vitorias": 53,
+        "participacoes": 213,
+        "taxa_vitoria_pct": 24.883,
+        "tempo_medio_ms": 0.0142,
+        "tempo_desvio_ms": 0.0089,
+        "nos_expandidos_medio": 2.05,
+        "nos_expandidos_total": 2759,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 0,
+        "pontos_finais_mao_medio": 6.81
+      },
+      "Minimax": {
+        "vitorias": 53,
+        "participacoes": 196,
+        "taxa_vitoria_pct": 27.041,
+        "tempo_medio_ms": 32.6213,
+        "tempo_desvio_ms": 40.3221,
+        "nos_expandidos_medio": 118.77,
+        "nos_expandidos_total": 146443,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 3.84,
+        "pontos_finais_mao_medio": 7.62
+      },
+      "Monte Carlo": {
+        "vitorias": 57,
+        "participacoes": 184,
+        "taxa_vitoria_pct": 30.978,
+        "tempo_medio_ms": 10.0123,
+        "tempo_desvio_ms": 12.021,
+        "nos_expandidos_medio": 729.48,
+        "nos_expandidos_total": 861519,
+        "podas_medias": 0,
+        "podas_total": 0,
+        "amostras_rollouts_medio": 43.84,
+        "pontos_finais_mao_medio": 7.14
+      }
+    }
+  }
+}
