@@ -62,9 +62,9 @@ def _extrair_telemetria(agente, jogo: Game, acao: Action) -> dict:
 
     playable = rules.get_playable_indices(jogador, jogo.table)
     if isinstance(agente, GreedyAgent):
-        custo = float(sum(jogador.tiles[acao.tile_index])) if isinstance(acao, PlayAction) else 0.0
+        custo = float(pontos_mao)
         return {
-            "nos_expandidos": len(playable),
+            "nos_expandidos": 0,
             "podas": 0,
             "amostras_rollouts": 0,
             "estrategia": "greedy",
@@ -72,7 +72,7 @@ def _extrair_telemetria(agente, jogo: Game, acao: Action) -> dict:
         }
 
     return {
-        "nos_expandidos": len(playable),
+        "nos_expandidos": 0,
         "podas": 0,
         "amostras_rollouts": 0,
         "estrategia": "random",

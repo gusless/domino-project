@@ -171,3 +171,12 @@ testes**, incluindo construção independente dos bots nos modos humano/IA e
 IA/IA, para 2/3/4 jogadores e os três tipos de agentes. A independência dos
 geradores e estatísticas do Minimax/Max-n também foi verificada após uma decisão.
 A interface gráfica continua pendente do trabalho do colega e de validação conjunta.
+
+### Revisão em 05/12/2026
+
+A GUI do colega foi integrada e revisada. A amostragem conjunta limitada foi
+extraída para `agents/sampling.py`, compartilhada com o Monte Carlo, preservando
+as restrições de informação oculta. Há uma instância por bot; a GUI analisa em
+uma cópia do estado fora da thread Tkinter. A suíte atual tem 144 testes aprovados.
+Os registros datados acima são históricos. A comparação final com os quatro
+agentes, com/sem monte e 2/3/4 jogadores, está em `reports/final/ANALISE.md`.

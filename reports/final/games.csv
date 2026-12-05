@@ -1,0 +1,3041 @@
+﻿game_id,seed,players,stock,seat,agent,winner,draw,score,final_points,actions
+1,0,2,False,0,Aleatório,True,False,1.0,32,1
+1,0,2,False,1,Guloso,False,False,0.0,37,1
+2,0,2,False,0,Guloso,True,False,1.0,0,7
+2,0,2,False,1,Aleatório,False,False,0.0,14,7
+3,0,2,False,0,Aleatório,True,False,1.0,32,1
+3,0,2,False,1,Busca,False,False,0.0,37,1
+4,0,2,False,0,Busca,True,False,1.0,0,8
+4,0,2,False,1,Aleatório,False,False,0.0,14,8
+5,0,2,False,0,Aleatório,True,False,1.0,32,1
+5,0,2,False,1,Monte Carlo,False,False,0.0,37,1
+6,0,2,False,0,Monte Carlo,True,False,1.0,0,7
+6,0,2,False,1,Aleatório,False,False,0.0,14,7
+7,0,2,False,0,Guloso,True,False,1.0,4,8
+7,0,2,False,1,Busca,False,False,0.0,5,8
+8,0,2,False,0,Busca,True,False,1.0,0,8
+8,0,2,False,1,Guloso,False,False,0.0,14,8
+9,0,2,False,0,Guloso,True,False,1.0,4,8
+9,0,2,False,1,Monte Carlo,False,False,0.0,11,8
+10,0,2,False,0,Monte Carlo,True,False,1.0,4,8
+10,0,2,False,1,Guloso,False,False,0.0,5,8
+11,0,2,False,0,Busca,True,False,1.0,0,8
+11,0,2,False,1,Monte Carlo,False,False,0.0,14,8
+12,0,2,False,0,Monte Carlo,True,False,1.0,4,8
+12,0,2,False,1,Busca,False,False,0.0,5,8
+13,1,2,False,0,Aleatório,True,False,1.0,10,7
+13,1,2,False,1,Guloso,False,False,0.0,13,7
+14,1,2,False,0,Guloso,False,False,0.0,2,10
+14,1,2,False,1,Aleatório,True,False,1.0,0,10
+15,1,2,False,0,Aleatório,True,False,1.0,17,5
+15,1,2,False,1,Busca,False,False,0.0,20,5
+16,1,2,False,0,Busca,True,False,1.0,18,5
+16,1,2,False,1,Aleatório,False,False,0.0,21,5
+17,1,2,False,0,Aleatório,False,False,0.0,9,8
+17,1,2,False,1,Monte Carlo,True,False,1.0,8,8
+18,1,2,False,0,Monte Carlo,True,False,1.0,10,7
+18,1,2,False,1,Aleatório,False,False,0.0,13,7
+19,1,2,False,0,Guloso,False,False,0.0,12,10
+19,1,2,False,1,Busca,True,False,1.0,0,10
+20,1,2,False,0,Busca,False,False,0.0,2,10
+20,1,2,False,1,Guloso,True,False,1.0,0,10
+21,1,2,False,0,Guloso,False,False,0.0,9,8
+21,1,2,False,1,Monte Carlo,True,False,1.0,8,8
+22,1,2,False,0,Monte Carlo,True,False,1.0,0,9
+22,1,2,False,1,Guloso,False,False,0.0,11,9
+23,1,2,False,0,Busca,False,False,0.0,2,10
+23,1,2,False,1,Monte Carlo,True,False,1.0,0,10
+24,1,2,False,0,Monte Carlo,True,False,1.0,17,5
+24,1,2,False,1,Busca,False,False,0.0,20,5
+25,2,2,False,0,Aleatório,False,False,0.0,12,10
+25,2,2,False,1,Guloso,True,False,1.0,0,10
+26,2,2,False,0,Guloso,True,False,1.0,25,1
+26,2,2,False,1,Aleatório,False,False,0.0,33,1
+27,2,2,False,0,Aleatório,False,False,0.0,20,5
+27,2,2,False,1,Busca,True,False,1.0,16,5
+28,2,2,False,0,Busca,False,False,0.0,12,10
+28,2,2,False,1,Aleatório,True,False,1.0,0,10
+29,2,2,False,0,Aleatório,False,False,0.0,20,5
+29,2,2,False,1,Monte Carlo,True,False,1.0,16,5
+30,2,2,False,0,Monte Carlo,True,False,1.0,25,1
+30,2,2,False,1,Aleatório,False,False,0.0,33,1
+31,2,2,False,0,Guloso,True,False,1.0,25,1
+31,2,2,False,1,Busca,False,False,0.0,33,1
+32,2,2,False,0,Busca,False,False,0.0,12,10
+32,2,2,False,1,Guloso,True,False,1.0,0,10
+33,2,2,False,0,Guloso,True,False,1.0,25,1
+33,2,2,False,1,Monte Carlo,False,False,0.0,33,1
+34,2,2,False,0,Monte Carlo,True,False,1.0,25,1
+34,2,2,False,1,Guloso,False,False,0.0,33,1
+35,2,2,False,0,Busca,True,False,1.0,22,5
+35,2,2,False,1,Monte Carlo,False,False,0.0,24,5
+36,2,2,False,0,Monte Carlo,True,False,1.0,25,1
+36,2,2,False,1,Busca,False,False,0.0,33,1
+37,3,2,False,0,Aleatório,False,False,0.0,6,7
+37,3,2,False,1,Guloso,True,False,1.0,3,7
+38,3,2,False,0,Guloso,False,False,0.0,6,7
+38,3,2,False,1,Aleatório,True,False,1.0,3,7
+39,3,2,False,0,Aleatório,False,False,0.0,6,7
+39,3,2,False,1,Busca,True,False,1.0,3,7
+40,3,2,False,0,Busca,False,False,0.0,6,7
+40,3,2,False,1,Aleatório,True,False,1.0,3,7
+41,3,2,False,0,Aleatório,False,False,0.0,6,7
+41,3,2,False,1,Monte Carlo,True,False,1.0,3,7
+42,3,2,False,0,Monte Carlo,False,False,0.0,6,7
+42,3,2,False,1,Aleatório,True,False,1.0,3,7
+43,3,2,False,0,Guloso,False,False,0.0,6,7
+43,3,2,False,1,Busca,True,False,1.0,3,7
+44,3,2,False,0,Busca,False,False,0.0,6,7
+44,3,2,False,1,Guloso,True,False,1.0,3,7
+45,3,2,False,0,Guloso,False,False,0.0,6,7
+45,3,2,False,1,Monte Carlo,True,False,1.0,3,7
+46,3,2,False,0,Monte Carlo,False,False,0.0,6,7
+46,3,2,False,1,Guloso,True,False,1.0,3,7
+47,3,2,False,0,Busca,False,False,0.0,6,7
+47,3,2,False,1,Monte Carlo,True,False,1.0,3,7
+48,3,2,False,0,Monte Carlo,False,False,0.0,6,7
+48,3,2,False,1,Busca,True,False,1.0,3,7
+49,4,2,False,0,Aleatório,True,False,1.0,0,9
+49,4,2,False,1,Guloso,False,False,0.0,5,9
+50,4,2,False,0,Guloso,True,False,1.0,0,9
+50,4,2,False,1,Aleatório,False,False,0.0,11,9
+51,4,2,False,0,Aleatório,True,False,1.0,0,9
+51,4,2,False,1,Busca,False,False,0.0,4,9
+52,4,2,False,0,Busca,False,False,0.0,10,10
+52,4,2,False,1,Aleatório,True,False,1.0,0,10
+53,4,2,False,0,Aleatório,True,False,1.0,0,9
+53,4,2,False,1,Monte Carlo,False,False,0.0,7,9
+54,4,2,False,0,Monte Carlo,True,False,1.0,0,9
+54,4,2,False,1,Aleatório,False,False,0.0,11,9
+55,4,2,False,0,Guloso,True,False,1.0,0,9
+55,4,2,False,1,Busca,False,False,0.0,4,9
+56,4,2,False,0,Busca,False,False,0.0,17,10
+56,4,2,False,1,Guloso,True,False,1.0,0,10
+57,4,2,False,0,Guloso,True,False,1.0,0,9
+57,4,2,False,1,Monte Carlo,False,False,0.0,7,9
+58,4,2,False,0,Monte Carlo,True,False,1.0,0,9
+58,4,2,False,1,Guloso,False,False,0.0,5,9
+59,4,2,False,0,Busca,False,False,0.0,10,10
+59,4,2,False,1,Monte Carlo,True,False,1.0,0,10
+60,4,2,False,0,Monte Carlo,True,False,1.0,0,9
+60,4,2,False,1,Busca,False,False,0.0,4,9
+61,5,2,False,0,Aleatório,False,False,0.0,24,5
+61,5,2,False,1,Guloso,True,False,1.0,8,5
+62,5,2,False,0,Guloso,False,False,0.0,25,5
+62,5,2,False,1,Aleatório,True,False,1.0,14,5
+63,5,2,False,0,Aleatório,False,False,0.0,24,5
+63,5,2,False,1,Busca,True,False,1.0,8,5
+64,5,2,False,0,Busca,False,False,0.0,21,7
+64,5,2,False,1,Aleatório,True,False,1.0,10,7
+65,5,2,False,0,Aleatório,False,False,0.0,21,7
+65,5,2,False,1,Monte Carlo,True,False,1.0,10,7
+66,5,2,False,0,Monte Carlo,False,False,0.0,21,7
+66,5,2,False,1,Aleatório,True,False,1.0,10,7
+67,5,2,False,0,Guloso,False,False,0.0,24,5
+67,5,2,False,1,Busca,True,False,1.0,8,5
+68,5,2,False,0,Busca,False,False,0.0,24,5
+68,5,2,False,1,Guloso,True,False,1.0,8,5
+69,5,2,False,0,Guloso,False,False,0.0,24,5
+69,5,2,False,1,Monte Carlo,True,False,1.0,8,5
+70,5,2,False,0,Monte Carlo,False,False,0.0,24,5
+70,5,2,False,1,Guloso,True,False,1.0,8,5
+71,5,2,False,0,Busca,False,False,0.0,21,7
+71,5,2,False,1,Monte Carlo,True,False,1.0,10,7
+72,5,2,False,0,Monte Carlo,False,False,0.0,24,5
+72,5,2,False,1,Busca,True,False,1.0,8,5
+73,6,2,False,0,Aleatório,False,False,0.0,7,11
+73,6,2,False,1,Guloso,True,False,1.0,0,11
+74,6,2,False,0,Guloso,False,False,0.0,7,11
+74,6,2,False,1,Aleatório,True,False,1.0,0,11
+75,6,2,False,0,Aleatório,False,False,0.0,7,9
+75,6,2,False,1,Busca,True,False,1.0,0,9
+76,6,2,False,0,Busca,True,False,1.0,7,6
+76,6,2,False,1,Aleatório,False,False,0.0,26,6
+77,6,2,False,0,Aleatório,False,False,0.0,7,11
+77,6,2,False,1,Monte Carlo,True,False,1.0,0,11
+78,6,2,False,0,Monte Carlo,True,False,1.0,7,6
+78,6,2,False,1,Aleatório,False,False,0.0,26,6
+79,6,2,False,0,Guloso,False,False,0.0,7,9
+79,6,2,False,1,Busca,True,False,1.0,0,9
+80,6,2,False,0,Busca,True,False,1.0,7,6
+80,6,2,False,1,Guloso,False,False,0.0,26,6
+81,6,2,False,0,Guloso,False,False,0.0,7,11
+81,6,2,False,1,Monte Carlo,True,False,1.0,0,11
+82,6,2,False,0,Monte Carlo,True,False,1.0,7,6
+82,6,2,False,1,Guloso,False,False,0.0,26,6
+83,6,2,False,0,Busca,True,False,1.0,7,6
+83,6,2,False,1,Monte Carlo,False,False,0.0,26,6
+84,6,2,False,0,Monte Carlo,False,False,0.0,6,8
+84,6,2,False,1,Busca,True,False,1.0,4,8
+85,7,2,False,0,Aleatório,False,False,0.0,8,9
+85,7,2,False,1,Guloso,True,False,1.0,0,9
+86,7,2,False,0,Guloso,False,False,0.0,8,7
+86,7,2,False,1,Aleatório,True,False,1.0,0,7
+87,7,2,False,0,Aleatório,False,False,0.0,8,7
+87,7,2,False,1,Busca,True,False,1.0,0,7
+88,7,2,False,0,Busca,False,False,0.0,8,7
+88,7,2,False,1,Aleatório,True,False,1.0,0,7
+89,7,2,False,0,Aleatório,False,False,0.0,8,9
+89,7,2,False,1,Monte Carlo,True,False,1.0,0,9
+90,7,2,False,0,Monte Carlo,False,False,0.0,8,7
+90,7,2,False,1,Aleatório,True,False,1.0,0,7
+91,7,2,False,0,Guloso,False,False,0.0,8,7
+91,7,2,False,1,Busca,True,False,1.0,0,7
+92,7,2,False,0,Busca,False,False,0.0,11,10
+92,7,2,False,1,Guloso,True,False,1.0,8,10
+93,7,2,False,0,Guloso,False,False,0.0,8,9
+93,7,2,False,1,Monte Carlo,True,False,1.0,0,9
+94,7,2,False,0,Monte Carlo,False,False,0.0,11,10
+94,7,2,False,1,Guloso,True,False,1.0,8,10
+95,7,2,False,0,Busca,False,False,0.0,11,10
+95,7,2,False,1,Monte Carlo,True,False,1.0,8,10
+96,7,2,False,0,Monte Carlo,False,False,0.0,8,7
+96,7,2,False,1,Busca,True,False,1.0,0,7
+97,8,2,False,0,Aleatório,False,False,0.0,12,8
+97,8,2,False,1,Guloso,True,False,1.0,3,8
+98,8,2,False,0,Guloso,False,False,0.0,23,1
+98,8,2,False,1,Aleatório,True,False,1.0,22,1
+99,8,2,False,0,Aleatório,False,False,0.0,12,8
+99,8,2,False,1,Busca,True,False,1.0,3,8
+100,8,2,False,0,Busca,False,False,0.0,18,5
+100,8,2,False,1,Aleatório,True,False,1.0,17,5
+101,8,2,False,0,Aleatório,False,False,0.0,18,10
+101,8,2,False,1,Monte Carlo,True,False,1.0,8,10
+102,8,2,False,0,Monte Carlo,False,False,0.0,23,1
+102,8,2,False,1,Aleatório,True,False,1.0,22,1
+103,8,2,False,0,Guloso,False,False,0.0,23,1
+103,8,2,False,1,Busca,True,False,1.0,22,1
+104,8,2,False,0,Busca,False,False,0.0,18,5
+104,8,2,False,1,Guloso,True,False,1.0,17,5
+105,8,2,False,0,Guloso,False,False,0.0,23,1
+105,8,2,False,1,Monte Carlo,True,False,1.0,22,1
+106,8,2,False,0,Monte Carlo,False,False,0.0,23,1
+106,8,2,False,1,Guloso,True,False,1.0,22,1
+107,8,2,False,0,Busca,False,False,0.0,18,5
+107,8,2,False,1,Monte Carlo,True,False,1.0,17,5
+108,8,2,False,0,Monte Carlo,False,False,0.0,23,1
+108,8,2,False,1,Busca,True,False,1.0,22,1
+109,9,2,False,0,Aleatório,False,False,0.0,4,10
+109,9,2,False,1,Guloso,True,False,1.0,0,10
+110,9,2,False,0,Guloso,False,False,0.0,1,10
+110,9,2,False,1,Aleatório,True,False,1.0,0,10
+111,9,2,False,0,Aleatório,False,False,0.0,4,10
+111,9,2,False,1,Busca,True,False,1.0,0,10
+112,9,2,False,0,Busca,False,False,0.0,4,10
+112,9,2,False,1,Aleatório,True,False,1.0,0,10
+113,9,2,False,0,Aleatório,False,False,0.0,4,10
+113,9,2,False,1,Monte Carlo,True,False,1.0,0,10
+114,9,2,False,0,Monte Carlo,False,False,0.0,4,10
+114,9,2,False,1,Aleatório,True,False,1.0,0,10
+115,9,2,False,0,Guloso,True,False,1.0,1,10
+115,9,2,False,1,Busca,False,False,0.0,2,10
+116,9,2,False,0,Busca,False,False,0.0,4,10
+116,9,2,False,1,Guloso,True,False,1.0,0,10
+117,9,2,False,0,Guloso,False,False,0.0,1,10
+117,9,2,False,1,Monte Carlo,True,False,1.0,0,10
+118,9,2,False,0,Monte Carlo,False,False,0.0,1,10
+118,9,2,False,1,Guloso,True,False,1.0,0,10
+119,9,2,False,0,Busca,True,False,1.0,0,9
+119,9,2,False,1,Monte Carlo,False,False,0.0,16,9
+120,9,2,False,0,Monte Carlo,True,False,1.0,2,9
+120,9,2,False,1,Busca,False,False,0.0,8,9
+121,10,2,False,0,Aleatório,False,False,0.0,16,9
+121,10,2,False,1,Guloso,True,False,1.0,0,9
+122,10,2,False,0,Guloso,False,False,0.0,9,9
+122,10,2,False,1,Aleatório,True,False,1.0,0,9
+123,10,2,False,0,Aleatório,True,False,1.0,0,10
+123,10,2,False,1,Busca,False,False,0.0,8,10
+124,10,2,False,0,Busca,True,False,1.0,0,10
+124,10,2,False,1,Aleatório,False,False,0.0,8,10
+125,10,2,False,0,Aleatório,False,False,0.0,10,9
+125,10,2,False,1,Monte Carlo,True,False,1.0,0,9
+126,10,2,False,0,Monte Carlo,False,False,0.0,16,5
+126,10,2,False,1,Aleatório,True,False,1.0,12,5
+127,10,2,False,0,Guloso,False,False,0.0,6,11
+127,10,2,False,1,Busca,True,False,1.0,0,11
+128,10,2,False,0,Busca,False,False,0.0,6,11
+128,10,2,False,1,Guloso,True,False,1.0,0,11
+129,10,2,False,0,Guloso,False,False,0.0,9,9
+129,10,2,False,1,Monte Carlo,True,False,1.0,0,9
+130,10,2,False,0,Monte Carlo,True,False,1.0,3,9
+130,10,2,False,1,Guloso,False,False,0.0,8,9
+131,10,2,False,0,Busca,False,False,0.0,6,11
+131,10,2,False,1,Monte Carlo,True,False,1.0,0,11
+132,10,2,False,0,Monte Carlo,True,False,1.0,0,10
+132,10,2,False,1,Busca,False,False,0.0,8,10
+133,11,2,False,0,Aleatório,False,False,0.0,14,10
+133,11,2,False,1,Guloso,True,False,1.0,0,10
+134,11,2,False,0,Guloso,True,False,1.0,16,4
+134,11,2,False,1,Aleatório,False,False,0.0,20,4
+135,11,2,False,0,Aleatório,False,False,0.0,14,10
+135,11,2,False,1,Busca,True,False,1.0,0,10
+136,11,2,False,0,Busca,True,False,1.0,13,3
+136,11,2,False,1,Aleatório,False,False,0.0,29,3
+137,11,2,False,0,Aleatório,False,False,0.0,14,10
+137,11,2,False,1,Monte Carlo,True,False,1.0,0,10
+138,11,2,False,0,Monte Carlo,False,False,0.0,2,10
+138,11,2,False,1,Aleatório,True,False,1.0,0,10
+139,11,2,False,0,Guloso,True,False,1.0,2,9
+139,11,2,False,1,Busca,False,False,0.0,8,9
+140,11,2,False,0,Busca,False,False,0.0,16,8
+140,11,2,False,1,Guloso,True,False,1.0,6,8
+141,11,2,False,0,Guloso,False,False,0.0,2,10
+141,11,2,False,1,Monte Carlo,True,False,1.0,0,10
+142,11,2,False,0,Monte Carlo,False,True,0.5,5,8
+142,11,2,False,1,Guloso,False,True,0.5,5,8
+143,11,2,False,0,Busca,False,False,0.0,16,8
+143,11,2,False,1,Monte Carlo,True,False,1.0,6,8
+144,11,2,False,0,Monte Carlo,True,False,1.0,0,9
+144,11,2,False,1,Busca,False,False,0.0,11,9
+145,12,2,False,0,Aleatório,True,False,1.0,8,8
+145,12,2,False,1,Guloso,False,False,0.0,10,8
+146,12,2,False,0,Guloso,True,False,1.0,8,6
+146,12,2,False,1,Aleatório,False,False,0.0,20,6
+147,12,2,False,0,Aleatório,False,False,0.0,8,9
+147,12,2,False,1,Busca,True,False,1.0,0,9
+148,12,2,False,0,Busca,True,False,1.0,2,9
+148,12,2,False,1,Aleatório,False,False,0.0,10,9
+149,12,2,False,0,Aleatório,False,False,0.0,2,11
+149,12,2,False,1,Monte Carlo,True,False,1.0,0,11
+150,12,2,False,0,Monte Carlo,True,False,1.0,2,9
+150,12,2,False,1,Aleatório,False,False,0.0,10,9
+151,12,2,False,0,Guloso,True,False,1.0,8,8
+151,12,2,False,1,Busca,False,False,0.0,10,8
+152,12,2,False,0,Busca,False,False,0.0,8,9
+152,12,2,False,1,Guloso,True,False,1.0,0,9
+153,12,2,False,0,Guloso,True,False,1.0,8,8
+153,12,2,False,1,Monte Carlo,False,False,0.0,10,8
+154,12,2,False,0,Monte Carlo,True,False,1.0,13,8
+154,12,2,False,1,Guloso,False,False,0.0,14,8
+155,12,2,False,0,Busca,True,False,1.0,8,8
+155,12,2,False,1,Monte Carlo,False,False,0.0,10,8
+156,12,2,False,0,Monte Carlo,False,False,0.0,8,9
+156,12,2,False,1,Busca,True,False,1.0,0,9
+157,13,2,False,0,Aleatório,True,False,1.0,0,9
+157,13,2,False,1,Guloso,False,False,0.0,5,9
+158,13,2,False,0,Guloso,True,False,1.0,0,11
+158,13,2,False,1,Aleatório,False,False,0.0,5,11
+159,13,2,False,0,Aleatório,True,False,1.0,0,9
+159,13,2,False,1,Busca,False,False,0.0,8,9
+160,13,2,False,0,Busca,False,False,0.0,17,6
+160,13,2,False,1,Aleatório,True,False,1.0,5,6
+161,13,2,False,0,Aleatório,True,False,1.0,0,9
+161,13,2,False,1,Monte Carlo,False,False,0.0,5,9
+162,13,2,False,0,Monte Carlo,True,False,1.0,9,5
+162,13,2,False,1,Aleatório,False,False,0.0,17,5
+163,13,2,False,0,Guloso,True,False,1.0,0,9
+163,13,2,False,1,Busca,False,False,0.0,8,9
+164,13,2,False,0,Busca,False,False,0.0,17,6
+164,13,2,False,1,Guloso,True,False,1.0,5,6
+165,13,2,False,0,Guloso,True,False,1.0,0,9
+165,13,2,False,1,Monte Carlo,False,False,0.0,8,9
+166,13,2,False,0,Monte Carlo,True,False,1.0,9,5
+166,13,2,False,1,Guloso,False,False,0.0,17,5
+167,13,2,False,0,Busca,False,False,0.0,17,6
+167,13,2,False,1,Monte Carlo,True,False,1.0,5,6
+168,13,2,False,0,Monte Carlo,True,False,1.0,9,5
+168,13,2,False,1,Busca,False,False,0.0,17,5
+169,14,2,False,0,Aleatório,False,False,0.0,14,6
+169,14,2,False,1,Guloso,True,False,1.0,10,6
+170,14,2,False,0,Guloso,False,False,0.0,13,9
+170,14,2,False,1,Aleatório,True,False,1.0,0,9
+171,14,2,False,0,Aleatório,False,False,0.0,14,6
+171,14,2,False,1,Busca,True,False,1.0,10,6
+172,14,2,False,0,Busca,False,False,0.0,13,9
+172,14,2,False,1,Aleatório,True,False,1.0,0,9
+173,14,2,False,0,Aleatório,False,False,0.0,27,3
+173,14,2,False,1,Monte Carlo,True,False,1.0,24,3
+174,14,2,False,0,Monte Carlo,False,False,0.0,13,9
+174,14,2,False,1,Aleatório,True,False,1.0,0,9
+175,14,2,False,0,Guloso,False,False,0.0,13,9
+175,14,2,False,1,Busca,True,False,1.0,0,9
+176,14,2,False,0,Busca,True,False,1.0,7,8
+176,14,2,False,1,Guloso,False,False,0.0,13,8
+177,14,2,False,0,Guloso,False,False,0.0,27,3
+177,14,2,False,1,Monte Carlo,True,False,1.0,24,3
+178,14,2,False,0,Monte Carlo,True,False,1.0,7,8
+178,14,2,False,1,Guloso,False,False,0.0,13,8
+179,14,2,False,0,Busca,False,False,0.0,13,7
+179,14,2,False,1,Monte Carlo,True,False,1.0,10,7
+180,14,2,False,0,Monte Carlo,False,False,0.0,13,9
+180,14,2,False,1,Busca,True,False,1.0,0,9
+181,15,2,False,0,Aleatório,True,False,1.0,0,12
+181,15,2,False,1,Guloso,False,False,0.0,2,12
+182,15,2,False,0,Guloso,True,False,1.0,0,10
+182,15,2,False,1,Aleatório,False,False,0.0,2,10
+183,15,2,False,0,Aleatório,True,False,1.0,0,12
+183,15,2,False,1,Busca,False,False,0.0,2,12
+184,15,2,False,0,Busca,True,False,1.0,0,10
+184,15,2,False,1,Aleatório,False,False,0.0,12,10
+185,15,2,False,0,Aleatório,False,False,0.0,13,9
+185,15,2,False,1,Monte Carlo,True,False,1.0,0,9
+186,15,2,False,0,Monte Carlo,True,False,1.0,0,10
+186,15,2,False,1,Aleatório,False,False,0.0,2,10
+187,15,2,False,0,Guloso,True,False,1.0,0,12
+187,15,2,False,1,Busca,False,False,0.0,2,12
+188,15,2,False,0,Busca,True,False,1.0,0,12
+188,15,2,False,1,Guloso,False,False,0.0,2,12
+189,15,2,False,0,Guloso,False,False,0.0,13,9
+189,15,2,False,1,Monte Carlo,True,False,1.0,0,9
+190,15,2,False,0,Monte Carlo,True,False,1.0,0,12
+190,15,2,False,1,Guloso,False,False,0.0,2,12
+191,15,2,False,0,Busca,True,False,1.0,0,10
+191,15,2,False,1,Monte Carlo,False,False,0.0,12,10
+192,15,2,False,0,Monte Carlo,True,False,1.0,0,12
+192,15,2,False,1,Busca,False,False,0.0,2,12
+193,16,2,False,0,Aleatório,False,False,0.0,9,8
+193,16,2,False,1,Guloso,True,False,1.0,4,8
+194,16,2,False,0,Guloso,False,False,0.0,6,8
+194,16,2,False,1,Aleatório,True,False,1.0,2,8
+195,16,2,False,0,Aleatório,False,False,0.0,9,8
+195,16,2,False,1,Busca,True,False,1.0,4,8
+196,16,2,False,0,Busca,False,False,0.0,27,3
+196,16,2,False,1,Aleatório,True,False,1.0,26,3
+197,16,2,False,0,Aleatório,False,False,0.0,9,8
+197,16,2,False,1,Monte Carlo,True,False,1.0,4,8
+198,16,2,False,0,Monte Carlo,False,False,0.0,6,8
+198,16,2,False,1,Aleatório,True,False,1.0,2,8
+199,16,2,False,0,Guloso,True,False,1.0,3,6
+199,16,2,False,1,Busca,False,False,0.0,6,6
+200,16,2,False,0,Busca,False,False,0.0,12,5
+200,16,2,False,1,Guloso,True,False,1.0,6,5
+201,16,2,False,0,Guloso,False,False,0.0,12,5
+201,16,2,False,1,Monte Carlo,True,False,1.0,6,5
+202,16,2,False,0,Monte Carlo,False,False,0.0,9,8
+202,16,2,False,1,Guloso,True,False,1.0,4,8
+203,16,2,False,0,Busca,False,False,0.0,12,5
+203,16,2,False,1,Monte Carlo,True,False,1.0,6,5
+204,16,2,False,0,Monte Carlo,False,False,0.0,9,8
+204,16,2,False,1,Busca,True,False,1.0,4,8
+205,17,2,False,0,Aleatório,True,False,1.0,0,10
+205,17,2,False,1,Guloso,False,False,0.0,7,10
+206,17,2,False,0,Guloso,True,False,1.0,0,10
+206,17,2,False,1,Aleatório,False,False,0.0,10,10
+207,17,2,False,0,Aleatório,True,False,1.0,0,10
+207,17,2,False,1,Busca,False,False,0.0,7,10
+208,17,2,False,0,Busca,True,False,1.0,0,10
+208,17,2,False,1,Aleatório,False,False,0.0,17,10
+209,17,2,False,0,Aleatório,False,False,0.0,8,9
+209,17,2,False,1,Monte Carlo,True,False,1.0,0,9
+210,17,2,False,0,Monte Carlo,True,False,1.0,0,10
+210,17,2,False,1,Aleatório,False,False,0.0,10,10
+211,17,2,False,0,Guloso,False,False,0.0,8,9
+211,17,2,False,1,Busca,True,False,1.0,0,9
+212,17,2,False,0,Busca,True,False,1.0,0,10
+212,17,2,False,1,Guloso,False,False,0.0,4,10
+213,17,2,False,0,Guloso,True,False,1.0,0,10
+213,17,2,False,1,Monte Carlo,False,False,0.0,10,10
+214,17,2,False,0,Monte Carlo,False,False,0.0,6,9
+214,17,2,False,1,Guloso,True,False,1.0,0,9
+215,17,2,False,0,Busca,True,False,1.0,0,10
+215,17,2,False,1,Monte Carlo,False,False,0.0,11,10
+216,17,2,False,0,Monte Carlo,True,False,1.0,0,10
+216,17,2,False,1,Busca,False,False,0.0,7,10
+217,18,2,False,0,Aleatório,False,False,0.0,12,9
+217,18,2,False,1,Guloso,True,False,1.0,3,9
+218,18,2,False,0,Guloso,True,False,1.0,0,9
+218,18,2,False,1,Aleatório,False,False,0.0,13,9
+219,18,2,False,0,Aleatório,False,False,0.0,12,8
+219,18,2,False,1,Busca,True,False,1.0,3,8
+220,18,2,False,0,Busca,True,False,1.0,0,9
+220,18,2,False,1,Aleatório,False,False,0.0,13,9
+221,18,2,False,0,Aleatório,False,False,0.0,12,8
+221,18,2,False,1,Monte Carlo,True,False,1.0,3,8
+222,18,2,False,0,Monte Carlo,True,False,1.0,0,9
+222,18,2,False,1,Aleatório,False,False,0.0,13,9
+223,18,2,False,0,Guloso,True,False,1.0,0,9
+223,18,2,False,1,Busca,False,False,0.0,3,9
+224,18,2,False,0,Busca,True,False,1.0,0,11
+224,18,2,False,1,Guloso,False,False,0.0,3,11
+225,18,2,False,0,Guloso,False,False,0.0,7,10
+225,18,2,False,1,Monte Carlo,True,False,1.0,5,10
+226,18,2,False,0,Monte Carlo,True,False,1.0,0,9
+226,18,2,False,1,Guloso,False,False,0.0,13,9
+227,18,2,False,0,Busca,True,False,1.0,0,11
+227,18,2,False,1,Monte Carlo,False,False,0.0,3,11
+228,18,2,False,0,Monte Carlo,True,False,1.0,0,9
+228,18,2,False,1,Busca,False,False,0.0,13,9
+229,19,2,False,0,Aleatório,True,False,1.0,0,10
+229,19,2,False,1,Guloso,False,False,0.0,3,10
+230,19,2,False,0,Guloso,False,False,0.0,16,5
+230,19,2,False,1,Aleatório,True,False,1.0,8,5
+231,19,2,False,0,Aleatório,True,False,1.0,0,10
+231,19,2,False,1,Busca,False,False,0.0,10,10
+232,19,2,False,0,Busca,True,False,1.0,0,10
+232,19,2,False,1,Aleatório,False,False,0.0,7,10
+233,19,2,False,0,Aleatório,True,False,1.0,0,10
+233,19,2,False,1,Monte Carlo,False,False,0.0,3,10
+234,19,2,False,0,Monte Carlo,False,False,0.0,16,5
+234,19,2,False,1,Aleatório,True,False,1.0,8,5
+235,19,2,False,0,Guloso,True,False,1.0,0,10
+235,19,2,False,1,Busca,False,False,0.0,10,10
+236,19,2,False,0,Busca,True,False,1.0,0,10
+236,19,2,False,1,Guloso,False,False,0.0,10,10
+237,19,2,False,0,Guloso,True,False,1.0,0,10
+237,19,2,False,1,Monte Carlo,False,False,0.0,7,10
+238,19,2,False,0,Monte Carlo,True,False,1.0,0,10
+238,19,2,False,1,Guloso,False,False,0.0,7,10
+239,19,2,False,0,Busca,True,False,1.0,0,10
+239,19,2,False,1,Monte Carlo,False,False,0.0,10,10
+240,19,2,False,0,Monte Carlo,True,False,1.0,0,10
+240,19,2,False,1,Busca,False,False,0.0,10,10
+241,0,2,True,0,Aleatório,False,False,0.0,45,38
+241,0,2,True,1,Guloso,True,False,1.0,0,38
+242,0,2,True,0,Guloso,True,False,1.0,0,12
+242,0,2,True,1,Aleatório,False,False,0.0,22,12
+243,0,2,True,0,Aleatório,False,False,0.0,13,29
+243,0,2,True,1,Busca,True,False,1.0,0,29
+244,0,2,True,0,Busca,False,False,0.0,12,23
+244,0,2,True,1,Aleatório,True,False,1.0,0,23
+245,0,2,True,0,Aleatório,False,False,0.0,72,30
+245,0,2,True,1,Monte Carlo,True,False,1.0,0,30
+246,0,2,True,0,Monte Carlo,True,False,1.0,0,28
+246,0,2,True,1,Aleatório,False,False,0.0,27,28
+247,0,2,True,0,Guloso,False,False,0.0,15,17
+247,0,2,True,1,Busca,True,False,1.0,0,17
+248,0,2,True,0,Busca,True,False,1.0,0,13
+248,0,2,True,1,Guloso,False,False,0.0,35,13
+249,0,2,True,0,Guloso,False,False,0.0,15,17
+249,0,2,True,1,Monte Carlo,True,False,1.0,0,17
+250,0,2,True,0,Monte Carlo,False,False,0.0,16,17
+250,0,2,True,1,Guloso,True,False,1.0,0,17
+251,0,2,True,0,Busca,False,False,0.0,26,46
+251,0,2,True,1,Monte Carlo,True,False,1.0,0,46
+252,0,2,True,0,Monte Carlo,False,False,0.0,16,17
+252,0,2,True,1,Busca,True,False,1.0,0,17
+253,1,2,True,0,Aleatório,True,False,1.0,0,15
+253,1,2,True,1,Guloso,False,False,0.0,15,15
+254,1,2,True,0,Guloso,False,False,0.0,2,11
+254,1,2,True,1,Aleatório,True,False,1.0,0,11
+255,1,2,True,0,Aleatório,False,False,0.0,31,40
+255,1,2,True,1,Busca,True,False,1.0,13,40
+256,1,2,True,0,Busca,False,False,0.0,13,20
+256,1,2,True,1,Aleatório,True,False,1.0,0,20
+257,1,2,True,0,Aleatório,False,False,0.0,2,11
+257,1,2,True,1,Monte Carlo,True,False,1.0,0,11
+258,1,2,True,0,Monte Carlo,False,False,0.0,31,17
+258,1,2,True,1,Aleatório,True,False,1.0,0,17
+259,1,2,True,0,Guloso,False,False,0.0,2,27
+259,1,2,True,1,Busca,True,False,1.0,0,27
+260,1,2,True,0,Busca,False,False,0.0,13,20
+260,1,2,True,1,Guloso,True,False,1.0,0,20
+261,1,2,True,0,Guloso,False,False,0.0,2,11
+261,1,2,True,1,Monte Carlo,True,False,1.0,0,11
+262,1,2,True,0,Monte Carlo,False,False,0.0,2,11
+262,1,2,True,1,Guloso,True,False,1.0,0,11
+263,1,2,True,0,Busca,False,False,0.0,52,40
+263,1,2,True,1,Monte Carlo,True,False,1.0,4,40
+264,1,2,True,0,Monte Carlo,False,False,0.0,32,17
+264,1,2,True,1,Busca,True,False,1.0,0,17
+265,2,2,True,0,Aleatório,False,False,0.0,22,14
+265,2,2,True,1,Guloso,True,False,1.0,0,14
+266,2,2,True,0,Guloso,True,False,1.0,0,37
+266,2,2,True,1,Aleatório,False,False,0.0,16,37
+267,2,2,True,0,Aleatório,False,False,0.0,9,44
+267,2,2,True,1,Busca,True,False,1.0,0,44
+268,2,2,True,0,Busca,True,False,1.0,0,20
+268,2,2,True,1,Aleatório,False,False,0.0,23,20
+269,2,2,True,0,Aleatório,False,False,0.0,18,44
+269,2,2,True,1,Monte Carlo,True,False,1.0,0,44
+270,2,2,True,0,Monte Carlo,False,False,0.0,37,16
+270,2,2,True,1,Aleatório,True,False,1.0,0,16
+271,2,2,True,0,Guloso,False,False,0.0,28,34
+271,2,2,True,1,Busca,True,False,1.0,0,34
+272,2,2,True,0,Busca,True,False,1.0,0,20
+272,2,2,True,1,Guloso,False,False,0.0,22,20
+273,2,2,True,0,Guloso,False,False,0.0,28,34
+273,2,2,True,1,Monte Carlo,True,False,1.0,0,34
+274,2,2,True,0,Monte Carlo,False,False,0.0,7,43
+274,2,2,True,1,Guloso,True,False,1.0,0,43
+275,2,2,True,0,Busca,False,False,0.0,22,14
+275,2,2,True,1,Monte Carlo,True,False,1.0,0,14
+276,2,2,True,0,Monte Carlo,False,False,0.0,6,31
+276,2,2,True,1,Busca,True,False,1.0,0,31
+277,3,2,True,0,Aleatório,False,False,0.0,20,16
+277,3,2,True,1,Guloso,True,False,1.0,0,16
+278,3,2,True,0,Guloso,False,False,0.0,20,16
+278,3,2,True,1,Aleatório,True,False,1.0,0,16
+279,3,2,True,0,Aleatório,False,False,0.0,20,16
+279,3,2,True,1,Busca,True,False,1.0,0,16
+280,3,2,True,0,Busca,True,False,1.0,0,34
+280,3,2,True,1,Aleatório,False,False,0.0,12,34
+281,3,2,True,0,Aleatório,False,False,0.0,20,16
+281,3,2,True,1,Monte Carlo,True,False,1.0,0,16
+282,3,2,True,0,Monte Carlo,False,False,0.0,20,16
+282,3,2,True,1,Aleatório,True,False,1.0,0,16
+283,3,2,True,0,Guloso,False,False,0.0,20,16
+283,3,2,True,1,Busca,True,False,1.0,0,16
+284,3,2,True,0,Busca,True,False,1.0,0,22
+284,3,2,True,1,Guloso,False,False,0.0,28,22
+285,3,2,True,0,Guloso,False,False,0.0,20,16
+285,3,2,True,1,Monte Carlo,True,False,1.0,0,16
+286,3,2,True,0,Monte Carlo,False,False,0.0,20,16
+286,3,2,True,1,Guloso,True,False,1.0,0,16
+287,3,2,True,0,Busca,True,False,1.0,0,13
+287,3,2,True,1,Monte Carlo,False,False,0.0,13,13
+288,3,2,True,0,Monte Carlo,False,False,0.0,20,16
+288,3,2,True,1,Busca,True,False,1.0,0,16
+289,4,2,True,0,Aleatório,True,False,1.0,0,9
+289,4,2,True,1,Guloso,False,False,0.0,5,9
+290,4,2,True,0,Guloso,True,False,1.0,0,11
+290,4,2,True,1,Aleatório,False,False,0.0,11,11
+291,4,2,True,0,Aleatório,True,False,1.0,0,9
+291,4,2,True,1,Busca,False,False,0.0,7,9
+292,4,2,True,0,Busca,False,False,0.0,10,12
+292,4,2,True,1,Aleatório,True,False,1.0,0,12
+293,4,2,True,0,Aleatório,False,False,0.0,11,34
+293,4,2,True,1,Monte Carlo,True,False,1.0,0,34
+294,4,2,True,0,Monte Carlo,True,False,1.0,21,37
+294,4,2,True,1,Aleatório,False,False,0.0,47,37
+295,4,2,True,0,Guloso,True,False,1.0,0,9
+295,4,2,True,1,Busca,False,False,0.0,7,9
+296,4,2,True,0,Busca,False,False,0.0,19,14
+296,4,2,True,1,Guloso,True,False,1.0,0,14
+297,4,2,True,0,Guloso,False,False,0.0,9,36
+297,4,2,True,1,Monte Carlo,True,False,1.0,0,36
+298,4,2,True,0,Monte Carlo,False,False,0.0,10,12
+298,4,2,True,1,Guloso,True,False,1.0,0,12
+299,4,2,True,0,Busca,False,False,0.0,19,14
+299,4,2,True,1,Monte Carlo,True,False,1.0,0,14
+300,4,2,True,0,Monte Carlo,True,False,1.0,21,37
+300,4,2,True,1,Busca,False,False,0.0,47,37
+301,5,2,True,0,Aleatório,False,False,0.0,9,34
+301,5,2,True,1,Guloso,True,False,1.0,0,34
+302,5,2,True,0,Guloso,True,False,1.0,0,22
+302,5,2,True,1,Aleatório,False,False,0.0,14,22
+303,5,2,True,0,Aleatório,False,False,0.0,21,14
+303,5,2,True,1,Busca,True,False,1.0,0,14
+304,5,2,True,0,Busca,True,False,1.0,14,35
+304,5,2,True,1,Aleatório,False,False,0.0,54,35
+305,5,2,True,0,Aleatório,False,False,0.0,21,14
+305,5,2,True,1,Monte Carlo,True,False,1.0,0,14
+306,5,2,True,0,Monte Carlo,True,False,1.0,8,38
+306,5,2,True,1,Aleatório,False,False,0.0,32,38
+307,5,2,True,0,Guloso,False,False,0.0,21,41
+307,5,2,True,1,Busca,True,False,1.0,13,41
+308,5,2,True,0,Busca,True,False,1.0,0,35
+308,5,2,True,1,Guloso,False,False,0.0,3,35
+309,5,2,True,0,Guloso,False,False,0.0,21,14
+309,5,2,True,1,Monte Carlo,True,False,1.0,0,14
+310,5,2,True,0,Monte Carlo,False,False,0.0,9,34
+310,5,2,True,1,Guloso,True,False,1.0,0,34
+311,5,2,True,0,Busca,False,False,0.0,21,14
+311,5,2,True,1,Monte Carlo,True,False,1.0,0,14
+312,5,2,True,0,Monte Carlo,True,False,1.0,0,22
+312,5,2,True,1,Busca,False,False,0.0,20,22
+313,6,2,True,0,Aleatório,True,False,1.0,0,23
+313,6,2,True,1,Guloso,False,False,0.0,60,23
+314,6,2,True,0,Guloso,True,False,1.0,0,23
+314,6,2,True,1,Aleatório,False,False,0.0,70,23
+315,6,2,True,0,Aleatório,False,False,0.0,31,39
+315,6,2,True,1,Busca,True,False,1.0,29,39
+316,6,2,True,0,Busca,True,False,1.0,0,23
+316,6,2,True,1,Aleatório,False,False,0.0,66,23
+317,6,2,True,0,Aleatório,True,False,1.0,0,46
+317,6,2,True,1,Monte Carlo,False,False,0.0,6,46
+318,6,2,True,0,Monte Carlo,True,False,1.0,0,23
+318,6,2,True,1,Aleatório,False,False,0.0,66,23
+319,6,2,True,0,Guloso,False,False,0.0,12,43
+319,6,2,True,1,Busca,True,False,1.0,8,43
+320,6,2,True,0,Busca,True,False,1.0,0,23
+320,6,2,True,1,Guloso,False,False,0.0,60,23
+321,6,2,True,0,Guloso,False,False,0.0,1,49
+321,6,2,True,1,Monte Carlo,True,False,1.0,0,49
+322,6,2,True,0,Monte Carlo,True,False,1.0,0,23
+322,6,2,True,1,Guloso,False,False,0.0,60,23
+323,6,2,True,0,Busca,True,False,1.0,4,42
+323,6,2,True,1,Monte Carlo,False,False,0.0,30,42
+324,6,2,True,0,Monte Carlo,False,True,0.5,8,45
+324,6,2,True,1,Busca,False,True,0.5,8,45
+325,7,2,True,0,Aleatório,False,False,0.0,11,11
+325,7,2,True,1,Guloso,True,False,1.0,0,11
+326,7,2,True,0,Guloso,False,False,0.0,8,10
+326,7,2,True,1,Aleatório,True,False,1.0,0,10
+327,7,2,True,0,Aleatório,False,False,0.0,84,33
+327,7,2,True,1,Busca,True,False,1.0,14,33
+328,7,2,True,0,Busca,False,False,0.0,29,20
+328,7,2,True,1,Aleatório,True,False,1.0,0,20
+329,7,2,True,0,Aleatório,False,False,0.0,84,33
+329,7,2,True,1,Monte Carlo,True,False,1.0,14,33
+330,7,2,True,0,Monte Carlo,False,False,0.0,29,20
+330,7,2,True,1,Aleatório,True,False,1.0,0,20
+331,7,2,True,0,Guloso,False,False,0.0,16,11
+331,7,2,True,1,Busca,True,False,1.0,0,11
+332,7,2,True,0,Busca,False,False,0.0,12,11
+332,7,2,True,1,Guloso,True,False,1.0,0,11
+333,7,2,True,0,Guloso,False,False,0.0,16,11
+333,7,2,True,1,Monte Carlo,True,False,1.0,0,11
+334,7,2,True,0,Monte Carlo,False,False,0.0,11,11
+334,7,2,True,1,Guloso,True,False,1.0,0,11
+335,7,2,True,0,Busca,False,False,0.0,12,11
+335,7,2,True,1,Monte Carlo,True,False,1.0,0,11
+336,7,2,True,0,Monte Carlo,False,False,0.0,84,33
+336,7,2,True,1,Busca,True,False,1.0,14,33
+337,8,2,True,0,Aleatório,False,False,0.0,7,23
+337,8,2,True,1,Guloso,True,False,1.0,0,23
+338,8,2,True,0,Guloso,True,False,1.0,0,38
+338,8,2,True,1,Aleatório,False,False,0.0,37,38
+339,8,2,True,0,Aleatório,False,False,0.0,16,41
+339,8,2,True,1,Busca,True,False,1.0,0,41
+340,8,2,True,0,Busca,True,False,1.0,0,41
+340,8,2,True,1,Aleatório,False,False,0.0,38,41
+341,8,2,True,0,Aleatório,False,False,0.0,16,41
+341,8,2,True,1,Monte Carlo,True,False,1.0,0,41
+342,8,2,True,0,Monte Carlo,True,False,1.0,0,35
+342,8,2,True,1,Aleatório,False,False,0.0,46,35
+343,8,2,True,0,Guloso,True,False,1.0,4,44
+343,8,2,True,1,Busca,False,False,0.0,6,44
+344,8,2,True,0,Busca,False,False,0.0,10,52
+344,8,2,True,1,Guloso,True,False,1.0,0,52
+345,8,2,True,0,Guloso,True,False,1.0,4,44
+345,8,2,True,1,Monte Carlo,False,False,0.0,6,44
+346,8,2,True,0,Monte Carlo,True,False,1.0,0,38
+346,8,2,True,1,Guloso,False,False,0.0,42,38
+347,8,2,True,0,Busca,True,False,1.0,0,45
+347,8,2,True,1,Monte Carlo,False,False,0.0,12,45
+348,8,2,True,0,Monte Carlo,True,False,1.0,0,38
+348,8,2,True,1,Busca,False,False,0.0,36,38
+349,9,2,True,0,Aleatório,True,False,1.0,0,16
+349,9,2,True,1,Guloso,False,False,0.0,14,16
+350,9,2,True,0,Guloso,False,False,0.0,30,18
+350,9,2,True,1,Aleatório,True,False,1.0,0,18
+351,9,2,True,0,Aleatório,False,False,0.0,9,24
+351,9,2,True,1,Busca,True,False,1.0,0,24
+352,9,2,True,0,Busca,False,False,0.0,30,18
+352,9,2,True,1,Aleatório,True,False,1.0,0,18
+353,9,2,True,0,Aleatório,False,False,0.0,10,24
+353,9,2,True,1,Monte Carlo,True,False,1.0,0,24
+354,9,2,True,0,Monte Carlo,False,False,0.0,30,18
+354,9,2,True,1,Aleatório,True,False,1.0,0,18
+355,9,2,True,0,Guloso,False,False,0.0,32,18
+355,9,2,True,1,Busca,True,False,1.0,0,18
+356,9,2,True,0,Busca,False,False,0.0,21,24
+356,9,2,True,1,Guloso,True,False,1.0,0,24
+357,9,2,True,0,Guloso,True,False,1.0,0,31
+357,9,2,True,1,Monte Carlo,False,False,0.0,11,31
+358,9,2,True,0,Monte Carlo,False,False,0.0,22,21
+358,9,2,True,1,Guloso,True,False,1.0,0,21
+359,9,2,True,0,Busca,True,False,1.0,0,17
+359,9,2,True,1,Monte Carlo,False,False,0.0,11,17
+360,9,2,True,0,Monte Carlo,False,False,0.0,22,21
+360,9,2,True,1,Busca,True,False,1.0,0,21
+361,10,2,True,0,Aleatório,False,False,0.0,58,23
+361,10,2,True,1,Guloso,True,False,1.0,0,23
+362,10,2,True,0,Guloso,False,False,0.0,13,12
+362,10,2,True,1,Aleatório,True,False,1.0,0,12
+363,10,2,True,0,Aleatório,False,False,0.0,17,12
+363,10,2,True,1,Busca,True,False,1.0,0,12
+364,10,2,True,0,Busca,False,False,0.0,17,35
+364,10,2,True,1,Aleatório,True,False,1.0,0,35
+365,10,2,True,0,Aleatório,False,False,0.0,53,35
+365,10,2,True,1,Monte Carlo,True,False,1.0,7,35
+366,10,2,True,0,Monte Carlo,False,False,0.0,46,38
+366,10,2,True,1,Aleatório,True,False,1.0,18,38
+367,10,2,True,0,Guloso,True,False,1.0,0,12
+367,10,2,True,1,Busca,False,False,0.0,10,12
+368,10,2,True,0,Busca,True,False,1.0,0,12
+368,10,2,True,1,Guloso,False,False,0.0,9,12
+369,10,2,True,0,Guloso,False,False,0.0,14,12
+369,10,2,True,1,Monte Carlo,True,False,1.0,0,12
+370,10,2,True,0,Monte Carlo,False,False,0.0,58,23
+370,10,2,True,1,Guloso,True,False,1.0,0,23
+371,10,2,True,0,Busca,False,False,0.0,17,35
+371,10,2,True,1,Monte Carlo,True,False,1.0,0,35
+372,10,2,True,0,Monte Carlo,False,False,0.0,17,12
+372,10,2,True,1,Busca,True,False,1.0,0,12
+373,11,2,True,0,Aleatório,False,False,0.0,20,15
+373,11,2,True,1,Guloso,True,False,1.0,0,15
+374,11,2,True,0,Guloso,False,False,0.0,1,23
+374,11,2,True,1,Aleatório,True,False,1.0,0,23
+375,11,2,True,0,Aleatório,True,False,1.0,0,9
+375,11,2,True,1,Busca,False,False,0.0,8,9
+376,11,2,True,0,Busca,True,False,1.0,0,13
+376,11,2,True,1,Aleatório,False,False,0.0,9,13
+377,11,2,True,0,Aleatório,False,False,0.0,29,17
+377,11,2,True,1,Monte Carlo,True,False,1.0,0,17
+378,11,2,True,0,Monte Carlo,True,False,1.0,0,9
+378,11,2,True,1,Aleatório,False,False,0.0,8,9
+379,11,2,True,0,Guloso,False,False,0.0,16,15
+379,11,2,True,1,Busca,True,False,1.0,0,15
+380,11,2,True,0,Busca,True,False,1.0,0,16
+380,11,2,True,1,Guloso,False,False,0.0,38,16
+381,11,2,True,0,Guloso,False,False,0.0,5,44
+381,11,2,True,1,Monte Carlo,True,False,1.0,0,44
+382,11,2,True,0,Monte Carlo,True,False,1.0,0,16
+382,11,2,True,1,Guloso,False,False,0.0,38,16
+383,11,2,True,0,Busca,False,False,0.0,20,15
+383,11,2,True,1,Monte Carlo,True,False,1.0,0,15
+384,11,2,True,0,Monte Carlo,False,False,0.0,35,17
+384,11,2,True,1,Busca,True,False,1.0,0,17
+385,12,2,True,0,Aleatório,True,False,1.0,0,42
+385,12,2,True,1,Guloso,False,False,0.0,20,42
+386,12,2,True,0,Guloso,True,False,1.0,0,26
+386,12,2,True,1,Aleatório,False,False,0.0,23,26
+387,12,2,True,0,Aleatório,False,False,0.0,20,15
+387,12,2,True,1,Busca,True,False,1.0,0,15
+388,12,2,True,0,Busca,True,False,1.0,11,38
+388,12,2,True,1,Aleatório,False,False,0.0,45,38
+389,12,2,True,0,Aleatório,False,False,0.0,20,15
+389,12,2,True,1,Monte Carlo,True,False,1.0,0,15
+390,12,2,True,0,Monte Carlo,True,False,1.0,0,26
+390,12,2,True,1,Aleatório,False,False,0.0,23,26
+391,12,2,True,0,Guloso,False,False,0.0,46,21
+391,12,2,True,1,Busca,True,False,1.0,0,21
+392,12,2,True,0,Busca,False,False,0.0,26,20
+392,12,2,True,1,Guloso,True,False,1.0,0,20
+393,12,2,True,0,Guloso,True,False,1.0,0,46
+393,12,2,True,1,Monte Carlo,False,False,0.0,10,46
+394,12,2,True,0,Monte Carlo,False,False,0.0,46,21
+394,12,2,True,1,Guloso,True,False,1.0,0,21
+395,12,2,True,0,Busca,False,False,0.0,26,20
+395,12,2,True,1,Monte Carlo,True,False,1.0,0,20
+396,12,2,True,0,Monte Carlo,False,False,0.0,46,21
+396,12,2,True,1,Busca,True,False,1.0,0,21
+397,13,2,True,0,Aleatório,True,False,1.0,0,9
+397,13,2,True,1,Guloso,False,False,0.0,5,9
+398,13,2,True,0,Guloso,True,False,1.0,0,14
+398,13,2,True,1,Aleatório,False,False,0.0,17,14
+399,13,2,True,0,Aleatório,True,False,1.0,0,9
+399,13,2,True,1,Busca,False,False,0.0,8,9
+400,13,2,True,0,Busca,True,False,1.0,0,34
+400,13,2,True,1,Aleatório,False,False,0.0,42,34
+401,13,2,True,0,Aleatório,True,False,1.0,0,9
+401,13,2,True,1,Monte Carlo,False,False,0.0,8,9
+402,13,2,True,0,Monte Carlo,True,False,1.0,0,31
+402,13,2,True,1,Aleatório,False,False,0.0,16,31
+403,13,2,True,0,Guloso,True,False,1.0,0,9
+403,13,2,True,1,Busca,False,False,0.0,5,9
+404,13,2,True,0,Busca,False,False,0.0,6,11
+404,13,2,True,1,Guloso,True,False,1.0,0,11
+405,13,2,True,0,Guloso,False,False,0.0,34,36
+405,13,2,True,1,Monte Carlo,True,False,1.0,32,36
+406,13,2,True,0,Monte Carlo,True,False,1.0,0,25
+406,13,2,True,1,Guloso,False,False,0.0,5,25
+407,13,2,True,0,Busca,False,False,0.0,0,11
+407,13,2,True,1,Monte Carlo,True,False,1.0,0,11
+408,13,2,True,0,Monte Carlo,False,False,0.0,12,15
+408,13,2,True,1,Busca,True,False,1.0,0,15
+409,14,2,True,0,Aleatório,False,False,0.0,22,23
+409,14,2,True,1,Guloso,True,False,1.0,0,23
+410,14,2,True,0,Guloso,False,False,0.0,13,10
+410,14,2,True,1,Aleatório,True,False,1.0,0,10
+411,14,2,True,0,Aleatório,False,False,0.0,22,23
+411,14,2,True,1,Busca,True,False,1.0,0,23
+412,14,2,True,0,Busca,False,False,0.0,13,10
+412,14,2,True,1,Aleatório,True,False,1.0,0,10
+413,14,2,True,0,Aleatório,False,False,0.0,30,37
+413,14,2,True,1,Monte Carlo,True,False,1.0,26,37
+414,14,2,True,0,Monte Carlo,True,False,1.0,0,26
+414,14,2,True,1,Aleatório,False,False,0.0,18,26
+415,14,2,True,0,Guloso,False,False,0.0,13,10
+415,14,2,True,1,Busca,True,False,1.0,0,10
+416,14,2,True,0,Busca,True,False,1.0,0,13
+416,14,2,True,1,Guloso,False,False,0.0,19,13
+417,14,2,True,0,Guloso,False,False,0.0,13,10
+417,14,2,True,1,Monte Carlo,True,False,1.0,0,10
+418,14,2,True,0,Monte Carlo,True,False,1.0,0,11
+418,14,2,True,1,Guloso,False,False,0.0,5,11
+419,14,2,True,0,Busca,False,False,0.0,13,10
+419,14,2,True,1,Monte Carlo,True,False,1.0,0,10
+420,14,2,True,0,Monte Carlo,False,False,0.0,13,10
+420,14,2,True,1,Busca,True,False,1.0,0,10
+421,15,2,True,0,Aleatório,False,False,0.0,35,19
+421,15,2,True,1,Guloso,True,False,1.0,0,19
+422,15,2,True,0,Guloso,True,False,1.0,0,11
+422,15,2,True,1,Aleatório,False,False,0.0,2,11
+423,15,2,True,0,Aleatório,False,False,0.0,39,40
+423,15,2,True,1,Busca,True,False,1.0,0,40
+424,15,2,True,0,Busca,True,False,1.0,0,12
+424,15,2,True,1,Aleatório,False,False,0.0,8,12
+425,15,2,True,0,Aleatório,True,False,1.0,0,11
+425,15,2,True,1,Monte Carlo,False,False,0.0,6,11
+426,15,2,True,0,Monte Carlo,False,False,0.0,14,26
+426,15,2,True,1,Aleatório,True,False,1.0,0,26
+427,15,2,True,0,Guloso,False,False,0.0,74,33
+427,15,2,True,1,Busca,True,False,1.0,10,33
+428,15,2,True,0,Busca,False,False,0.0,60,27
+428,15,2,True,1,Guloso,True,False,1.0,0,27
+429,15,2,True,0,Guloso,False,False,0.0,3,9
+429,15,2,True,1,Monte Carlo,True,False,1.0,0,9
+430,15,2,True,0,Monte Carlo,False,False,0.0,60,27
+430,15,2,True,1,Guloso,True,False,1.0,0,27
+431,15,2,True,0,Busca,True,False,1.0,0,21
+431,15,2,True,1,Monte Carlo,False,False,0.0,25,21
+432,15,2,True,0,Monte Carlo,True,False,1.0,0,46
+432,15,2,True,1,Busca,False,False,0.0,36,46
+433,16,2,True,0,Aleatório,False,False,0.0,15,22
+433,16,2,True,1,Guloso,True,False,1.0,0,22
+434,16,2,True,0,Guloso,False,False,0.0,33,13
+434,16,2,True,1,Aleatório,True,False,1.0,0,13
+435,16,2,True,0,Aleatório,False,False,0.0,33,13
+435,16,2,True,1,Busca,True,False,1.0,0,13
+436,16,2,True,0,Busca,True,False,1.0,0,16
+436,16,2,True,1,Aleatório,False,False,0.0,12,16
+437,16,2,True,0,Aleatório,False,False,0.0,33,13
+437,16,2,True,1,Monte Carlo,True,False,1.0,0,13
+438,16,2,True,0,Monte Carlo,True,False,1.0,0,20
+438,16,2,True,1,Aleatório,False,False,0.0,37,20
+439,16,2,True,0,Guloso,False,False,0.0,6,15
+439,16,2,True,1,Busca,True,False,1.0,0,15
+440,16,2,True,0,Busca,False,False,0.0,31,17
+440,16,2,True,1,Guloso,True,False,1.0,0,17
+441,16,2,True,0,Guloso,False,False,0.0,24,20
+441,16,2,True,1,Monte Carlo,True,False,1.0,0,20
+442,16,2,True,0,Monte Carlo,False,False,0.0,5,13
+442,16,2,True,1,Guloso,True,False,1.0,0,13
+443,16,2,True,0,Busca,False,False,0.0,31,17
+443,16,2,True,1,Monte Carlo,True,False,1.0,0,17
+444,16,2,True,0,Monte Carlo,False,False,0.0,33,13
+444,16,2,True,1,Busca,True,False,1.0,0,13
+445,17,2,True,0,Aleatório,True,False,1.0,0,11
+445,17,2,True,1,Guloso,False,False,0.0,7,11
+446,17,2,True,0,Guloso,True,False,1.0,0,13
+446,17,2,True,1,Aleatório,False,False,0.0,18,13
+447,17,2,True,0,Aleatório,False,False,0.0,36,37
+447,17,2,True,1,Busca,True,False,1.0,16,37
+448,17,2,True,0,Busca,True,False,1.0,0,48
+448,17,2,True,1,Aleatório,False,False,0.0,0,48
+449,17,2,True,0,Aleatório,True,False,1.0,0,11
+449,17,2,True,1,Monte Carlo,False,False,0.0,7,11
+450,17,2,True,0,Monte Carlo,True,False,1.0,0,14
+450,17,2,True,1,Aleatório,False,False,0.0,27,14
+451,17,2,True,0,Guloso,False,False,0.0,6,9
+451,17,2,True,1,Busca,True,False,1.0,0,9
+452,17,2,True,0,Busca,True,False,1.0,0,46
+452,17,2,True,1,Guloso,False,False,0.0,1,46
+453,17,2,True,0,Guloso,True,False,1.0,0,13
+453,17,2,True,1,Monte Carlo,False,False,0.0,18,13
+454,17,2,True,0,Monte Carlo,False,False,0.0,53,24
+454,17,2,True,1,Guloso,True,False,1.0,0,24
+455,17,2,True,0,Busca,False,True,0.5,45,33
+455,17,2,True,1,Monte Carlo,False,True,0.5,45,33
+456,17,2,True,0,Monte Carlo,True,False,1.0,0,13
+456,17,2,True,1,Busca,False,False,0.0,15,13
+457,18,2,True,0,Aleatório,True,False,1.0,0,41
+457,18,2,True,1,Guloso,False,False,0.0,1,41
+458,18,2,True,0,Guloso,True,False,1.0,0,10
+458,18,2,True,1,Aleatório,False,False,0.0,13,10
+459,18,2,True,0,Aleatório,False,False,0.0,15,42
+459,18,2,True,1,Busca,True,False,1.0,1,42
+460,18,2,True,0,Busca,True,False,1.0,0,10
+460,18,2,True,1,Aleatório,False,False,0.0,13,10
+461,18,2,True,0,Aleatório,False,False,0.0,15,42
+461,18,2,True,1,Monte Carlo,True,False,1.0,1,42
+462,18,2,True,0,Monte Carlo,False,False,0.0,19,40
+462,18,2,True,1,Aleatório,True,False,1.0,0,40
+463,18,2,True,0,Guloso,False,False,0.0,19,18
+463,18,2,True,1,Busca,True,False,1.0,0,18
+464,18,2,True,0,Busca,True,False,1.0,0,17
+464,18,2,True,1,Guloso,False,False,0.0,18,17
+465,18,2,True,0,Guloso,False,False,0.0,19,18
+465,18,2,True,1,Monte Carlo,True,False,1.0,0,18
+466,18,2,True,0,Monte Carlo,True,False,1.0,0,41
+466,18,2,True,1,Guloso,False,False,0.0,1,41
+467,18,2,True,0,Busca,True,False,1.0,0,10
+467,18,2,True,1,Monte Carlo,False,False,0.0,13,10
+468,18,2,True,0,Monte Carlo,True,False,1.0,0,41
+468,18,2,True,1,Busca,False,False,0.0,3,41
+469,19,2,True,0,Aleatório,True,False,1.0,0,12
+469,19,2,True,1,Guloso,False,False,0.0,3,12
+470,19,2,True,0,Guloso,False,False,0.0,24,23
+470,19,2,True,1,Aleatório,True,False,1.0,0,23
+471,19,2,True,0,Aleatório,True,False,1.0,0,15
+471,19,2,True,1,Busca,False,False,0.0,32,15
+472,19,2,True,0,Busca,True,False,1.0,0,12
+472,19,2,True,1,Aleatório,False,False,0.0,7,12
+473,19,2,True,0,Aleatório,True,False,1.0,0,15
+473,19,2,True,1,Monte Carlo,False,False,0.0,32,15
+474,19,2,True,0,Monte Carlo,True,False,1.0,3,28
+474,19,2,True,1,Aleatório,False,False,0.0,99,28
+475,19,2,True,0,Guloso,True,False,1.0,0,15
+475,19,2,True,1,Busca,False,False,0.0,30,15
+476,19,2,True,0,Busca,True,False,1.0,0,11
+476,19,2,True,1,Guloso,False,False,0.0,3,11
+477,19,2,True,0,Guloso,True,False,1.0,0,15
+477,19,2,True,1,Monte Carlo,False,False,0.0,33,15
+478,19,2,True,0,Monte Carlo,True,False,1.0,0,15
+478,19,2,True,1,Guloso,False,False,0.0,32,15
+479,19,2,True,0,Busca,True,False,1.0,0,11
+479,19,2,True,1,Monte Carlo,False,False,0.0,7,11
+480,19,2,True,0,Monte Carlo,True,False,1.0,0,15
+480,19,2,True,1,Busca,False,False,0.0,30,15
+481,0,3,False,0,Aleatório,False,False,0.0,19,15
+481,0,3,False,1,Guloso,False,False,0.0,25,15
+481,0,3,False,2,Busca,True,False,1.0,0,15
+482,0,3,False,0,Guloso,False,False,0.0,4,17
+482,0,3,False,1,Busca,True,False,1.0,0,17
+482,0,3,False,2,Aleatório,False,False,0.0,2,17
+483,0,3,False,0,Busca,False,False,0.0,4,15
+483,0,3,False,1,Aleatório,False,False,0.0,6,15
+483,0,3,False,2,Guloso,True,False,1.0,0,15
+484,0,3,False,0,Aleatório,False,False,0.0,19,15
+484,0,3,False,1,Guloso,False,False,0.0,25,15
+484,0,3,False,2,Monte Carlo,True,False,1.0,0,15
+485,0,3,False,0,Guloso,True,False,1.0,0,13
+485,0,3,False,1,Monte Carlo,False,False,0.0,13,13
+485,0,3,False,2,Aleatório,False,False,0.0,5,13
+486,0,3,False,0,Monte Carlo,True,False,1.0,0,16
+486,0,3,False,1,Aleatório,False,False,0.0,7,16
+486,0,3,False,2,Guloso,False,False,0.0,5,16
+487,0,3,False,0,Aleatório,False,False,0.0,19,15
+487,0,3,False,1,Busca,False,False,0.0,25,15
+487,0,3,False,2,Monte Carlo,True,False,1.0,0,15
+488,0,3,False,0,Busca,True,False,1.0,0,13
+488,0,3,False,1,Monte Carlo,False,False,0.0,13,13
+488,0,3,False,2,Aleatório,False,False,0.0,5,13
+489,0,3,False,0,Monte Carlo,True,False,1.0,0,16
+489,0,3,False,1,Aleatório,False,False,0.0,7,16
+489,0,3,False,2,Busca,False,False,0.0,5,16
+490,0,3,False,0,Guloso,True,False,1.0,0,16
+490,0,3,False,1,Busca,False,False,0.0,6,16
+490,0,3,False,2,Monte Carlo,False,False,0.0,10,16
+491,0,3,False,0,Busca,False,False,0.0,4,17
+491,0,3,False,1,Monte Carlo,True,False,1.0,0,17
+491,0,3,False,2,Guloso,False,False,0.0,2,17
+492,0,3,False,0,Monte Carlo,False,False,0.0,4,17
+492,0,3,False,1,Guloso,True,False,1.0,0,17
+492,0,3,False,2,Busca,False,False,0.0,2,17
+493,1,3,False,0,Aleatório,True,False,1.0,0,14
+493,1,3,False,1,Guloso,False,False,0.0,12,14
+493,1,3,False,2,Busca,False,False,0.0,0,14
+494,1,3,False,0,Guloso,False,False,0.0,10,18
+494,1,3,False,1,Busca,True,False,1.0,0,18
+494,1,3,False,2,Aleatório,False,False,0.0,4,18
+495,1,3,False,0,Busca,False,False,0.0,7,13
+495,1,3,False,1,Aleatório,False,False,0.0,13,13
+495,1,3,False,2,Guloso,True,False,1.0,0,13
+496,1,3,False,0,Aleatório,False,False,0.0,7,13
+496,1,3,False,1,Guloso,False,False,0.0,13,13
+496,1,3,False,2,Monte Carlo,True,False,1.0,0,13
+497,1,3,False,0,Guloso,False,False,0.0,10,18
+497,1,3,False,1,Monte Carlo,True,False,1.0,0,18
+497,1,3,False,2,Aleatório,False,False,0.0,4,18
+498,1,3,False,0,Monte Carlo,False,False,0.0,7,13
+498,1,3,False,1,Aleatório,False,False,0.0,13,13
+498,1,3,False,2,Guloso,True,False,1.0,0,13
+499,1,3,False,0,Aleatório,False,False,0.0,10,16
+499,1,3,False,1,Busca,False,False,0.0,8,16
+499,1,3,False,2,Monte Carlo,True,False,1.0,0,16
+500,1,3,False,0,Busca,False,False,0.0,21,13
+500,1,3,False,1,Monte Carlo,False,False,0.0,21,13
+500,1,3,False,2,Aleatório,True,False,1.0,0,13
+501,1,3,False,0,Monte Carlo,True,False,1.0,0,14
+501,1,3,False,1,Aleatório,False,False,0.0,13,14
+501,1,3,False,2,Busca,False,False,0.0,0,14
+502,1,3,False,0,Guloso,False,False,0.0,12,12
+502,1,3,False,1,Busca,False,False,0.0,8,12
+502,1,3,False,2,Monte Carlo,True,False,1.0,5,12
+503,1,3,False,0,Busca,False,False,0.0,10,16
+503,1,3,False,1,Monte Carlo,False,False,0.0,8,16
+503,1,3,False,2,Guloso,True,False,1.0,0,16
+504,1,3,False,0,Monte Carlo,True,False,1.0,5,8
+504,1,3,False,1,Guloso,False,False,0.0,18,8
+504,1,3,False,2,Busca,False,False,0.0,6,8
+505,2,3,False,0,Aleatório,True,False,1.0,0,13
+505,2,3,False,1,Guloso,False,False,0.0,4,13
+505,2,3,False,2,Busca,False,False,0.0,2,13
+506,2,3,False,0,Guloso,False,False,0.0,21,9
+506,2,3,False,1,Busca,False,False,0.0,26,9
+506,2,3,False,2,Aleatório,True,False,1.0,6,9
+507,2,3,False,0,Busca,True,False,1.0,0,19
+507,2,3,False,1,Aleatório,False,False,0.0,9,19
+507,2,3,False,2,Guloso,False,False,0.0,2,19
+508,2,3,False,0,Aleatório,True,False,1.0,0,13
+508,2,3,False,1,Guloso,False,False,0.0,4,13
+508,2,3,False,2,Monte Carlo,False,False,0.0,8,13
+509,2,3,False,0,Guloso,False,False,0.0,11,12
+509,2,3,False,1,Monte Carlo,False,False,0.0,16,12
+509,2,3,False,2,Aleatório,True,False,1.0,6,12
+510,2,3,False,0,Monte Carlo,False,False,0.0,12,14
+510,2,3,False,1,Aleatório,True,False,1.0,0,14
+510,2,3,False,2,Guloso,False,False,0.0,15,14
+511,2,3,False,0,Aleatório,False,False,0.0,12,20
+511,2,3,False,1,Busca,True,False,1.0,0,20
+511,2,3,False,2,Monte Carlo,False,False,0.0,14,20
+512,2,3,False,0,Busca,False,False,0.0,11,12
+512,2,3,False,1,Monte Carlo,False,False,0.0,16,12
+512,2,3,False,2,Aleatório,True,False,1.0,6,12
+513,2,3,False,0,Monte Carlo,False,False,0.0,12,17
+513,2,3,False,1,Aleatório,True,False,1.0,0,17
+513,2,3,False,2,Busca,False,False,0.0,14,17
+514,2,3,False,0,Guloso,False,False,0.0,22,9
+514,2,3,False,1,Busca,False,False,0.0,33,9
+514,2,3,False,2,Monte Carlo,True,False,1.0,6,9
+515,2,3,False,0,Busca,True,False,1.0,0,22
+515,2,3,False,1,Monte Carlo,False,False,0.0,7,22
+515,2,3,False,2,Guloso,False,False,0.0,2,22
+516,2,3,False,0,Monte Carlo,False,False,0.0,12,17
+516,2,3,False,1,Guloso,True,False,1.0,0,17
+516,2,3,False,2,Busca,False,False,0.0,14,17
+517,3,3,False,0,Aleatório,True,False,1.0,0,14
+517,3,3,False,1,Guloso,False,False,0.0,3,14
+517,3,3,False,2,Busca,False,False,0.0,4,14
+518,3,3,False,0,Guloso,False,False,0.0,12,13
+518,3,3,False,1,Busca,False,False,0.0,5,13
+518,3,3,False,2,Aleatório,True,False,1.0,0,13
+519,3,3,False,0,Busca,True,False,1.0,12,8
+519,3,3,False,1,Aleatório,False,False,0.0,21,8
+519,3,3,False,2,Guloso,False,False,0.0,14,8
+520,3,3,False,0,Aleatório,True,False,1.0,0,14
+520,3,3,False,1,Guloso,False,False,0.0,3,14
+520,3,3,False,2,Monte Carlo,False,False,0.0,4,14
+521,3,3,False,0,Guloso,False,False,0.0,12,13
+521,3,3,False,1,Monte Carlo,False,False,0.0,5,13
+521,3,3,False,2,Aleatório,True,False,1.0,0,13
+522,3,3,False,0,Monte Carlo,False,False,0.0,12,12
+522,3,3,False,1,Aleatório,False,False,0.0,10,12
+522,3,3,False,2,Guloso,True,False,1.0,3,12
+523,3,3,False,0,Aleatório,True,False,1.0,0,17
+523,3,3,False,1,Busca,False,False,0.0,10,17
+523,3,3,False,2,Monte Carlo,False,False,0.0,5,17
+524,3,3,False,0,Busca,False,False,0.0,5,13
+524,3,3,False,1,Monte Carlo,False,False,0.0,10,13
+524,3,3,False,2,Aleatório,True,False,1.0,0,13
+525,3,3,False,0,Monte Carlo,False,False,0.0,12,12
+525,3,3,False,1,Aleatório,False,False,0.0,10,12
+525,3,3,False,2,Busca,True,False,1.0,3,12
+526,3,3,False,0,Guloso,False,False,0.0,7,15
+526,3,3,False,1,Busca,True,False,1.0,0,15
+526,3,3,False,2,Monte Carlo,False,False,0.0,3,15
+527,3,3,False,0,Busca,True,False,1.0,12,8
+527,3,3,False,1,Monte Carlo,False,False,0.0,21,8
+527,3,3,False,2,Guloso,False,False,0.0,14,8
+528,3,3,False,0,Monte Carlo,False,False,0.0,1,15
+528,3,3,False,1,Guloso,True,False,1.0,0,15
+528,3,3,False,2,Busca,False,False,0.0,2,15
+529,4,3,False,0,Aleatório,False,False,0.0,6,14
+529,4,3,False,1,Guloso,True,False,1.0,0,14
+529,4,3,False,2,Busca,False,False,0.0,0,14
+530,4,3,False,0,Guloso,False,False,0.0,10,14
+530,4,3,False,1,Busca,True,False,1.0,0,14
+530,4,3,False,2,Aleatório,False,False,0.0,9,14
+531,4,3,False,0,Busca,False,False,0.0,12,15
+531,4,3,False,1,Aleatório,False,False,0.0,16,15
+531,4,3,False,2,Guloso,True,False,1.0,0,15
+532,4,3,False,0,Aleatório,False,False,0.0,6,14
+532,4,3,False,1,Guloso,True,False,1.0,0,14
+532,4,3,False,2,Monte Carlo,False,False,0.0,2,14
+533,4,3,False,0,Guloso,False,False,0.0,6,14
+533,4,3,False,1,Monte Carlo,True,False,1.0,0,14
+533,4,3,False,2,Aleatório,False,False,0.0,0,14
+534,4,3,False,0,Monte Carlo,False,False,0.0,10,15
+534,4,3,False,1,Aleatório,False,False,0.0,4,15
+534,4,3,False,2,Guloso,True,False,1.0,0,15
+535,4,3,False,0,Aleatório,False,False,0.0,10,14
+535,4,3,False,1,Busca,True,False,1.0,0,14
+535,4,3,False,2,Monte Carlo,False,False,0.0,9,14
+536,4,3,False,0,Busca,True,False,1.0,0,16
+536,4,3,False,1,Monte Carlo,False,False,0.0,7,16
+536,4,3,False,2,Aleatório,False,False,0.0,0,16
+537,4,3,False,0,Monte Carlo,True,False,1.0,0,16
+537,4,3,False,1,Aleatório,False,False,0.0,4,16
+537,4,3,False,2,Busca,False,False,0.0,9,16
+538,4,3,False,0,Guloso,False,False,0.0,10,14
+538,4,3,False,1,Busca,True,False,1.0,0,14
+538,4,3,False,2,Monte Carlo,False,False,0.0,9,14
+539,4,3,False,0,Busca,False,False,0.0,12,15
+539,4,3,False,1,Monte Carlo,False,False,0.0,12,15
+539,4,3,False,2,Guloso,True,False,1.0,0,15
+540,4,3,False,0,Monte Carlo,False,False,0.0,4,14
+540,4,3,False,1,Guloso,True,False,1.0,0,14
+540,4,3,False,2,Busca,False,False,0.0,0,14
+541,5,3,False,0,Aleatório,False,False,0.0,21,10
+541,5,3,False,1,Guloso,True,False,1.0,4,10
+541,5,3,False,2,Busca,False,False,0.0,9,10
+542,5,3,False,0,Guloso,False,False,0.0,4,13
+542,5,3,False,1,Busca,True,False,1.0,0,13
+542,5,3,False,2,Aleatório,False,False,0.0,12,13
+543,5,3,False,0,Busca,False,False,0.0,24,11
+543,5,3,False,1,Aleatório,False,False,0.0,4,11
+543,5,3,False,2,Guloso,True,False,1.0,3,11
+544,5,3,False,0,Aleatório,True,False,1.0,0,15
+544,5,3,False,1,Guloso,False,False,0.0,2,15
+544,5,3,False,2,Monte Carlo,False,False,0.0,3,15
+545,5,3,False,0,Guloso,False,False,0.0,4,13
+545,5,3,False,1,Monte Carlo,True,False,1.0,0,13
+545,5,3,False,2,Aleatório,False,False,0.0,12,13
+546,5,3,False,0,Monte Carlo,False,False,0.0,24,11
+546,5,3,False,1,Aleatório,False,False,0.0,4,11
+546,5,3,False,2,Guloso,True,False,1.0,3,11
+547,5,3,False,0,Aleatório,True,False,1.0,0,15
+547,5,3,False,1,Busca,False,False,0.0,2,15
+547,5,3,False,2,Monte Carlo,False,False,0.0,3,15
+548,5,3,False,0,Busca,True,False,1.0,0,15
+548,5,3,False,1,Monte Carlo,False,False,0.0,2,15
+548,5,3,False,2,Aleatório,False,False,0.0,6,15
+549,5,3,False,0,Monte Carlo,True,False,1.0,0,15
+549,5,3,False,1,Aleatório,False,False,0.0,2,15
+549,5,3,False,2,Busca,False,False,0.0,6,15
+550,5,3,False,0,Guloso,False,False,0.0,6,13
+550,5,3,False,1,Busca,True,False,1.0,4,13
+550,5,3,False,2,Monte Carlo,False,False,0.0,9,13
+551,5,3,False,0,Busca,False,False,0.0,4,12
+551,5,3,False,1,Monte Carlo,True,False,1.0,2,12
+551,5,3,False,2,Guloso,False,False,0.0,9,12
+552,5,3,False,0,Monte Carlo,False,False,0.0,14,9
+552,5,3,False,1,Guloso,False,False,0.0,13,9
+552,5,3,False,2,Busca,True,False,1.0,9,9
+553,6,3,False,0,Aleatório,True,False,1.0,9,9
+553,6,3,False,1,Guloso,False,False,0.0,12,9
+553,6,3,False,2,Busca,False,False,0.0,16,9
+554,6,3,False,0,Guloso,True,False,1.0,7,9
+554,6,3,False,1,Busca,False,False,0.0,14,9
+554,6,3,False,2,Aleatório,False,False,0.0,16,9
+555,6,3,False,0,Busca,False,False,0.0,6,13
+555,6,3,False,1,Aleatório,False,False,0.0,11,13
+555,6,3,False,2,Guloso,True,False,1.0,0,13
+556,6,3,False,0,Aleatório,False,True,0.5,6,14
+556,6,3,False,1,Guloso,False,True,0.5,11,14
+556,6,3,False,2,Monte Carlo,False,True,0.5,6,14
+557,6,3,False,0,Guloso,True,False,1.0,7,11
+557,6,3,False,1,Monte Carlo,False,False,0.0,17,11
+557,6,3,False,2,Aleatório,False,False,0.0,9,11
+558,6,3,False,0,Monte Carlo,False,False,0.0,6,13
+558,6,3,False,1,Aleatório,False,False,0.0,11,13
+558,6,3,False,2,Guloso,True,False,1.0,0,13
+559,6,3,False,0,Aleatório,False,False,0.0,4,15
+559,6,3,False,1,Busca,True,False,1.0,0,15
+559,6,3,False,2,Monte Carlo,False,False,0.0,6,15
+560,6,3,False,0,Busca,False,False,0.0,6,15
+560,6,3,False,1,Monte Carlo,True,False,1.0,4,15
+560,6,3,False,2,Aleatório,False,False,0.0,6,15
+561,6,3,False,0,Monte Carlo,False,True,0.5,6,11
+561,6,3,False,1,Aleatório,False,True,0.5,11,11
+561,6,3,False,2,Busca,False,True,0.5,6,11
+562,6,3,False,0,Guloso,False,True,0.5,7,12
+562,6,3,False,1,Busca,False,True,0.5,7,12
+562,6,3,False,2,Monte Carlo,False,True,0.5,12,12
+563,6,3,False,0,Busca,False,False,0.0,6,15
+563,6,3,False,1,Monte Carlo,True,False,1.0,4,15
+563,6,3,False,2,Guloso,False,False,0.0,6,15
+564,6,3,False,0,Monte Carlo,False,True,0.5,6,11
+564,6,3,False,1,Guloso,False,True,0.5,11,11
+564,6,3,False,2,Busca,False,True,0.5,6,11
+565,7,3,False,0,Aleatório,True,False,1.0,0,15
+565,7,3,False,1,Guloso,False,False,0.0,0,15
+565,7,3,False,2,Busca,False,False,0.0,2,15
+566,7,3,False,0,Guloso,False,False,0.0,3,12
+566,7,3,False,1,Busca,False,False,0.0,8,12
+566,7,3,False,2,Aleatório,True,False,1.0,2,12
+567,7,3,False,0,Busca,True,False,1.0,0,15
+567,7,3,False,1,Aleatório,False,False,0.0,8,15
+567,7,3,False,2,Guloso,False,False,0.0,9,15
+568,7,3,False,0,Aleatório,True,False,1.0,0,15
+568,7,3,False,1,Guloso,False,False,0.0,0,15
+568,7,3,False,2,Monte Carlo,False,False,0.0,2,15
+569,7,3,False,0,Guloso,False,False,0.0,3,12
+569,7,3,False,1,Monte Carlo,False,False,0.0,8,12
+569,7,3,False,2,Aleatório,True,False,1.0,2,12
+570,7,3,False,0,Monte Carlo,True,False,1.0,0,15
+570,7,3,False,1,Aleatório,False,False,0.0,8,15
+570,7,3,False,2,Guloso,False,False,0.0,2,15
+571,7,3,False,0,Aleatório,True,False,1.0,0,15
+571,7,3,False,1,Busca,False,False,0.0,0,15
+571,7,3,False,2,Monte Carlo,False,False,0.0,2,15
+572,7,3,False,0,Busca,False,False,0.0,3,14
+572,7,3,False,1,Monte Carlo,False,False,0.0,8,14
+572,7,3,False,2,Aleatório,True,False,1.0,0,14
+573,7,3,False,0,Monte Carlo,True,False,1.0,0,15
+573,7,3,False,1,Aleatório,False,False,0.0,8,15
+573,7,3,False,2,Busca,False,False,0.0,2,15
+574,7,3,False,0,Guloso,False,False,0.0,3,13
+574,7,3,False,1,Busca,True,False,1.0,0,13
+574,7,3,False,2,Monte Carlo,False,False,0.0,4,13
+575,7,3,False,0,Busca,True,False,1.0,0,15
+575,7,3,False,1,Monte Carlo,False,False,0.0,0,15
+575,7,3,False,2,Guloso,False,False,0.0,9,15
+576,7,3,False,0,Monte Carlo,False,False,0.0,11,14
+576,7,3,False,1,Guloso,False,False,0.0,0,14
+576,7,3,False,2,Busca,True,False,1.0,0,14
+577,8,3,False,0,Aleatório,True,False,1.0,0,13
+577,8,3,False,1,Guloso,False,False,0.0,11,13
+577,8,3,False,2,Busca,False,False,0.0,6,13
+578,8,3,False,0,Guloso,False,False,0.0,10,12
+578,8,3,False,1,Busca,False,False,0.0,14,12
+578,8,3,False,2,Aleatório,True,False,1.0,5,12
+579,8,3,False,0,Busca,False,False,0.0,12,13
+579,8,3,False,1,Aleatório,False,False,0.0,11,13
+579,8,3,False,2,Guloso,True,False,1.0,6,13
+580,8,3,False,0,Aleatório,True,False,1.0,0,13
+580,8,3,False,1,Guloso,False,False,0.0,11,13
+580,8,3,False,2,Monte Carlo,False,False,0.0,6,13
+581,8,3,False,0,Guloso,True,False,1.0,0,13
+581,8,3,False,1,Monte Carlo,False,False,0.0,11,13
+581,8,3,False,2,Aleatório,False,False,0.0,6,13
+582,8,3,False,0,Monte Carlo,True,False,1.0,0,13
+582,8,3,False,1,Aleatório,False,False,0.0,17,13
+582,8,3,False,2,Guloso,False,False,0.0,16,13
+583,8,3,False,0,Aleatório,False,False,0.0,13,15
+583,8,3,False,1,Busca,False,False,0.0,13,15
+583,8,3,False,2,Monte Carlo,True,False,1.0,0,15
+584,8,3,False,0,Busca,False,False,0.0,12,9
+584,8,3,False,1,Monte Carlo,True,False,1.0,8,9
+584,8,3,False,2,Aleatório,False,False,0.0,15,9
+585,8,3,False,0,Monte Carlo,True,False,1.0,7,20
+585,8,3,False,1,Aleatório,False,False,0.0,8,20
+585,8,3,False,2,Busca,False,False,0.0,10,20
+586,8,3,False,0,Guloso,False,False,0.0,12,11
+586,8,3,False,1,Busca,True,False,1.0,8,11
+586,8,3,False,2,Monte Carlo,False,False,0.0,15,11
+587,8,3,False,0,Busca,False,False,0.0,12,13
+587,8,3,False,1,Monte Carlo,False,False,0.0,11,13
+587,8,3,False,2,Guloso,True,False,1.0,6,13
+588,8,3,False,0,Monte Carlo,True,False,1.0,7,23
+588,8,3,False,1,Guloso,False,False,0.0,8,23
+588,8,3,False,2,Busca,False,False,0.0,10,23
+589,9,3,False,0,Aleatório,False,False,0.0,14,10
+589,9,3,False,1,Guloso,False,False,0.0,34,10
+589,9,3,False,2,Busca,True,False,1.0,9,10
+590,9,3,False,0,Guloso,True,False,1.0,0,13
+590,9,3,False,1,Busca,False,False,0.0,12,13
+590,9,3,False,2,Aleatório,False,False,0.0,13,13
+591,9,3,False,0,Busca,True,False,1.0,0,16
+591,9,3,False,1,Aleatório,False,False,0.0,12,16
+591,9,3,False,2,Guloso,False,False,0.0,13,16
+592,9,3,False,0,Aleatório,False,False,0.0,14,10
+592,9,3,False,1,Guloso,False,False,0.0,34,10
+592,9,3,False,2,Monte Carlo,True,False,1.0,9,10
+593,9,3,False,0,Guloso,False,False,0.0,1,15
+593,9,3,False,1,Monte Carlo,False,False,0.0,5,15
+593,9,3,False,2,Aleatório,True,False,1.0,0,15
+594,9,3,False,0,Monte Carlo,True,False,1.0,2,14
+594,9,3,False,1,Aleatório,False,False,0.0,8,14
+594,9,3,False,2,Guloso,False,False,0.0,3,14
+595,9,3,False,0,Aleatório,False,False,0.0,14,11
+595,9,3,False,1,Busca,True,False,1.0,8,11
+595,9,3,False,2,Monte Carlo,False,False,0.0,9,11
+596,9,3,False,0,Busca,True,False,1.0,4,10
+596,9,3,False,1,Monte Carlo,False,False,0.0,15,10
+596,9,3,False,2,Aleatório,False,False,0.0,16,10
+597,9,3,False,0,Monte Carlo,False,False,0.0,5,14
+597,9,3,False,1,Aleatório,True,False,1.0,0,14
+597,9,3,False,2,Busca,False,False,0.0,7,14
+598,9,3,False,0,Guloso,True,False,1.0,0,13
+598,9,3,False,1,Busca,False,False,0.0,12,13
+598,9,3,False,2,Monte Carlo,False,False,0.0,13,13
+599,9,3,False,0,Busca,True,False,1.0,4,10
+599,9,3,False,1,Monte Carlo,False,False,0.0,15,10
+599,9,3,False,2,Guloso,False,False,0.0,16,10
+600,9,3,False,0,Monte Carlo,False,False,0.0,5,14
+600,9,3,False,1,Guloso,True,False,1.0,0,14
+600,9,3,False,2,Busca,False,False,0.0,7,14
+601,10,3,False,0,Aleatório,True,False,1.0,0,14
+601,10,3,False,1,Guloso,False,False,0.0,4,14
+601,10,3,False,2,Busca,False,False,0.0,1,14
+602,10,3,False,0,Guloso,False,False,0.0,3,12
+602,10,3,False,1,Busca,False,False,0.0,5,12
+602,10,3,False,2,Aleatório,True,False,1.0,2,12
+603,10,3,False,0,Busca,False,False,0.0,13,13
+603,10,3,False,1,Aleatório,False,False,0.0,13,13
+603,10,3,False,2,Guloso,True,False,1.0,0,13
+604,10,3,False,0,Aleatório,False,False,0.0,9,9
+604,10,3,False,1,Guloso,False,False,0.0,9,9
+604,10,3,False,2,Monte Carlo,True,False,1.0,4,9
+605,10,3,False,0,Guloso,False,False,0.0,19,3
+605,10,3,False,1,Monte Carlo,False,False,0.0,26,3
+605,10,3,False,2,Aleatório,True,False,1.0,15,3
+606,10,3,False,0,Monte Carlo,False,False,0.0,7,11
+606,10,3,False,1,Aleatório,False,False,0.0,18,11
+606,10,3,False,2,Guloso,True,False,1.0,1,11
+607,10,3,False,0,Aleatório,False,False,0.0,16,13
+607,10,3,False,1,Busca,False,False,0.0,9,13
+607,10,3,False,2,Monte Carlo,True,False,1.0,0,13
+608,10,3,False,0,Busca,False,False,0.0,19,3
+608,10,3,False,1,Monte Carlo,False,False,0.0,26,3
+608,10,3,False,2,Aleatório,True,False,1.0,15,3
+609,10,3,False,0,Monte Carlo,False,False,0.0,16,10
+609,10,3,False,1,Aleatório,False,False,0.0,14,10
+609,10,3,False,2,Busca,True,False,1.0,2,10
+610,10,3,False,0,Guloso,True,False,1.0,3,12
+610,10,3,False,1,Busca,False,False,0.0,5,12
+610,10,3,False,2,Monte Carlo,False,False,0.0,12,12
+611,10,3,False,0,Busca,False,False,0.0,3,12
+611,10,3,False,1,Monte Carlo,False,False,0.0,4,12
+611,10,3,False,2,Guloso,True,False,1.0,1,12
+612,10,3,False,0,Monte Carlo,False,False,0.0,16,6
+612,10,3,False,1,Guloso,False,False,0.0,17,6
+612,10,3,False,2,Busca,True,False,1.0,5,6
+613,11,3,False,0,Aleatório,False,False,0.0,16,12
+613,11,3,False,1,Guloso,False,False,0.0,13,12
+613,11,3,False,2,Busca,True,False,1.0,8,12
+614,11,3,False,0,Guloso,False,False,0.0,7,13
+614,11,3,False,1,Busca,False,False,0.0,12,13
+614,11,3,False,2,Aleatório,True,False,1.0,0,13
+615,11,3,False,0,Busca,False,False,0.0,2,13
+615,11,3,False,1,Aleatório,False,False,0.0,14,13
+615,11,3,False,2,Guloso,True,False,1.0,0,13
+616,11,3,False,0,Aleatório,False,False,0.0,16,13
+616,11,3,False,1,Guloso,False,False,0.0,18,13
+616,11,3,False,2,Monte Carlo,True,False,1.0,0,13
+617,11,3,False,0,Guloso,False,False,0.0,7,13
+617,11,3,False,1,Monte Carlo,False,False,0.0,12,13
+617,11,3,False,2,Aleatório,True,False,1.0,0,13
+618,11,3,False,0,Monte Carlo,False,False,0.0,2,13
+618,11,3,False,1,Aleatório,False,False,0.0,14,13
+618,11,3,False,2,Guloso,True,False,1.0,0,13
+619,11,3,False,0,Aleatório,False,False,0.0,16,16
+619,11,3,False,1,Busca,False,False,0.0,6,16
+619,11,3,False,2,Monte Carlo,True,False,1.0,0,16
+620,11,3,False,0,Busca,False,False,0.0,16,18
+620,11,3,False,1,Monte Carlo,True,False,1.0,0,18
+620,11,3,False,2,Aleatório,False,False,0.0,8,18
+621,11,3,False,0,Monte Carlo,True,False,1.0,2,14
+621,11,3,False,1,Aleatório,False,False,0.0,20,14
+621,11,3,False,2,Busca,False,False,0.0,17,14
+622,11,3,False,0,Guloso,False,False,0.0,16,16
+622,11,3,False,1,Busca,False,False,0.0,6,16
+622,11,3,False,2,Monte Carlo,True,False,1.0,0,16
+623,11,3,False,0,Busca,False,False,0.0,7,12
+623,11,3,False,1,Monte Carlo,True,False,1.0,5,12
+623,11,3,False,2,Guloso,False,False,0.0,9,12
+624,11,3,False,0,Monte Carlo,True,False,1.0,2,14
+624,11,3,False,1,Guloso,False,False,0.0,20,14
+624,11,3,False,2,Busca,False,False,0.0,17,14
+625,12,3,False,0,Aleatório,False,False,0.0,2,15
+625,12,3,False,1,Guloso,True,False,1.0,0,15
+625,12,3,False,2,Busca,False,False,0.0,5,15
+626,12,3,False,0,Guloso,False,False,0.0,1,15
+626,12,3,False,1,Busca,True,False,1.0,0,15
+626,12,3,False,2,Aleatório,False,False,0.0,2,15
+627,12,3,False,0,Busca,False,False,0.0,2,15
+627,12,3,False,1,Aleatório,True,False,1.0,0,15
+627,12,3,False,2,Guloso,False,False,0.0,5,15
+628,12,3,False,0,Aleatório,True,False,1.0,1,11
+628,12,3,False,1,Guloso,False,False,0.0,19,11
+628,12,3,False,2,Monte Carlo,False,False,0.0,7,11
+629,12,3,False,0,Guloso,False,False,0.0,3,15
+629,12,3,False,1,Monte Carlo,True,False,1.0,0,15
+629,12,3,False,2,Aleatório,False,False,0.0,17,15
+630,12,3,False,0,Monte Carlo,False,False,0.0,8,15
+630,12,3,False,1,Aleatório,True,False,1.0,0,15
+630,12,3,False,2,Guloso,False,False,0.0,5,15
+631,12,3,False,0,Aleatório,False,False,0.0,1,15
+631,12,3,False,1,Busca,True,False,1.0,0,15
+631,12,3,False,2,Monte Carlo,False,False,0.0,12,15
+632,12,3,False,0,Busca,False,False,0.0,7,15
+632,12,3,False,1,Monte Carlo,True,False,1.0,0,15
+632,12,3,False,2,Aleatório,False,False,0.0,17,15
+633,12,3,False,0,Monte Carlo,False,False,0.0,2,15
+633,12,3,False,1,Aleatório,True,False,1.0,0,15
+633,12,3,False,2,Busca,False,False,0.0,5,15
+634,12,3,False,0,Guloso,False,False,0.0,1,15
+634,12,3,False,1,Busca,True,False,1.0,0,15
+634,12,3,False,2,Monte Carlo,False,False,0.0,12,15
+635,12,3,False,0,Busca,False,False,0.0,3,15
+635,12,3,False,1,Monte Carlo,True,False,1.0,0,15
+635,12,3,False,2,Guloso,False,False,0.0,5,15
+636,12,3,False,0,Monte Carlo,False,False,0.0,2,15
+636,12,3,False,1,Guloso,True,False,1.0,0,15
+636,12,3,False,2,Busca,False,False,0.0,5,15
+637,13,3,False,0,Aleatório,False,False,0.0,7,18
+637,13,3,False,1,Guloso,True,False,1.0,0,18
+637,13,3,False,2,Busca,False,False,0.0,6,18
+638,13,3,False,0,Guloso,False,False,0.0,10,9
+638,13,3,False,1,Busca,True,False,1.0,5,9
+638,13,3,False,2,Aleatório,False,False,0.0,19,9
+639,13,3,False,0,Busca,True,False,1.0,0,14
+639,13,3,False,1,Aleatório,False,False,0.0,8,14
+639,13,3,False,2,Guloso,False,False,0.0,12,14
+640,13,3,False,0,Aleatório,False,False,0.0,3,16
+640,13,3,False,1,Guloso,False,False,0.0,1,16
+640,13,3,False,2,Monte Carlo,True,False,1.0,0,16
+641,13,3,False,0,Guloso,False,False,0.0,3,16
+641,13,3,False,1,Monte Carlo,False,False,0.0,1,16
+641,13,3,False,2,Aleatório,True,False,1.0,0,16
+642,13,3,False,0,Monte Carlo,True,False,1.0,9,8
+642,13,3,False,1,Aleatório,False,False,0.0,17,8
+642,13,3,False,2,Guloso,False,False,0.0,22,8
+643,13,3,False,0,Aleatório,True,False,1.0,9,8
+643,13,3,False,1,Busca,False,False,0.0,17,8
+643,13,3,False,2,Monte Carlo,False,False,0.0,22,8
+644,13,3,False,0,Busca,False,False,0.0,0,15
+644,13,3,False,1,Monte Carlo,True,False,1.0,0,15
+644,13,3,False,2,Aleatório,False,False,0.0,6,15
+645,13,3,False,0,Monte Carlo,True,False,1.0,9,8
+645,13,3,False,1,Aleatório,False,False,0.0,17,8
+645,13,3,False,2,Busca,False,False,0.0,22,8
+646,13,3,False,0,Guloso,True,False,1.0,9,8
+646,13,3,False,1,Busca,False,False,0.0,17,8
+646,13,3,False,2,Monte Carlo,False,False,0.0,22,8
+647,13,3,False,0,Busca,True,False,1.0,9,8
+647,13,3,False,1,Monte Carlo,False,False,0.0,17,8
+647,13,3,False,2,Guloso,False,False,0.0,22,8
+648,13,3,False,0,Monte Carlo,True,False,1.0,9,8
+648,13,3,False,1,Guloso,False,False,0.0,17,8
+648,13,3,False,2,Busca,False,False,0.0,22,8
+649,14,3,False,0,Aleatório,False,False,0.0,21,14
+649,14,3,False,1,Guloso,False,False,0.0,9,14
+649,14,3,False,2,Busca,True,False,1.0,2,14
+650,14,3,False,0,Guloso,True,False,1.0,0,15
+650,14,3,False,1,Busca,False,False,0.0,5,15
+650,14,3,False,2,Aleatório,False,False,0.0,2,15
+651,14,3,False,0,Busca,True,False,1.0,0,15
+651,14,3,False,1,Aleatório,False,False,0.0,5,15
+651,14,3,False,2,Guloso,False,False,0.0,6,15
+652,14,3,False,0,Aleatório,True,False,1.0,0,15
+652,14,3,False,1,Guloso,False,False,0.0,9,15
+652,14,3,False,2,Monte Carlo,False,False,0.0,8,15
+653,14,3,False,0,Guloso,True,False,1.0,0,15
+653,14,3,False,1,Monte Carlo,False,False,0.0,5,15
+653,14,3,False,2,Aleatório,False,False,0.0,2,15
+654,14,3,False,0,Monte Carlo,True,False,1.0,0,15
+654,14,3,False,1,Aleatório,False,False,0.0,19,15
+654,14,3,False,2,Guloso,False,False,0.0,8,15
+655,14,3,False,0,Aleatório,True,False,1.0,0,15
+655,14,3,False,1,Busca,False,False,0.0,9,15
+655,14,3,False,2,Monte Carlo,False,False,0.0,8,15
+656,14,3,False,0,Busca,True,False,1.0,8,12
+656,14,3,False,1,Monte Carlo,False,False,0.0,9,12
+656,14,3,False,2,Aleatório,False,False,0.0,10,12
+657,14,3,False,0,Monte Carlo,True,False,1.0,0,15
+657,14,3,False,1,Aleatório,False,False,0.0,15,15
+657,14,3,False,2,Busca,False,False,0.0,2,15
+658,14,3,False,0,Guloso,True,False,1.0,0,15
+658,14,3,False,1,Busca,False,False,0.0,5,15
+658,14,3,False,2,Monte Carlo,False,False,0.0,2,15
+659,14,3,False,0,Busca,True,False,1.0,8,12
+659,14,3,False,1,Monte Carlo,False,False,0.0,9,12
+659,14,3,False,2,Guloso,False,False,0.0,10,12
+660,14,3,False,0,Monte Carlo,False,False,0.0,13,13
+660,14,3,False,1,Guloso,True,False,1.0,0,13
+660,14,3,False,2,Busca,False,False,0.0,6,13
+661,15,3,False,0,Aleatório,False,False,0.0,4,14
+661,15,3,False,1,Guloso,False,False,0.0,2,14
+661,15,3,False,2,Busca,True,False,1.0,0,14
+662,15,3,False,0,Guloso,False,False,0.0,5,13
+662,15,3,False,1,Busca,True,False,1.0,0,13
+662,15,3,False,2,Aleatório,False,False,0.0,3,13
+663,15,3,False,0,Busca,False,False,0.0,2,13
+663,15,3,False,1,Aleatório,True,False,1.0,0,13
+663,15,3,False,2,Guloso,False,False,0.0,3,13
+664,15,3,False,0,Aleatório,False,False,0.0,8,12
+664,15,3,False,1,Guloso,False,False,0.0,7,12
+664,15,3,False,2,Monte Carlo,True,False,1.0,3,12
+665,15,3,False,0,Guloso,False,False,0.0,5,13
+665,15,3,False,1,Monte Carlo,True,False,1.0,0,13
+665,15,3,False,2,Aleatório,False,False,0.0,3,13
+666,15,3,False,0,Monte Carlo,False,False,0.0,8,15
+666,15,3,False,1,Aleatório,False,False,0.0,9,15
+666,15,3,False,2,Guloso,True,False,1.0,3,15
+667,15,3,False,0,Aleatório,False,False,0.0,4,14
+667,15,3,False,1,Busca,False,False,0.0,2,14
+667,15,3,False,2,Monte Carlo,True,False,1.0,0,14
+668,15,3,False,0,Busca,False,False,0.0,2,16
+668,15,3,False,1,Monte Carlo,True,False,1.0,0,16
+668,15,3,False,2,Aleatório,False,False,0.0,3,16
+669,15,3,False,0,Monte Carlo,False,False,0.0,8,15
+669,15,3,False,1,Aleatório,False,False,0.0,9,15
+669,15,3,False,2,Busca,True,False,1.0,3,15
+670,15,3,False,0,Guloso,False,False,0.0,2,19
+670,15,3,False,1,Busca,True,False,1.0,0,19
+670,15,3,False,2,Monte Carlo,False,False,0.0,3,19
+671,15,3,False,0,Busca,False,False,0.0,2,16
+671,15,3,False,1,Monte Carlo,True,False,1.0,0,16
+671,15,3,False,2,Guloso,False,False,0.0,3,16
+672,15,3,False,0,Monte Carlo,False,False,0.0,3,13
+672,15,3,False,1,Guloso,True,False,1.0,0,13
+672,15,3,False,2,Busca,False,False,0.0,0,13
+673,16,3,False,0,Aleatório,True,False,1.0,16,9
+673,16,3,False,1,Guloso,False,False,0.0,18,9
+673,16,3,False,2,Busca,False,False,0.0,18,9
+674,16,3,False,0,Guloso,True,False,1.0,1,11
+674,16,3,False,1,Busca,False,False,0.0,6,11
+674,16,3,False,2,Aleatório,False,False,0.0,12,11
+675,16,3,False,0,Busca,True,False,1.0,7,9
+675,16,3,False,1,Aleatório,False,False,0.0,10,9
+675,16,3,False,2,Guloso,False,False,0.0,9,9
+676,16,3,False,0,Aleatório,True,False,1.0,16,9
+676,16,3,False,1,Guloso,False,False,0.0,18,9
+676,16,3,False,2,Monte Carlo,False,False,0.0,18,9
+677,16,3,False,0,Guloso,False,False,0.0,1,13
+677,16,3,False,1,Monte Carlo,False,False,0.0,18,13
+677,16,3,False,2,Aleatório,True,False,1.0,0,13
+678,16,3,False,0,Monte Carlo,True,False,1.0,7,9
+678,16,3,False,1,Aleatório,False,False,0.0,10,9
+678,16,3,False,2,Guloso,False,False,0.0,9,9
+679,16,3,False,0,Aleatório,False,False,0.0,5,12
+679,16,3,False,1,Busca,True,False,1.0,2,12
+679,16,3,False,2,Monte Carlo,False,False,0.0,3,12
+680,16,3,False,0,Busca,True,False,1.0,16,9
+680,16,3,False,1,Monte Carlo,False,False,0.0,18,9
+680,16,3,False,2,Aleatório,False,False,0.0,18,9
+681,16,3,False,0,Monte Carlo,True,False,1.0,0,17
+681,16,3,False,1,Aleatório,False,False,0.0,2,17
+681,16,3,False,2,Busca,False,False,0.0,5,17
+682,16,3,False,0,Guloso,False,False,0.0,5,12
+682,16,3,False,1,Busca,True,False,1.0,2,12
+682,16,3,False,2,Monte Carlo,False,False,0.0,3,12
+683,16,3,False,0,Busca,False,False,0.0,1,13
+683,16,3,False,1,Monte Carlo,False,False,0.0,18,13
+683,16,3,False,2,Guloso,True,False,1.0,0,13
+684,16,3,False,0,Monte Carlo,True,False,1.0,1,12
+684,16,3,False,1,Guloso,False,False,0.0,4,12
+684,16,3,False,2,Busca,False,False,0.0,12,12
+685,17,3,False,0,Aleatório,True,False,1.0,0,15
+685,17,3,False,1,Guloso,False,False,0.0,7,15
+685,17,3,False,2,Busca,False,False,0.0,5,15
+686,17,3,False,0,Guloso,False,False,0.0,9,13
+686,17,3,False,1,Busca,True,False,1.0,0,13
+686,17,3,False,2,Aleatório,False,False,0.0,9,13
+687,17,3,False,0,Busca,False,True,0.5,13,16
+687,17,3,False,1,Aleatório,False,True,0.5,4,16
+687,17,3,False,2,Guloso,False,True,0.5,4,16
+688,17,3,False,0,Aleatório,False,False,0.0,7,17
+688,17,3,False,1,Guloso,False,False,0.0,7,17
+688,17,3,False,2,Monte Carlo,True,False,1.0,0,17
+689,17,3,False,0,Guloso,False,False,0.0,8,11
+689,17,3,False,1,Monte Carlo,False,False,0.0,22,11
+689,17,3,False,2,Aleatório,True,False,1.0,4,11
+690,17,3,False,0,Monte Carlo,True,False,1.0,0,18
+690,17,3,False,1,Aleatório,False,False,0.0,10,18
+690,17,3,False,2,Guloso,False,False,0.0,5,18
+691,17,3,False,0,Aleatório,False,False,0.0,7,17
+691,17,3,False,1,Busca,False,False,0.0,7,17
+691,17,3,False,2,Monte Carlo,True,False,1.0,0,17
+692,17,3,False,0,Busca,False,False,0.0,8,11
+692,17,3,False,1,Monte Carlo,False,False,0.0,22,11
+692,17,3,False,2,Aleatório,True,False,1.0,4,11
+693,17,3,False,0,Monte Carlo,True,False,1.0,0,18
+693,17,3,False,1,Aleatório,False,False,0.0,10,18
+693,17,3,False,2,Busca,False,False,0.0,5,18
+694,17,3,False,0,Guloso,False,False,0.0,9,13
+694,17,3,False,1,Busca,True,False,1.0,0,13
+694,17,3,False,2,Monte Carlo,False,False,0.0,9,13
+695,17,3,False,0,Busca,False,False,0.0,8,14
+695,17,3,False,1,Monte Carlo,False,False,0.0,22,14
+695,17,3,False,2,Guloso,True,False,1.0,4,14
+696,17,3,False,0,Monte Carlo,True,False,1.0,0,15
+696,17,3,False,1,Guloso,False,False,0.0,7,15
+696,17,3,False,2,Busca,False,False,0.0,5,15
+697,18,3,False,0,Aleatório,False,False,0.0,12,15
+697,18,3,False,1,Guloso,True,False,1.0,3,15
+697,18,3,False,2,Busca,False,False,0.0,6,15
+698,18,3,False,0,Guloso,True,False,1.0,0,13
+698,18,3,False,1,Busca,False,False,0.0,8,13
+698,18,3,False,2,Aleatório,False,False,0.0,6,13
+699,18,3,False,0,Busca,True,False,1.0,0,16
+699,18,3,False,1,Aleatório,False,False,0.0,24,16
+699,18,3,False,2,Guloso,False,False,0.0,0,16
+700,18,3,False,0,Aleatório,False,False,0.0,22,6
+700,18,3,False,1,Guloso,False,False,0.0,18,6
+700,18,3,False,2,Monte Carlo,True,False,1.0,14,6
+701,18,3,False,0,Guloso,True,False,1.0,0,16
+701,18,3,False,1,Monte Carlo,False,False,0.0,8,16
+701,18,3,False,2,Aleatório,False,False,0.0,6,16
+702,18,3,False,0,Monte Carlo,True,False,1.0,0,13
+702,18,3,False,1,Aleatório,False,False,0.0,13,13
+702,18,3,False,2,Guloso,False,False,0.0,15,13
+703,18,3,False,0,Aleatório,False,False,0.0,22,6
+703,18,3,False,1,Busca,False,False,0.0,18,6
+703,18,3,False,2,Monte Carlo,True,False,1.0,14,6
+704,18,3,False,0,Busca,True,False,1.0,0,19
+704,18,3,False,1,Monte Carlo,False,False,0.0,11,19
+704,18,3,False,2,Aleatório,False,False,0.0,6,19
+705,18,3,False,0,Monte Carlo,True,False,1.0,0,13
+705,18,3,False,1,Aleatório,False,False,0.0,13,13
+705,18,3,False,2,Busca,False,False,0.0,15,13
+706,18,3,False,0,Guloso,True,False,1.0,0,13
+706,18,3,False,1,Busca,False,False,0.0,8,13
+706,18,3,False,2,Monte Carlo,False,False,0.0,6,13
+707,18,3,False,0,Busca,True,False,1.0,0,19
+707,18,3,False,1,Monte Carlo,False,False,0.0,11,19
+707,18,3,False,2,Guloso,False,False,0.0,6,19
+708,18,3,False,0,Monte Carlo,False,False,0.0,12,14
+708,18,3,False,1,Guloso,True,False,1.0,3,14
+708,18,3,False,2,Busca,False,False,0.0,6,14
+709,19,3,False,0,Aleatório,True,False,1.0,0,14
+709,19,3,False,1,Guloso,False,False,0.0,0,14
+709,19,3,False,2,Busca,False,False,0.0,11,14
+710,19,3,False,0,Guloso,True,False,1.0,0,14
+710,19,3,False,1,Busca,False,False,0.0,3,14
+710,19,3,False,2,Aleatório,False,False,0.0,7,14
+711,19,3,False,0,Busca,True,False,1.0,0,14
+711,19,3,False,1,Aleatório,False,False,0.0,8,14
+711,19,3,False,2,Guloso,False,False,0.0,8,14
+712,19,3,False,0,Aleatório,True,False,1.0,0,14
+712,19,3,False,1,Guloso,False,False,0.0,0,14
+712,19,3,False,2,Monte Carlo,False,False,0.0,11,14
+713,19,3,False,0,Guloso,True,False,1.0,0,14
+713,19,3,False,1,Monte Carlo,False,False,0.0,3,14
+713,19,3,False,2,Aleatório,False,False,0.0,7,14
+714,19,3,False,0,Monte Carlo,False,True,0.5,3,11
+714,19,3,False,1,Aleatório,False,True,0.5,3,11
+714,19,3,False,2,Guloso,False,True,0.5,12,11
+715,19,3,False,0,Aleatório,True,False,1.0,0,14
+715,19,3,False,1,Busca,False,False,0.0,3,14
+715,19,3,False,2,Monte Carlo,False,False,0.0,7,14
+716,19,3,False,0,Busca,True,False,1.0,0,14
+716,19,3,False,1,Monte Carlo,False,False,0.0,8,14
+716,19,3,False,2,Aleatório,False,False,0.0,8,14
+717,19,3,False,0,Monte Carlo,True,False,1.0,0,14
+717,19,3,False,1,Aleatório,False,False,0.0,3,14
+717,19,3,False,2,Busca,False,False,0.0,9,14
+718,19,3,False,0,Guloso,True,False,1.0,0,14
+718,19,3,False,1,Busca,False,False,0.0,3,14
+718,19,3,False,2,Monte Carlo,False,False,0.0,6,14
+719,19,3,False,0,Busca,True,False,1.0,0,14
+719,19,3,False,1,Monte Carlo,False,False,0.0,8,14
+719,19,3,False,2,Guloso,False,False,0.0,8,14
+720,19,3,False,0,Monte Carlo,True,False,1.0,0,14
+720,19,3,False,1,Guloso,False,False,0.0,3,14
+720,19,3,False,2,Busca,False,False,0.0,9,14
+721,0,3,True,0,Aleatório,False,False,0.0,67,27
+721,0,3,True,1,Guloso,False,False,0.0,14,27
+721,0,3,True,2,Busca,True,False,1.0,0,27
+722,0,3,True,0,Guloso,True,False,1.0,0,15
+722,0,3,True,1,Busca,False,False,0.0,24,15
+722,0,3,True,2,Aleatório,False,False,0.0,10,15
+723,0,3,True,0,Busca,False,False,0.0,7,20
+723,0,3,True,1,Aleatório,False,False,0.0,28,20
+723,0,3,True,2,Guloso,True,False,1.0,0,20
+724,0,3,True,0,Aleatório,False,False,0.0,67,27
+724,0,3,True,1,Guloso,False,False,0.0,14,27
+724,0,3,True,2,Monte Carlo,True,False,1.0,0,27
+725,0,3,True,0,Guloso,True,False,1.0,0,15
+725,0,3,True,1,Monte Carlo,False,False,0.0,24,15
+725,0,3,True,2,Aleatório,False,False,0.0,10,15
+726,0,3,True,0,Monte Carlo,False,False,0.0,26,21
+726,0,3,True,1,Aleatório,False,False,0.0,18,21
+726,0,3,True,2,Guloso,True,False,1.0,0,21
+727,0,3,True,0,Aleatório,False,False,0.0,68,28
+727,0,3,True,1,Busca,False,False,0.0,30,28
+727,0,3,True,2,Monte Carlo,True,False,1.0,0,28
+728,0,3,True,0,Busca,False,False,0.0,29,30
+728,0,3,True,1,Monte Carlo,False,False,0.0,38,30
+728,0,3,True,2,Aleatório,True,False,1.0,11,30
+729,0,3,True,0,Monte Carlo,False,False,0.0,22,19
+729,0,3,True,1,Aleatório,False,False,0.0,13,19
+729,0,3,True,2,Busca,True,False,1.0,0,19
+730,0,3,True,0,Guloso,False,False,0.0,35,20
+730,0,3,True,1,Busca,True,False,1.0,0,20
+730,0,3,True,2,Monte Carlo,False,False,0.0,2,20
+731,0,3,True,0,Busca,False,False,0.0,16,21
+731,0,3,True,1,Monte Carlo,False,False,0.0,31,21
+731,0,3,True,2,Guloso,True,False,1.0,0,21
+732,0,3,True,0,Monte Carlo,True,False,1.0,0,41
+732,0,3,True,1,Guloso,False,False,0.0,17,41
+732,0,3,True,2,Busca,False,False,0.0,5,41
+733,1,3,True,0,Aleatório,True,False,1.0,0,16
+733,1,3,True,1,Guloso,False,False,0.0,13,16
+733,1,3,True,2,Busca,False,False,0.0,0,16
+734,1,3,True,0,Guloso,True,False,1.0,0,16
+734,1,3,True,1,Busca,False,False,0.0,13,16
+734,1,3,True,2,Aleatório,False,False,0.0,4,16
+735,1,3,True,0,Busca,False,False,0.0,26,28
+735,1,3,True,1,Aleatório,True,False,1.0,21,28
+735,1,3,True,2,Guloso,False,False,0.0,41,28
+736,1,3,True,0,Aleatório,False,False,0.0,11,14
+736,1,3,True,1,Guloso,False,False,0.0,14,14
+736,1,3,True,2,Monte Carlo,True,False,1.0,0,14
+737,1,3,True,0,Guloso,False,False,0.0,6,34
+737,1,3,True,1,Monte Carlo,True,False,1.0,0,34
+737,1,3,True,2,Aleatório,False,False,0.0,39,34
+738,1,3,True,0,Monte Carlo,False,False,0.0,33,28
+738,1,3,True,1,Aleatório,True,False,1.0,0,28
+738,1,3,True,2,Guloso,False,False,0.0,9,28
+739,1,3,True,0,Aleatório,False,False,0.0,11,14
+739,1,3,True,1,Busca,False,False,0.0,14,14
+739,1,3,True,2,Monte Carlo,True,False,1.0,0,14
+740,1,3,True,0,Busca,False,False,0.0,11,14
+740,1,3,True,1,Monte Carlo,False,False,0.0,14,14
+740,1,3,True,2,Aleatório,True,False,1.0,0,14
+741,1,3,True,0,Monte Carlo,True,False,1.0,0,17
+741,1,3,True,1,Aleatório,False,False,0.0,14,17
+741,1,3,True,2,Busca,False,False,0.0,5,17
+742,1,3,True,0,Guloso,False,False,0.0,11,14
+742,1,3,True,1,Busca,False,False,0.0,14,14
+742,1,3,True,2,Monte Carlo,True,False,1.0,0,14
+743,1,3,True,0,Busca,False,False,0.0,26,28
+743,1,3,True,1,Monte Carlo,True,False,1.0,21,28
+743,1,3,True,2,Guloso,False,False,0.0,41,28
+744,1,3,True,0,Monte Carlo,True,False,1.0,0,18
+744,1,3,True,1,Guloso,False,False,0.0,11,18
+744,1,3,True,2,Busca,False,False,0.0,10,18
+745,2,3,True,0,Aleatório,False,False,0.0,16,34
+745,2,3,True,1,Guloso,False,False,0.0,27,34
+745,2,3,True,2,Busca,True,False,1.0,0,34
+746,2,3,True,0,Guloso,False,False,0.0,5,32
+746,2,3,True,1,Busca,True,False,1.0,0,32
+746,2,3,True,2,Aleatório,False,False,0.0,26,32
+747,2,3,True,0,Busca,False,False,0.0,10,37
+747,2,3,True,1,Aleatório,False,False,0.0,23,37
+747,2,3,True,2,Guloso,True,False,1.0,0,37
+748,2,3,True,0,Aleatório,False,False,0.0,10,37
+748,2,3,True,1,Guloso,False,False,0.0,21,37
+748,2,3,True,2,Monte Carlo,True,False,1.0,0,37
+749,2,3,True,0,Guloso,False,False,0.0,18,30
+749,2,3,True,1,Monte Carlo,True,False,1.0,0,30
+749,2,3,True,2,Aleatório,False,False,0.0,25,30
+750,2,3,True,0,Monte Carlo,True,False,1.0,0,25
+750,2,3,True,1,Aleatório,False,False,0.0,8,25
+750,2,3,True,2,Guloso,False,False,0.0,5,25
+751,2,3,True,0,Aleatório,False,False,0.0,20,24
+751,2,3,True,1,Busca,False,False,0.0,5,24
+751,2,3,True,2,Monte Carlo,True,False,1.0,0,24
+752,2,3,True,0,Busca,False,False,0.0,8,46
+752,2,3,True,1,Monte Carlo,False,False,0.0,6,46
+752,2,3,True,2,Aleatório,True,False,1.0,0,46
+753,2,3,True,0,Monte Carlo,False,False,0.0,6,37
+753,2,3,True,1,Aleatório,False,False,0.0,32,37
+753,2,3,True,2,Busca,True,False,1.0,0,37
+754,2,3,True,0,Guloso,False,False,0.0,3,42
+754,2,3,True,1,Busca,True,False,1.0,0,42
+754,2,3,True,2,Monte Carlo,False,False,0.0,6,42
+755,2,3,True,0,Busca,False,False,0.0,12,46
+755,2,3,True,1,Monte Carlo,False,False,0.0,4,46
+755,2,3,True,2,Guloso,True,False,1.0,0,46
+756,2,3,True,0,Monte Carlo,False,False,0.0,8,40
+756,2,3,True,1,Guloso,False,False,0.0,13,40
+756,2,3,True,2,Busca,True,False,1.0,0,40
+757,3,3,True,0,Aleatório,True,False,1.0,1,36
+757,3,3,True,1,Guloso,False,False,0.0,9,36
+757,3,3,True,2,Busca,False,False,0.0,8,36
+758,3,3,True,0,Guloso,False,False,0.0,57,29
+758,3,3,True,1,Busca,False,False,0.0,19,29
+758,3,3,True,2,Aleatório,True,False,1.0,0,29
+759,3,3,True,0,Busca,False,False,0.0,13,35
+759,3,3,True,1,Aleatório,False,False,0.0,20,35
+759,3,3,True,2,Guloso,True,False,1.0,0,35
+760,3,3,True,0,Aleatório,False,False,0.0,38,35
+760,3,3,True,1,Guloso,False,False,0.0,14,35
+760,3,3,True,2,Monte Carlo,True,False,1.0,0,35
+761,3,3,True,0,Guloso,False,False,0.0,57,29
+761,3,3,True,1,Monte Carlo,False,False,0.0,19,29
+761,3,3,True,2,Aleatório,True,False,1.0,0,29
+762,3,3,True,0,Monte Carlo,True,False,1.0,0,20
+762,3,3,True,1,Aleatório,False,False,0.0,39,20
+762,3,3,True,2,Guloso,False,False,0.0,11,20
+763,3,3,True,0,Aleatório,False,False,0.0,72,23
+763,3,3,True,1,Busca,False,False,0.0,5,23
+763,3,3,True,2,Monte Carlo,True,False,1.0,0,23
+764,3,3,True,0,Busca,True,False,1.0,0,16
+764,3,3,True,1,Monte Carlo,False,False,0.0,3,16
+764,3,3,True,2,Aleatório,False,False,0.0,18,16
+765,3,3,True,0,Monte Carlo,True,False,1.0,0,20
+765,3,3,True,1,Aleatório,False,False,0.0,39,20
+765,3,3,True,2,Busca,False,False,0.0,11,20
+766,3,3,True,0,Guloso,True,False,1.0,0,20
+766,3,3,True,1,Busca,False,False,0.0,45,20
+766,3,3,True,2,Monte Carlo,False,False,0.0,9,20
+767,3,3,True,0,Busca,True,False,1.0,0,18
+767,3,3,True,1,Monte Carlo,False,False,0.0,19,18
+767,3,3,True,2,Guloso,False,False,0.0,5,18
+768,3,3,True,0,Monte Carlo,True,False,1.0,0,20
+768,3,3,True,1,Guloso,False,False,0.0,39,20
+768,3,3,True,2,Busca,False,False,0.0,11,20
+769,4,3,True,0,Aleatório,False,False,0.0,50,29
+769,4,3,True,1,Guloso,True,False,1.0,0,29
+769,4,3,True,2,Busca,False,False,0.0,10,29
+770,4,3,True,0,Guloso,True,False,1.0,0,34
+770,4,3,True,1,Busca,False,False,0.0,7,34
+770,4,3,True,2,Aleatório,False,False,0.0,25,34
+771,4,3,True,0,Busca,False,False,0.0,7,23
+771,4,3,True,1,Aleatório,True,False,1.0,0,23
+771,4,3,True,2,Guloso,False,False,0.0,7,23
+772,4,3,True,0,Aleatório,False,False,0.0,17,36
+772,4,3,True,1,Guloso,True,False,1.0,0,36
+772,4,3,True,2,Monte Carlo,False,False,0.0,21,36
+773,4,3,True,0,Guloso,False,False,0.0,6,35
+773,4,3,True,1,Monte Carlo,True,False,1.0,0,35
+773,4,3,True,2,Aleatório,False,False,0.0,9,35
+774,4,3,True,0,Monte Carlo,True,False,1.0,0,17
+774,4,3,True,1,Aleatório,False,False,0.0,7,17
+774,4,3,True,2,Guloso,False,False,0.0,19,17
+775,4,3,True,0,Aleatório,False,False,0.0,13,38
+775,4,3,True,1,Busca,False,False,0.0,19,38
+775,4,3,True,2,Monte Carlo,True,False,1.0,6,38
+776,4,3,True,0,Busca,False,False,0.0,14,33
+776,4,3,True,1,Monte Carlo,True,False,1.0,6,33
+776,4,3,True,2,Aleatório,False,False,0.0,36,33
+777,4,3,True,0,Monte Carlo,False,False,0.0,49,26
+777,4,3,True,1,Aleatório,True,False,1.0,0,26
+777,4,3,True,2,Busca,False,False,0.0,0,26
+778,4,3,True,0,Guloso,False,False,0.0,17,37
+778,4,3,True,1,Busca,False,False,0.0,19,37
+778,4,3,True,2,Monte Carlo,True,False,1.0,0,37
+779,4,3,True,0,Busca,False,False,0.0,14,33
+779,4,3,True,1,Monte Carlo,True,False,1.0,6,33
+779,4,3,True,2,Guloso,False,False,0.0,36,33
+780,4,3,True,0,Monte Carlo,False,False,0.0,12,24
+780,4,3,True,1,Guloso,True,False,1.0,0,24
+780,4,3,True,2,Busca,False,False,0.0,12,24
+781,5,3,True,0,Aleatório,False,False,0.0,21,15
+781,5,3,True,1,Guloso,True,False,1.0,0,15
+781,5,3,True,2,Busca,False,False,0.0,9,15
+782,5,3,True,0,Guloso,True,False,1.0,0,18
+782,5,3,True,1,Busca,False,False,0.0,4,18
+782,5,3,True,2,Aleatório,False,False,0.0,8,18
+783,5,3,True,0,Busca,False,False,0.0,24,15
+783,5,3,True,1,Aleatório,True,False,1.0,0,15
+783,5,3,True,2,Guloso,False,False,0.0,3,15
+784,5,3,True,0,Aleatório,False,False,0.0,11,22
+784,5,3,True,1,Guloso,False,False,0.0,7,22
+784,5,3,True,2,Monte Carlo,True,False,1.0,0,22
+785,5,3,True,0,Guloso,True,False,1.0,0,18
+785,5,3,True,1,Monte Carlo,False,False,0.0,4,18
+785,5,3,True,2,Aleatório,False,False,0.0,5,18
+786,5,3,True,0,Monte Carlo,False,False,0.0,24,15
+786,5,3,True,1,Aleatório,True,False,1.0,0,15
+786,5,3,True,2,Guloso,False,False,0.0,3,15
+787,5,3,True,0,Aleatório,False,False,0.0,11,29
+787,5,3,True,1,Busca,True,False,1.0,4,29
+787,5,3,True,2,Monte Carlo,False,False,0.0,47,29
+788,5,3,True,0,Busca,False,False,0.0,6,16
+788,5,3,True,1,Monte Carlo,False,False,0.0,4,16
+788,5,3,True,2,Aleatório,True,False,1.0,0,16
+789,5,3,True,0,Monte Carlo,True,False,1.0,0,36
+789,5,3,True,1,Aleatório,False,False,0.0,6,36
+789,5,3,True,2,Busca,False,False,0.0,6,36
+790,5,3,True,0,Guloso,False,False,0.0,18,25
+790,5,3,True,1,Busca,False,False,0.0,10,25
+790,5,3,True,2,Monte Carlo,True,False,1.0,0,25
+791,5,3,True,0,Busca,False,False,0.0,6,17
+791,5,3,True,1,Monte Carlo,False,False,0.0,11,17
+791,5,3,True,2,Guloso,True,False,1.0,0,17
+792,5,3,True,0,Monte Carlo,False,False,0.0,21,15
+792,5,3,True,1,Guloso,True,False,1.0,0,15
+792,5,3,True,2,Busca,False,False,0.0,9,15
+793,6,3,True,0,Aleatório,False,False,0.0,6,17
+793,6,3,True,1,Guloso,False,False,0.0,25,17
+793,6,3,True,2,Busca,True,False,1.0,0,17
+794,6,3,True,0,Guloso,False,False,0.0,9,21
+794,6,3,True,1,Busca,True,False,1.0,0,21
+794,6,3,True,2,Aleatório,False,False,0.0,24,21
+795,6,3,True,0,Busca,True,False,1.0,0,27
+795,6,3,True,1,Aleatório,False,False,0.0,59,27
+795,6,3,True,2,Guloso,False,False,0.0,6,27
+796,6,3,True,0,Aleatório,False,False,0.0,18,19
+796,6,3,True,1,Guloso,True,False,1.0,0,19
+796,6,3,True,2,Monte Carlo,False,False,0.0,12,19
+797,6,3,True,0,Guloso,False,False,0.0,4,17
+797,6,3,True,1,Monte Carlo,True,False,1.0,0,17
+797,6,3,True,2,Aleatório,False,False,0.0,6,17
+798,6,3,True,0,Monte Carlo,True,False,1.0,0,27
+798,6,3,True,1,Aleatório,False,False,0.0,59,27
+798,6,3,True,2,Guloso,False,False,0.0,6,27
+799,6,3,True,0,Aleatório,False,False,0.0,58,26
+799,6,3,True,1,Busca,True,False,1.0,4,26
+799,6,3,True,2,Monte Carlo,False,False,0.0,6,26
+800,6,3,True,0,Busca,False,False,0.0,4,25
+800,6,3,True,1,Monte Carlo,False,False,0.0,62,25
+800,6,3,True,2,Aleatório,True,False,1.0,0,25
+801,6,3,True,0,Monte Carlo,True,False,1.0,0,15
+801,6,3,True,1,Aleatório,False,False,0.0,4,15
+801,6,3,True,2,Busca,False,False,0.0,6,15
+802,6,3,True,0,Guloso,False,False,0.0,58,26
+802,6,3,True,1,Busca,True,False,1.0,4,26
+802,6,3,True,2,Monte Carlo,False,False,0.0,6,26
+803,6,3,True,0,Busca,False,False,0.0,4,25
+803,6,3,True,1,Monte Carlo,False,False,0.0,62,25
+803,6,3,True,2,Guloso,True,False,1.0,0,25
+804,6,3,True,0,Monte Carlo,True,False,1.0,0,27
+804,6,3,True,1,Guloso,False,False,0.0,60,27
+804,6,3,True,2,Busca,False,False,0.0,6,27
+805,7,3,True,0,Aleatório,True,False,1.0,0,35
+805,7,3,True,1,Guloso,False,False,0.0,10,35
+805,7,3,True,2,Busca,False,False,0.0,2,35
+806,7,3,True,0,Guloso,False,False,0.0,16,35
+806,7,3,True,1,Busca,True,False,1.0,0,35
+806,7,3,True,2,Aleatório,False,False,0.0,30,35
+807,7,3,True,0,Busca,False,False,0.0,33,20
+807,7,3,True,1,Aleatório,False,False,0.0,18,20
+807,7,3,True,2,Guloso,True,False,1.0,0,20
+808,7,3,True,0,Aleatório,True,False,1.0,0,32
+808,7,3,True,1,Guloso,False,False,0.0,6,32
+808,7,3,True,2,Monte Carlo,False,False,0.0,20,32
+809,7,3,True,0,Guloso,False,False,0.0,20,22
+809,7,3,True,1,Monte Carlo,True,False,1.0,0,22
+809,7,3,True,2,Aleatório,False,False,0.0,2,22
+810,7,3,True,0,Monte Carlo,True,False,1.0,0,20
+810,7,3,True,1,Aleatório,False,False,0.0,18,20
+810,7,3,True,2,Guloso,False,False,0.0,12,20
+811,7,3,True,0,Aleatório,True,False,1.0,0,36
+811,7,3,True,1,Busca,False,False,0.0,0,36
+811,7,3,True,2,Monte Carlo,False,False,0.0,14,36
+812,7,3,True,0,Busca,True,False,1.0,0,37
+812,7,3,True,1,Monte Carlo,False,False,0.0,14,37
+812,7,3,True,2,Aleatório,False,False,0.0,30,37
+813,7,3,True,0,Monte Carlo,True,False,1.0,0,21
+813,7,3,True,1,Aleatório,False,False,0.0,16,21
+813,7,3,True,2,Busca,False,False,0.0,30,21
+814,7,3,True,0,Guloso,False,False,0.0,3,14
+814,7,3,True,1,Busca,True,False,1.0,0,14
+814,7,3,True,2,Monte Carlo,False,False,0.0,4,14
+815,7,3,True,0,Busca,False,False,0.0,5,20
+815,7,3,True,1,Monte Carlo,False,False,0.0,41,20
+815,7,3,True,2,Guloso,True,False,1.0,0,20
+816,7,3,True,0,Monte Carlo,False,False,0.0,6,42
+816,7,3,True,1,Guloso,True,False,1.0,0,42
+816,7,3,True,2,Busca,False,False,0.0,10,42
+817,8,3,True,0,Aleatório,False,False,0.0,16,28
+817,8,3,True,1,Guloso,False,False,0.0,8,28
+817,8,3,True,2,Busca,True,False,1.0,0,28
+818,8,3,True,0,Guloso,False,False,0.0,10,37
+818,8,3,True,1,Busca,False,False,0.0,9,37
+818,8,3,True,2,Aleatório,True,False,1.0,0,37
+819,8,3,True,0,Busca,False,False,0.0,17,31
+819,8,3,True,1,Aleatório,False,False,0.0,0,31
+819,8,3,True,2,Guloso,True,False,1.0,0,31
+820,8,3,True,0,Aleatório,False,False,0.0,22,37
+820,8,3,True,1,Guloso,False,False,0.0,3,37
+820,8,3,True,2,Monte Carlo,True,False,1.0,0,37
+821,8,3,True,0,Guloso,True,False,1.0,0,32
+821,8,3,True,1,Monte Carlo,False,False,0.0,1,32
+821,8,3,True,2,Aleatório,False,False,0.0,47,32
+822,8,3,True,0,Monte Carlo,False,False,0.0,17,31
+822,8,3,True,1,Aleatório,False,False,0.0,0,31
+822,8,3,True,2,Guloso,True,False,1.0,0,31
+823,8,3,True,0,Aleatório,False,False,0.0,16,32
+823,8,3,True,1,Busca,True,False,1.0,0,32
+823,8,3,True,2,Monte Carlo,False,False,0.0,24,32
+824,8,3,True,0,Busca,True,False,1.0,0,31
+824,8,3,True,1,Monte Carlo,False,False,0.0,8,31
+824,8,3,True,2,Aleatório,False,False,0.0,28,31
+825,8,3,True,0,Monte Carlo,False,False,0.0,4,42
+825,8,3,True,1,Aleatório,True,False,1.0,0,42
+825,8,3,True,2,Busca,False,False,0.0,10,42
+826,8,3,True,0,Guloso,True,False,1.0,0,18
+826,8,3,True,1,Busca,False,False,0.0,10,18
+826,8,3,True,2,Monte Carlo,False,False,0.0,26,18
+827,8,3,True,0,Busca,True,False,1.0,0,31
+827,8,3,True,1,Monte Carlo,False,False,0.0,8,31
+827,8,3,True,2,Guloso,False,False,0.0,28,31
+828,8,3,True,0,Monte Carlo,False,False,0.0,6,19
+828,8,3,True,1,Guloso,False,False,0.0,19,19
+828,8,3,True,2,Busca,True,False,1.0,0,19
+829,9,3,True,0,Aleatório,True,False,1.0,0,20
+829,9,3,True,1,Guloso,False,False,0.0,46,20
+829,9,3,True,2,Busca,False,False,0.0,6,20
+830,9,3,True,0,Guloso,True,False,1.0,0,38
+830,9,3,True,1,Busca,False,False,0.0,7,38
+830,9,3,True,2,Aleatório,False,False,0.0,14,38
+831,9,3,True,0,Busca,True,False,1.0,0,15
+831,9,3,True,1,Aleatório,False,False,0.0,10,15
+831,9,3,True,2,Guloso,False,False,0.0,10,15
+832,9,3,True,0,Aleatório,True,False,1.0,0,20
+832,9,3,True,1,Guloso,False,False,0.0,50,20
+832,9,3,True,2,Monte Carlo,False,False,0.0,0,20
+833,9,3,True,0,Guloso,True,False,1.0,0,44
+833,9,3,True,1,Monte Carlo,False,False,0.0,7,44
+833,9,3,True,2,Aleatório,False,False,0.0,10,44
+834,9,3,True,0,Monte Carlo,True,False,1.0,0,13
+834,9,3,True,1,Aleatório,False,False,0.0,10,13
+834,9,3,True,2,Guloso,False,False,0.0,7,13
+835,9,3,True,0,Aleatório,False,False,0.0,18,29
+835,9,3,True,1,Busca,False,False,0.0,50,29
+835,9,3,True,2,Monte Carlo,True,False,1.0,8,29
+836,9,3,True,0,Busca,True,False,1.0,0,26
+836,9,3,True,1,Monte Carlo,False,False,0.0,25,26
+836,9,3,True,2,Aleatório,False,False,0.0,39,26
+837,9,3,True,0,Monte Carlo,False,False,0.0,4,16
+837,9,3,True,1,Aleatório,True,False,1.0,0,16
+837,9,3,True,2,Busca,False,False,0.0,6,16
+838,9,3,True,0,Guloso,True,False,1.0,0,17
+838,9,3,True,1,Busca,False,False,0.0,25,17
+838,9,3,True,2,Monte Carlo,False,False,0.0,13,17
+839,9,3,True,0,Busca,True,False,1.0,0,26
+839,9,3,True,1,Monte Carlo,False,False,0.0,25,26
+839,9,3,True,2,Guloso,False,False,0.0,39,26
+840,9,3,True,0,Monte Carlo,False,False,0.0,4,16
+840,9,3,True,1,Guloso,True,False,1.0,0,16
+840,9,3,True,2,Busca,False,False,0.0,6,16
+841,10,3,True,0,Aleatório,True,False,1.0,0,39
+841,10,3,True,1,Guloso,False,False,0.0,16,39
+841,10,3,True,2,Busca,False,False,0.0,7,39
+842,10,3,True,0,Guloso,True,False,1.0,0,24
+842,10,3,True,1,Busca,False,False,0.0,9,24
+842,10,3,True,2,Aleatório,False,False,0.0,9,24
+843,10,3,True,0,Busca,True,False,1.0,0,24
+843,10,3,True,1,Aleatório,False,False,0.0,8,24
+843,10,3,True,2,Guloso,False,False,0.0,14,24
+844,10,3,True,0,Aleatório,False,False,0.0,7,13
+844,10,3,True,1,Guloso,False,False,0.0,4,13
+844,10,3,True,2,Monte Carlo,True,False,1.0,0,13
+845,10,3,True,0,Guloso,False,False,0.0,3,23
+845,10,3,True,1,Monte Carlo,True,False,1.0,0,23
+845,10,3,True,2,Aleatório,False,False,0.0,38,23
+846,10,3,True,0,Monte Carlo,True,False,1.0,6,30
+846,10,3,True,1,Aleatório,False,False,0.0,43,30
+846,10,3,True,2,Guloso,False,False,0.0,27,30
+847,10,3,True,0,Aleatório,True,False,1.0,0,15
+847,10,3,True,1,Busca,False,False,0.0,4,15
+847,10,3,True,2,Monte Carlo,False,False,0.0,1,15
+848,10,3,True,0,Busca,True,False,1.0,0,15
+848,10,3,True,1,Monte Carlo,False,False,0.0,4,15
+848,10,3,True,2,Aleatório,False,False,0.0,10,15
+849,10,3,True,0,Monte Carlo,True,False,1.0,13,33
+849,10,3,True,1,Aleatório,False,False,0.0,29,33
+849,10,3,True,2,Busca,False,False,0.0,14,33
+850,10,3,True,0,Guloso,False,False,0.0,3,23
+850,10,3,True,1,Busca,True,False,1.0,0,23
+850,10,3,True,2,Monte Carlo,False,False,0.0,44,23
+851,10,3,True,0,Busca,False,False,0.0,6,13
+851,10,3,True,1,Monte Carlo,False,False,0.0,5,13
+851,10,3,True,2,Guloso,True,False,1.0,0,13
+852,10,3,True,0,Monte Carlo,True,False,1.0,0,19
+852,10,3,True,1,Guloso,False,False,0.0,26,19
+852,10,3,True,2,Busca,False,False,0.0,1,19
+853,11,3,True,0,Aleatório,True,False,1.0,0,34
+853,11,3,True,1,Guloso,False,False,0.0,6,34
+853,11,3,True,2,Busca,False,False,0.0,20,34
+854,11,3,True,0,Guloso,False,False,0.0,6,41
+854,11,3,True,1,Busca,False,False,0.0,10,41
+854,11,3,True,2,Aleatório,True,False,1.0,0,41
+855,11,3,True,0,Busca,False,False,0.0,10,32
+855,11,3,True,1,Aleatório,True,False,1.0,0,32
+855,11,3,True,2,Guloso,False,False,0.0,3,32
+856,11,3,True,0,Aleatório,False,False,0.0,16,19
+856,11,3,True,1,Guloso,False,False,0.0,34,19
+856,11,3,True,2,Monte Carlo,True,False,1.0,0,19
+857,11,3,True,0,Guloso,False,False,0.0,6,26
+857,11,3,True,1,Monte Carlo,True,False,1.0,0,26
+857,11,3,True,2,Aleatório,False,False,0.0,52,26
+858,11,3,True,0,Monte Carlo,False,False,0.0,26,31
+858,11,3,True,1,Aleatório,False,False,0.0,22,31
+858,11,3,True,2,Guloso,True,False,1.0,0,31
+859,11,3,True,0,Aleatório,False,False,0.0,39,34
+859,11,3,True,1,Busca,True,False,1.0,0,34
+859,11,3,True,2,Monte Carlo,False,False,0.0,5,34
+860,11,3,True,0,Busca,True,False,1.0,0,29
+860,11,3,True,1,Monte Carlo,False,False,0.0,13,29
+860,11,3,True,2,Aleatório,False,False,0.0,18,29
+861,11,3,True,0,Monte Carlo,False,False,0.0,31,29
+861,11,3,True,1,Aleatório,False,False,0.0,34,29
+861,11,3,True,2,Busca,True,False,1.0,27,29
+862,11,3,True,0,Guloso,False,False,0.0,37,34
+862,11,3,True,1,Busca,True,False,1.0,0,34
+862,11,3,True,2,Monte Carlo,False,False,0.0,7,34
+863,11,3,True,0,Busca,False,False,0.0,2,41
+863,11,3,True,1,Monte Carlo,False,False,0.0,4,41
+863,11,3,True,2,Guloso,True,False,1.0,0,41
+864,11,3,True,0,Monte Carlo,True,False,1.0,0,42
+864,11,3,True,1,Guloso,False,False,0.0,10,42
+864,11,3,True,2,Busca,False,False,0.0,8,42
+865,12,3,True,0,Aleatório,False,False,0.0,5,33
+865,12,3,True,1,Guloso,True,False,1.0,0,33
+865,12,3,True,2,Busca,False,False,0.0,19,33
+866,12,3,True,0,Guloso,True,False,1.0,0,23
+866,12,3,True,1,Busca,False,False,0.0,19,23
+866,12,3,True,2,Aleatório,False,False,0.0,2,23
+867,12,3,True,0,Busca,True,False,1.0,0,16
+867,12,3,True,1,Aleatório,False,False,0.0,10,16
+867,12,3,True,2,Guloso,False,False,0.0,11,16
+868,12,3,True,0,Aleatório,False,False,0.0,2,13
+868,12,3,True,1,Guloso,False,False,0.0,4,13
+868,12,3,True,2,Monte Carlo,True,False,1.0,0,13
+869,12,3,True,0,Guloso,False,False,0.0,4,32
+869,12,3,True,1,Monte Carlo,True,False,1.0,0,32
+869,12,3,True,2,Aleatório,False,False,0.0,12,32
+870,12,3,True,0,Monte Carlo,False,False,0.0,14,15
+870,12,3,True,1,Aleatório,False,False,0.0,10,15
+870,12,3,True,2,Guloso,True,False,1.0,0,15
+871,12,3,True,0,Aleatório,True,False,1.0,0,21
+871,12,3,True,1,Busca,False,False,0.0,5,21
+871,12,3,True,2,Monte Carlo,False,False,0.0,5,21
+872,12,3,True,0,Busca,True,False,1.0,0,16
+872,12,3,True,1,Monte Carlo,False,False,0.0,19,16
+872,12,3,True,2,Aleatório,False,False,0.0,12,16
+873,12,3,True,0,Monte Carlo,False,False,0.0,22,29
+873,12,3,True,1,Aleatório,True,False,1.0,0,29
+873,12,3,True,2,Busca,False,False,0.0,12,29
+874,12,3,True,0,Guloso,False,False,0.0,33,19
+874,12,3,True,1,Busca,False,False,0.0,10,19
+874,12,3,True,2,Monte Carlo,True,False,1.0,0,19
+875,12,3,True,0,Busca,False,False,0.0,16,22
+875,12,3,True,1,Monte Carlo,True,False,1.0,0,22
+875,12,3,True,2,Guloso,False,False,0.0,8,22
+876,12,3,True,0,Monte Carlo,False,False,0.0,12,34
+876,12,3,True,1,Guloso,True,False,1.0,0,34
+876,12,3,True,2,Busca,False,False,0.0,44,34
+877,13,3,True,0,Aleatório,False,False,0.0,44,20
+877,13,3,True,1,Guloso,False,False,0.0,1,20
+877,13,3,True,2,Busca,True,False,1.0,0,20
+878,13,3,True,0,Guloso,True,False,1.0,17,27
+878,13,3,True,1,Busca,False,False,0.0,30,27
+878,13,3,True,2,Aleatório,False,False,0.0,43,27
+879,13,3,True,0,Busca,True,False,1.0,0,15
+879,13,3,True,1,Aleatório,False,False,0.0,8,15
+879,13,3,True,2,Guloso,False,False,0.0,6,15
+880,13,3,True,0,Aleatório,False,False,0.0,38,22
+880,13,3,True,1,Guloso,True,False,1.0,0,22
+880,13,3,True,2,Monte Carlo,False,False,0.0,16,22
+881,13,3,True,0,Guloso,True,False,1.0,17,27
+881,13,3,True,1,Monte Carlo,False,False,0.0,30,27
+881,13,3,True,2,Aleatório,False,False,0.0,43,27
+882,13,3,True,0,Monte Carlo,False,False,0.0,6,17
+882,13,3,True,1,Aleatório,False,False,0.0,20,17
+882,13,3,True,2,Guloso,True,False,1.0,0,17
+883,13,3,True,0,Aleatório,True,False,1.0,14,32
+883,13,3,True,1,Busca,False,False,0.0,29,32
+883,13,3,True,2,Monte Carlo,False,False,0.0,17,32
+884,13,3,True,0,Busca,False,False,0.0,3,28
+884,13,3,True,1,Monte Carlo,True,False,1.0,0,28
+884,13,3,True,2,Aleatório,False,False,0.0,78,28
+885,13,3,True,0,Monte Carlo,True,False,1.0,3,28
+885,13,3,True,1,Aleatório,False,False,0.0,29,28
+885,13,3,True,2,Busca,False,False,0.0,44,28
+886,13,3,True,0,Guloso,True,False,1.0,4,38
+886,13,3,True,1,Busca,False,False,0.0,5,38
+886,13,3,True,2,Monte Carlo,False,False,0.0,19,38
+887,13,3,True,0,Busca,False,False,0.0,2,37
+887,13,3,True,1,Monte Carlo,True,False,1.0,0,37
+887,13,3,True,2,Guloso,False,False,0.0,17,37
+888,13,3,True,0,Monte Carlo,True,False,1.0,2,41
+888,13,3,True,1,Guloso,False,False,0.0,10,41
+888,13,3,True,2,Busca,False,False,0.0,8,41
+889,14,3,True,0,Aleatório,False,False,0.0,4,42
+889,14,3,True,1,Guloso,False,False,0.0,0,42
+889,14,3,True,2,Busca,True,False,1.0,0,42
+890,14,3,True,0,Guloso,False,False,0.0,6,17
+890,14,3,True,1,Busca,False,False,0.0,12,17
+890,14,3,True,2,Aleatório,True,False,1.0,0,17
+891,14,3,True,0,Busca,False,False,0.0,8,30
+891,14,3,True,1,Aleatório,True,False,1.0,0,30
+891,14,3,True,2,Guloso,False,False,0.0,21,30
+892,14,3,True,0,Aleatório,True,False,1.0,0,18
+892,14,3,True,1,Guloso,False,False,0.0,9,18
+892,14,3,True,2,Monte Carlo,False,False,0.0,9,18
+893,14,3,True,0,Guloso,False,False,0.0,7,20
+893,14,3,True,1,Monte Carlo,True,False,1.0,0,20
+893,14,3,True,2,Aleatório,False,False,0.0,37,20
+894,14,3,True,0,Monte Carlo,False,False,0.0,8,30
+894,14,3,True,1,Aleatório,True,False,1.0,0,30
+894,14,3,True,2,Guloso,False,False,0.0,21,30
+895,14,3,True,0,Aleatório,True,False,1.0,0,22
+895,14,3,True,1,Busca,False,False,0.0,5,22
+895,14,3,True,2,Monte Carlo,False,False,0.0,29,22
+896,14,3,True,0,Busca,True,False,1.0,0,31
+896,14,3,True,1,Monte Carlo,False,False,0.0,18,31
+896,14,3,True,2,Aleatório,False,False,0.0,48,31
+897,14,3,True,0,Monte Carlo,False,False,0.0,7,20
+897,14,3,True,1,Aleatório,True,False,1.0,0,20
+897,14,3,True,2,Busca,False,False,0.0,34,20
+898,14,3,True,0,Guloso,False,False,0.0,6,17
+898,14,3,True,1,Busca,False,False,0.0,12,17
+898,14,3,True,2,Monte Carlo,True,False,1.0,0,17
+899,14,3,True,0,Busca,False,False,0.0,13,14
+899,14,3,True,1,Monte Carlo,True,False,1.0,0,14
+899,14,3,True,2,Guloso,False,False,0.0,6,14
+900,14,3,True,0,Monte Carlo,False,False,0.0,6,17
+900,14,3,True,1,Guloso,False,False,0.0,12,17
+900,14,3,True,2,Busca,True,False,1.0,0,17
+901,15,3,True,0,Aleatório,True,False,1.0,0,18
+901,15,3,True,1,Guloso,False,False,0.0,9,18
+901,15,3,True,2,Busca,False,False,0.0,0,18
+902,15,3,True,0,Guloso,True,False,1.0,0,43
+902,15,3,True,1,Busca,False,False,0.0,2,43
+902,15,3,True,2,Aleatório,False,False,0.0,4,43
+903,15,3,True,0,Busca,True,False,1.0,0,23
+903,15,3,True,1,Aleatório,False,False,0.0,10,23
+903,15,3,True,2,Guloso,False,False,0.0,5,23
+904,15,3,True,0,Aleatório,False,False,0.0,31,26
+904,15,3,True,1,Guloso,False,False,0.0,16,26
+904,15,3,True,2,Monte Carlo,True,False,1.0,0,26
+905,15,3,True,0,Guloso,False,False,0.0,2,13
+905,15,3,True,1,Monte Carlo,True,False,1.0,0,13
+905,15,3,True,2,Aleatório,False,False,0.0,3,13
+906,15,3,True,0,Monte Carlo,True,False,1.0,0,43
+906,15,3,True,1,Aleatório,False,False,0.0,7,43
+906,15,3,True,2,Guloso,False,False,0.0,3,43
+907,15,3,True,0,Aleatório,False,False,0.0,31,26
+907,15,3,True,1,Busca,False,False,0.0,16,26
+907,15,3,True,2,Monte Carlo,True,False,1.0,0,26
+908,15,3,True,0,Busca,True,False,1.0,0,43
+908,15,3,True,1,Monte Carlo,False,False,0.0,17,43
+908,15,3,True,2,Aleatório,False,False,0.0,3,43
+909,15,3,True,0,Monte Carlo,True,False,1.0,0,18
+909,15,3,True,1,Aleatório,False,False,0.0,2,18
+909,15,3,True,2,Busca,False,False,0.0,3,18
+910,15,3,True,0,Guloso,False,False,0.0,2,41
+910,15,3,True,1,Busca,True,False,1.0,0,41
+910,15,3,True,2,Monte Carlo,False,False,0.0,1,41
+911,15,3,True,0,Busca,True,False,1.0,0,18
+911,15,3,True,1,Monte Carlo,False,False,0.0,7,18
+911,15,3,True,2,Guloso,False,False,0.0,3,18
+912,15,3,True,0,Monte Carlo,True,False,1.0,0,17
+912,15,3,True,1,Guloso,False,False,0.0,2,17
+912,15,3,True,2,Busca,False,False,0.0,0,17
+913,16,3,True,0,Aleatório,True,False,1.0,0,25
+913,16,3,True,1,Guloso,False,False,0.0,10,25
+913,16,3,True,2,Busca,False,False,0.0,39,25
+914,16,3,True,0,Guloso,True,False,1.0,0,21
+914,16,3,True,1,Busca,False,False,0.0,19,21
+914,16,3,True,2,Aleatório,False,False,0.0,34,21
+915,16,3,True,0,Busca,False,False,0.0,14,23
+915,16,3,True,1,Aleatório,False,False,0.0,17,23
+915,16,3,True,2,Guloso,True,False,1.0,0,23
+916,16,3,True,0,Aleatório,False,False,0.0,5,22
+916,16,3,True,1,Guloso,False,False,0.0,30,22
+916,16,3,True,2,Monte Carlo,True,False,1.0,0,22
+917,16,3,True,0,Guloso,True,False,1.0,0,17
+917,16,3,True,1,Monte Carlo,False,False,0.0,2,17
+917,16,3,True,2,Aleatório,False,False,0.0,18,17
+918,16,3,True,0,Monte Carlo,True,False,1.0,0,27
+918,16,3,True,1,Aleatório,False,False,0.0,2,27
+918,16,3,True,2,Guloso,False,False,0.0,5,27
+919,16,3,True,0,Aleatório,True,False,1.0,0,15
+919,16,3,True,1,Busca,False,False,0.0,2,15
+919,16,3,True,2,Monte Carlo,False,False,0.0,3,15
+920,16,3,True,0,Busca,False,False,0.0,12,19
+920,16,3,True,1,Monte Carlo,True,False,1.0,0,19
+920,16,3,True,2,Aleatório,False,False,0.0,11,19
+921,16,3,True,0,Monte Carlo,True,False,1.0,0,27
+921,16,3,True,1,Aleatório,False,False,0.0,2,27
+921,16,3,True,2,Busca,False,False,0.0,5,27
+922,16,3,True,0,Guloso,True,False,1.0,0,15
+922,16,3,True,1,Busca,False,False,0.0,2,15
+922,16,3,True,2,Monte Carlo,False,False,0.0,3,15
+923,16,3,True,0,Busca,False,False,0.0,14,23
+923,16,3,True,1,Monte Carlo,False,False,0.0,17,23
+923,16,3,True,2,Guloso,True,False,1.0,0,23
+924,16,3,True,0,Monte Carlo,True,False,1.0,0,15
+924,16,3,True,1,Guloso,False,False,0.0,10,15
+924,16,3,True,2,Busca,False,False,0.0,3,15
+925,17,3,True,0,Aleatório,False,False,0.0,6,35
+925,17,3,True,1,Guloso,True,False,1.0,0,35
+925,17,3,True,2,Busca,False,False,0.0,30,35
+926,17,3,True,0,Guloso,False,False,0.0,2,35
+926,17,3,True,1,Busca,True,False,1.0,0,35
+926,17,3,True,2,Aleatório,False,False,0.0,29,35
+927,17,3,True,0,Busca,True,False,1.0,0,31
+927,17,3,True,1,Aleatório,False,False,0.0,23,31
+927,17,3,True,2,Guloso,False,False,0.0,35,31
+928,17,3,True,0,Aleatório,False,False,0.0,15,25
+928,17,3,True,1,Guloso,True,False,1.0,0,25
+928,17,3,True,2,Monte Carlo,False,False,0.0,46,25
+929,17,3,True,0,Guloso,False,False,0.0,9,24
+929,17,3,True,1,Monte Carlo,True,False,1.0,0,24
+929,17,3,True,2,Aleatório,False,False,0.0,56,24
+930,17,3,True,0,Monte Carlo,True,False,1.0,0,26
+930,17,3,True,1,Aleatório,False,False,0.0,7,26
+930,17,3,True,2,Guloso,False,False,0.0,40,26
+931,17,3,True,0,Aleatório,False,False,0.0,15,25
+931,17,3,True,1,Busca,True,False,1.0,0,25
+931,17,3,True,2,Monte Carlo,False,False,0.0,49,25
+932,17,3,True,0,Busca,False,False,0.0,9,24
+932,17,3,True,1,Monte Carlo,True,False,1.0,0,24
+932,17,3,True,2,Aleatório,False,False,0.0,56,24
+933,17,3,True,0,Monte Carlo,False,False,0.0,6,35
+933,17,3,True,1,Aleatório,True,False,1.0,0,35
+933,17,3,True,2,Busca,False,False,0.0,30,35
+934,17,3,True,0,Guloso,False,False,0.0,2,35
+934,17,3,True,1,Busca,True,False,1.0,0,35
+934,17,3,True,2,Monte Carlo,False,False,0.0,28,35
+935,17,3,True,0,Busca,True,False,1.0,0,26
+935,17,3,True,1,Monte Carlo,False,False,0.0,7,26
+935,17,3,True,2,Guloso,False,False,0.0,51,26
+936,17,3,True,0,Monte Carlo,False,False,0.0,6,35
+936,17,3,True,1,Guloso,True,False,1.0,0,35
+936,17,3,True,2,Busca,False,False,0.0,30,35
+937,18,3,True,0,Aleatório,False,False,0.0,28,29
+937,18,3,True,1,Guloso,False,False,0.0,14,29
+937,18,3,True,2,Busca,True,False,1.0,0,29
+938,18,3,True,0,Guloso,True,False,1.0,0,17
+938,18,3,True,1,Busca,False,False,0.0,8,17
+938,18,3,True,2,Aleatório,False,False,0.0,24,17
+939,18,3,True,0,Busca,False,False,0.0,9,25
+939,18,3,True,1,Aleatório,False,False,0.0,4,25
+939,18,3,True,2,Guloso,True,False,1.0,0,25
+940,18,3,True,0,Aleatório,False,False,0.0,28,29
+940,18,3,True,1,Guloso,False,False,0.0,14,29
+940,18,3,True,2,Monte Carlo,True,False,1.0,0,29
+941,18,3,True,0,Guloso,True,False,1.0,0,22
+941,18,3,True,1,Monte Carlo,False,False,0.0,8,22
+941,18,3,True,2,Aleatório,False,False,0.0,46,22
+942,18,3,True,0,Monte Carlo,True,False,1.0,0,35
+942,18,3,True,1,Aleatório,False,False,0.0,42,35
+942,18,3,True,2,Guloso,False,False,0.0,6,35
+943,18,3,True,0,Aleatório,False,False,0.0,28,29
+943,18,3,True,1,Busca,False,False,0.0,14,29
+943,18,3,True,2,Monte Carlo,True,False,1.0,0,29
+944,18,3,True,0,Busca,True,False,1.0,0,24
+944,18,3,True,1,Monte Carlo,False,False,0.0,20,24
+944,18,3,True,2,Aleatório,False,False,0.0,7,24
+945,18,3,True,0,Monte Carlo,True,False,1.0,0,23
+945,18,3,True,1,Aleatório,False,False,0.0,26,23
+945,18,3,True,2,Busca,False,False,0.0,12,23
+946,18,3,True,0,Guloso,True,False,1.0,0,19
+946,18,3,True,1,Busca,False,False,0.0,8,19
+946,18,3,True,2,Monte Carlo,False,False,0.0,6,19
+947,18,3,True,0,Busca,True,False,1.0,0,24
+947,18,3,True,1,Monte Carlo,False,False,0.0,20,24
+947,18,3,True,2,Guloso,False,False,0.0,7,24
+948,18,3,True,0,Monte Carlo,False,False,0.0,14,25
+948,18,3,True,1,Guloso,False,False,0.0,4,25
+948,18,3,True,2,Busca,True,False,1.0,0,25
+949,19,3,True,0,Aleatório,True,False,1.0,0,20
+949,19,3,True,1,Guloso,False,False,0.0,8,20
+949,19,3,True,2,Busca,False,False,0.0,20,20
+950,19,3,True,0,Guloso,False,False,0.0,6,41
+950,19,3,True,1,Busca,False,False,0.0,7,41
+950,19,3,True,2,Aleatório,True,False,1.0,0,41
+951,19,3,True,0,Busca,True,False,1.0,0,20
+951,19,3,True,1,Aleatório,False,False,0.0,8,20
+951,19,3,True,2,Guloso,False,False,0.0,19,20
+952,19,3,True,0,Aleatório,True,False,1.0,0,15
+952,19,3,True,1,Guloso,False,False,0.0,0,15
+952,19,3,True,2,Monte Carlo,False,False,0.0,5,15
+953,19,3,True,0,Guloso,True,False,1.0,0,25
+953,19,3,True,1,Monte Carlo,False,False,0.0,27,25
+953,19,3,True,2,Aleatório,False,False,0.0,6,25
+954,19,3,True,0,Monte Carlo,True,False,1.0,0,20
+954,19,3,True,1,Aleatório,False,False,0.0,10,20
+954,19,3,True,2,Guloso,False,False,0.0,17,20
+955,19,3,True,0,Aleatório,True,False,1.0,0,15
+955,19,3,True,1,Busca,False,False,0.0,0,15
+955,19,3,True,2,Monte Carlo,False,False,0.0,5,15
+956,19,3,True,0,Busca,True,False,1.0,0,19
+956,19,3,True,1,Monte Carlo,False,False,0.0,27,19
+956,19,3,True,2,Aleatório,False,False,0.0,8,19
+957,19,3,True,0,Monte Carlo,True,False,1.0,0,27
+957,19,3,True,1,Aleatório,False,False,0.0,10,27
+957,19,3,True,2,Busca,False,False,0.0,61,27
+958,19,3,True,0,Guloso,True,False,1.0,0,15
+958,19,3,True,1,Busca,False,False,0.0,0,15
+958,19,3,True,2,Monte Carlo,False,False,0.0,5,15
+959,19,3,True,0,Busca,True,False,1.0,0,19
+959,19,3,True,1,Monte Carlo,False,False,0.0,27,19
+959,19,3,True,2,Guloso,False,False,0.0,8,19
+960,19,3,True,0,Monte Carlo,True,False,1.0,0,20
+960,19,3,True,1,Guloso,False,False,0.0,10,20
+960,19,3,True,2,Busca,False,False,0.0,17,20
+961,0,4,False,0,Aleatório,True,False,1.0,0,17
+961,0,4,False,1,Guloso,False,False,0.0,18,17
+961,0,4,False,2,Busca,False,False,0.0,2,17
+961,0,4,False,3,Monte Carlo,False,False,0.0,10,17
+962,0,4,False,0,Guloso,True,False,1.0,0,17
+962,0,4,False,1,Busca,False,False,0.0,6,17
+962,0,4,False,2,Monte Carlo,False,False,0.0,10,17
+962,0,4,False,3,Aleatório,False,False,0.0,11,17
+963,0,4,False,0,Busca,False,False,0.0,4,18
+963,0,4,False,1,Monte Carlo,True,False,1.0,0,18
+963,0,4,False,2,Aleatório,False,False,0.0,10,18
+963,0,4,False,3,Guloso,False,False,0.0,11,18
+964,0,4,False,0,Monte Carlo,True,False,1.0,4,9
+964,0,4,False,1,Aleatório,False,False,0.0,18,9
+964,0,4,False,2,Guloso,False,False,0.0,10,9
+964,0,4,False,3,Busca,False,False,0.0,17,9
+965,1,4,False,0,Aleatório,False,False,0.0,12,19
+965,1,4,False,1,Guloso,True,False,1.0,0,19
+965,1,4,False,2,Busca,False,False,0.0,2,19
+965,1,4,False,3,Monte Carlo,False,False,0.0,6,19
+966,1,4,False,0,Guloso,False,False,0.0,10,19
+966,1,4,False,1,Busca,True,False,1.0,0,19
+966,1,4,False,2,Monte Carlo,False,False,0.0,4,19
+966,1,4,False,3,Aleatório,False,False,0.0,18,19
+967,1,4,False,0,Busca,False,False,0.0,7,19
+967,1,4,False,1,Monte Carlo,True,False,1.0,0,19
+967,1,4,False,2,Aleatório,False,False,0.0,13,19
+967,1,4,False,3,Guloso,False,False,0.0,4,19
+968,1,4,False,0,Monte Carlo,False,False,0.0,2,17
+968,1,4,False,1,Aleatório,False,False,0.0,6,17
+968,1,4,False,2,Guloso,False,False,0.0,14,17
+968,1,4,False,3,Busca,True,False,1.0,0,17
+969,2,4,False,0,Aleatório,False,False,0.0,12,22
+969,2,4,False,1,Guloso,True,False,1.0,0,22
+969,2,4,False,2,Busca,False,False,0.0,0,22
+969,2,4,False,3,Monte Carlo,False,False,0.0,12,22
+970,2,4,False,0,Guloso,False,False,0.0,8,23
+970,2,4,False,1,Busca,False,False,0.0,9,23
+970,2,4,False,2,Monte Carlo,True,False,1.0,0,23
+970,2,4,False,3,Aleatório,False,False,0.0,10,23
+971,2,4,False,0,Busca,False,False,0.0,3,16
+971,2,4,False,1,Monte Carlo,False,False,0.0,4,16
+971,2,4,False,2,Aleatório,True,False,1.0,2,16
+971,2,4,False,3,Guloso,False,False,0.0,7,16
+972,2,4,False,0,Monte Carlo,False,False,0.0,4,26
+972,2,4,False,1,Aleatório,True,False,1.0,0,26
+972,2,4,False,2,Guloso,False,False,0.0,2,26
+972,2,4,False,3,Busca,False,False,0.0,7,26
+973,3,4,False,0,Aleatório,False,False,0.0,7,20
+973,3,4,False,1,Guloso,True,False,1.0,0,20
+973,3,4,False,2,Busca,False,False,0.0,5,20
+973,3,4,False,3,Monte Carlo,False,False,0.0,19,20
+974,3,4,False,0,Guloso,False,False,0.0,5,17
+974,3,4,False,1,Busca,False,False,0.0,6,17
+974,3,4,False,2,Monte Carlo,True,False,1.0,0,17
+974,3,4,False,3,Aleatório,False,False,0.0,19,17
+975,3,4,False,0,Busca,False,False,0.0,8,20
+975,3,4,False,1,Monte Carlo,True,False,1.0,0,20
+975,3,4,False,2,Aleatório,False,False,0.0,3,20
+975,3,4,False,3,Guloso,False,False,0.0,6,20
+976,3,4,False,0,Monte Carlo,False,False,0.0,7,18
+976,3,4,False,1,Aleatório,False,False,0.0,10,18
+976,3,4,False,2,Guloso,True,False,1.0,3,18
+976,3,4,False,3,Busca,False,False,0.0,11,18
+977,4,4,False,0,Aleatório,False,False,0.0,18,16
+977,4,4,False,1,Guloso,False,False,0.0,12,16
+977,4,4,False,2,Busca,True,False,1.0,8,16
+977,4,4,False,3,Monte Carlo,False,False,0.0,11,16
+978,4,4,False,0,Guloso,False,False,0.0,31,12
+978,4,4,False,1,Busca,False,False,0.0,12,12
+978,4,4,False,2,Monte Carlo,True,False,1.0,11,12
+978,4,4,False,3,Aleatório,False,False,0.0,23,12
+979,4,4,False,0,Busca,False,False,0.0,18,14
+979,4,4,False,1,Monte Carlo,False,False,0.0,12,14
+979,4,4,False,2,Aleatório,True,False,1.0,2,14
+979,4,4,False,3,Guloso,False,False,0.0,6,14
+980,4,4,False,0,Monte Carlo,False,False,0.0,10,25
+980,4,4,False,1,Aleatório,False,False,0.0,7,25
+980,4,4,False,2,Guloso,False,False,0.0,2,25
+980,4,4,False,3,Busca,True,False,1.0,0,25
+981,5,4,False,0,Aleatório,False,False,0.0,11,17
+981,5,4,False,1,Guloso,True,False,1.0,0,17
+981,5,4,False,2,Busca,False,False,0.0,3,17
+981,5,4,False,3,Monte Carlo,False,False,0.0,2,17
+982,5,4,False,0,Guloso,False,False,0.0,6,20
+982,5,4,False,1,Busca,False,False,0.0,8,20
+982,5,4,False,2,Monte Carlo,True,False,1.0,3,20
+982,5,4,False,3,Aleatório,False,False,0.0,8,20
+983,5,4,False,0,Busca,True,False,1.0,6,16
+983,5,4,False,1,Monte Carlo,False,False,0.0,16,16
+983,5,4,False,2,Aleatório,False,False,0.0,9,16
+983,5,4,False,3,Guloso,False,False,0.0,13,16
+984,5,4,False,0,Monte Carlo,False,True,0.5,23,15
+984,5,4,False,1,Aleatório,False,True,0.5,6,15
+984,5,4,False,2,Guloso,False,True,0.5,6,15
+984,5,4,False,3,Busca,False,True,0.5,7,15
+985,6,4,False,0,Aleatório,False,False,0.0,4,28
+985,6,4,False,1,Guloso,True,False,1.0,0,28
+985,6,4,False,2,Busca,False,False,0.0,16,28
+985,6,4,False,3,Monte Carlo,False,False,0.0,4,28
+986,6,4,False,0,Guloso,True,False,1.0,0,23
+986,6,4,False,1,Busca,False,False,0.0,8,23
+986,6,4,False,2,Monte Carlo,False,False,0.0,12,23
+986,6,4,False,3,Aleatório,False,False,0.0,4,23
+987,6,4,False,0,Busca,False,False,0.0,4,28
+987,6,4,False,1,Monte Carlo,True,False,1.0,0,28
+987,6,4,False,2,Aleatório,False,False,0.0,16,28
+987,6,4,False,3,Guloso,False,False,0.0,4,28
+988,6,4,False,0,Monte Carlo,False,False,0.0,3,18
+988,6,4,False,1,Aleatório,False,False,0.0,10,18
+988,6,4,False,2,Guloso,False,False,0.0,9,18
+988,6,4,False,3,Busca,True,False,1.0,2,18
+989,7,4,False,0,Aleatório,False,False,0.0,4,17
+989,7,4,False,1,Guloso,True,False,1.0,0,17
+989,7,4,False,2,Busca,False,False,0.0,4,17
+989,7,4,False,3,Monte Carlo,False,False,0.0,11,17
+990,7,4,False,0,Guloso,False,False,0.0,3,22
+990,7,4,False,1,Busca,False,False,0.0,8,22
+990,7,4,False,2,Monte Carlo,True,False,1.0,0,22
+990,7,4,False,3,Aleatório,False,False,0.0,11,22
+991,7,4,False,0,Busca,True,False,1.0,3,18
+991,7,4,False,1,Monte Carlo,False,False,0.0,8,18
+991,7,4,False,2,Aleatório,False,False,0.0,6,18
+991,7,4,False,3,Guloso,False,False,0.0,7,18
+992,7,4,False,0,Monte Carlo,False,False,0.0,5,18
+992,7,4,False,1,Aleatório,False,False,0.0,16,18
+992,7,4,False,2,Guloso,True,False,1.0,0,18
+992,7,4,False,3,Busca,False,False,0.0,10,18
+993,8,4,False,0,Aleatório,False,False,0.0,19,20
+993,8,4,False,1,Guloso,False,False,0.0,8,20
+993,8,4,False,2,Busca,False,False,0.0,7,20
+993,8,4,False,3,Monte Carlo,True,False,1.0,0,20
+994,8,4,False,0,Guloso,False,False,0.0,4,20
+994,8,4,False,1,Busca,False,False,0.0,6,20
+994,8,4,False,2,Monte Carlo,False,False,0.0,6,20
+994,8,4,False,3,Aleatório,True,False,1.0,0,20
+995,8,4,False,0,Busca,False,False,0.0,7,18
+995,8,4,False,1,Monte Carlo,True,False,1.0,0,18
+995,8,4,False,2,Aleatório,False,False,0.0,10,18
+995,8,4,False,3,Guloso,False,False,0.0,9,18
+996,8,4,False,0,Monte Carlo,True,False,1.0,0,17
+996,8,4,False,1,Aleatório,False,False,0.0,3,17
+996,8,4,False,2,Guloso,False,False,0.0,17,17
+996,8,4,False,3,Busca,False,False,0.0,1,17
+997,9,4,False,0,Aleatório,False,False,0.0,12,13
+997,9,4,False,1,Guloso,False,False,0.0,18,13
+997,9,4,False,2,Busca,False,False,0.0,13,13
+997,9,4,False,3,Monte Carlo,True,False,1.0,11,13
+998,9,4,False,0,Guloso,True,False,1.0,0,21
+998,9,4,False,1,Busca,False,False,0.0,2,21
+998,9,4,False,2,Monte Carlo,False,False,0.0,9,21
+998,9,4,False,3,Aleatório,False,False,0.0,4,21
+999,9,4,False,0,Busca,False,False,0.0,2,22
+999,9,4,False,1,Monte Carlo,True,False,1.0,0,22
+999,9,4,False,2,Aleatório,False,False,0.0,9,22
+999,9,4,False,3,Guloso,False,False,0.0,3,22
+1000,9,4,False,0,Monte Carlo,True,False,1.0,0,17
+1000,9,4,False,1,Aleatório,False,False,0.0,19,17
+1000,9,4,False,2,Guloso,False,False,0.0,3,17
+1000,9,4,False,3,Busca,False,False,0.0,4,17
+1001,10,4,False,0,Aleatório,True,False,1.0,0,23
+1001,10,4,False,1,Guloso,False,False,0.0,9,23
+1001,10,4,False,2,Busca,False,False,0.0,2,23
+1001,10,4,False,3,Monte Carlo,False,False,0.0,15,23
+1002,10,4,False,0,Guloso,False,False,0.0,6,16
+1002,10,4,False,1,Busca,False,False,0.0,9,16
+1002,10,4,False,2,Monte Carlo,True,False,1.0,1,16
+1002,10,4,False,3,Aleatório,False,False,0.0,11,16
+1003,10,4,False,0,Busca,True,False,1.0,0,23
+1003,10,4,False,1,Monte Carlo,False,False,0.0,12,23
+1003,10,4,False,2,Aleatório,False,False,0.0,12,23
+1003,10,4,False,3,Guloso,False,False,0.0,6,23
+1004,10,4,False,0,Monte Carlo,False,True,0.5,6,15
+1004,10,4,False,1,Aleatório,False,True,0.5,22,15
+1004,10,4,False,2,Guloso,False,True,0.5,12,15
+1004,10,4,False,3,Busca,False,True,0.5,6,15
+1005,11,4,False,0,Aleatório,False,False,0.0,18,19
+1005,11,4,False,1,Guloso,True,False,1.0,0,19
+1005,11,4,False,2,Busca,False,False,0.0,13,19
+1005,11,4,False,3,Monte Carlo,False,False,0.0,6,19
+1006,11,4,False,0,Guloso,False,False,0.0,2,20
+1006,11,4,False,1,Busca,False,False,0.0,6,20
+1006,11,4,False,2,Monte Carlo,True,False,1.0,0,20
+1006,11,4,False,3,Aleatório,False,False,0.0,4,20
+1007,11,4,False,0,Busca,False,False,0.0,6,19
+1007,11,4,False,1,Monte Carlo,True,False,1.0,0,19
+1007,11,4,False,2,Aleatório,False,False,0.0,11,19
+1007,11,4,False,3,Guloso,False,False,0.0,0,19
+1008,11,4,False,0,Monte Carlo,False,False,0.0,2,19
+1008,11,4,False,1,Aleatório,True,False,1.0,0,19
+1008,11,4,False,2,Guloso,False,False,0.0,5,19
+1008,11,4,False,3,Busca,False,False,0.0,0,19
+1009,12,4,False,0,Aleatório,True,False,1.0,0,19
+1009,12,4,False,1,Guloso,False,False,0.0,4,19
+1009,12,4,False,2,Busca,False,False,0.0,5,19
+1009,12,4,False,3,Monte Carlo,False,False,0.0,10,19
+1010,12,4,False,0,Guloso,True,False,1.0,0,19
+1010,12,4,False,1,Busca,False,False,0.0,15,19
+1010,12,4,False,2,Monte Carlo,False,False,0.0,12,19
+1010,12,4,False,3,Aleatório,False,False,0.0,17,19
+1011,12,4,False,0,Busca,False,False,0.0,3,20
+1011,12,4,False,1,Monte Carlo,True,False,1.0,0,20
+1011,12,4,False,2,Aleatório,False,False,0.0,14,20
+1011,12,4,False,3,Guloso,False,False,0.0,7,20
+1012,12,4,False,0,Monte Carlo,False,False,0.0,11,16
+1012,12,4,False,1,Aleatório,False,False,0.0,10,16
+1012,12,4,False,2,Guloso,True,False,1.0,5,16
+1012,12,4,False,3,Busca,False,False,0.0,9,16
+1013,13,4,False,0,Aleatório,False,False,0.0,9,21
+1013,13,4,False,1,Guloso,False,False,0.0,4,21
+1013,13,4,False,2,Busca,True,False,1.0,0,21
+1013,13,4,False,3,Monte Carlo,False,False,0.0,2,21
+1014,13,4,False,0,Guloso,False,False,0.0,0,24
+1014,13,4,False,1,Busca,True,False,1.0,0,24
+1014,13,4,False,2,Monte Carlo,False,False,0.0,9,24
+1014,13,4,False,3,Aleatório,False,False,0.0,15,24
+1015,13,4,False,0,Busca,True,False,1.0,3,15
+1015,13,4,False,1,Monte Carlo,False,False,0.0,5,15
+1015,13,4,False,2,Aleatório,False,False,0.0,15,15
+1015,13,4,False,3,Guloso,False,False,0.0,9,15
+1016,13,4,False,0,Monte Carlo,True,False,1.0,0,19
+1016,13,4,False,1,Aleatório,False,False,0.0,4,19
+1016,13,4,False,2,Guloso,False,False,0.0,15,19
+1016,13,4,False,3,Busca,False,False,0.0,15,19
+1017,14,4,False,0,Aleatório,False,False,0.0,6,18
+1017,14,4,False,1,Guloso,False,False,0.0,5,18
+1017,14,4,False,2,Busca,False,False,0.0,8,18
+1017,14,4,False,3,Monte Carlo,True,False,1.0,1,18
+1018,14,4,False,0,Guloso,False,False,0.0,8,17
+1018,14,4,False,1,Busca,False,False,0.0,5,17
+1018,14,4,False,2,Monte Carlo,False,False,0.0,2,17
+1018,14,4,False,3,Aleatório,True,False,1.0,0,17
+1019,14,4,False,0,Busca,False,False,0.0,13,19
+1019,14,4,False,1,Monte Carlo,False,False,0.0,5,19
+1019,14,4,False,2,Aleatório,True,False,1.0,2,19
+1019,14,4,False,3,Guloso,False,False,0.0,11,19
+1020,14,4,False,0,Monte Carlo,False,False,0.0,6,25
+1020,14,4,False,1,Aleatório,False,False,0.0,15,25
+1020,14,4,False,2,Guloso,False,False,0.0,8,25
+1020,14,4,False,3,Busca,True,False,1.0,0,25
+1021,15,4,False,0,Aleatório,True,False,1.0,0,18
+1021,15,4,False,1,Guloso,False,False,0.0,11,18
+1021,15,4,False,2,Busca,False,False,0.0,6,18
+1021,15,4,False,3,Monte Carlo,False,False,0.0,10,18
+1022,15,4,False,0,Guloso,True,False,1.0,0,18
+1022,15,4,False,1,Busca,False,False,0.0,11,18
+1022,15,4,False,2,Monte Carlo,False,False,0.0,0,18
+1022,15,4,False,3,Aleatório,False,False,0.0,10,18
+1023,15,4,False,0,Busca,False,False,0.0,2,17
+1023,15,4,False,1,Monte Carlo,False,False,0.0,21,17
+1023,15,4,False,2,Aleatório,False,False,0.0,14,17
+1023,15,4,False,3,Guloso,True,False,1.0,0,17
+1024,15,4,False,0,Monte Carlo,False,False,0.0,2,21
+1024,15,4,False,1,Aleatório,False,False,0.0,21,21
+1024,15,4,False,2,Guloso,False,False,0.0,14,21
+1024,15,4,False,3,Busca,True,False,1.0,0,21
+1025,16,4,False,0,Aleatório,False,False,0.0,3,21
+1025,16,4,False,1,Guloso,False,False,0.0,2,21
+1025,16,4,False,2,Busca,True,False,1.0,0,21
+1025,16,4,False,3,Monte Carlo,False,False,0.0,3,21
+1026,16,4,False,0,Guloso,False,False,0.0,2,18
+1026,16,4,False,1,Busca,False,False,0.0,10,18
+1026,16,4,False,2,Monte Carlo,False,False,0.0,5,18
+1026,16,4,False,3,Aleatório,True,False,1.0,0,18
+1027,16,4,False,0,Busca,True,False,1.0,1,16
+1027,16,4,False,1,Monte Carlo,False,False,0.0,2,16
+1027,16,4,False,2,Aleatório,False,False,0.0,3,16
+1027,16,4,False,3,Guloso,False,False,0.0,4,16
+1028,16,4,False,0,Monte Carlo,False,False,0.0,11,18
+1028,16,4,False,1,Aleatório,False,False,0.0,12,18
+1028,16,4,False,2,Guloso,False,False,0.0,3,18
+1028,16,4,False,3,Busca,True,False,1.0,0,18
+1029,17,4,False,0,Aleatório,False,False,0.0,13,13
+1029,17,4,False,1,Guloso,True,False,1.0,4,13
+1029,17,4,False,2,Busca,False,False,0.0,12,13
+1029,17,4,False,3,Monte Carlo,False,False,0.0,24,13
+1030,17,4,False,0,Guloso,False,False,0.0,6,17
+1030,17,4,False,1,Busca,True,False,1.0,0,17
+1030,17,4,False,2,Monte Carlo,False,False,0.0,8,17
+1030,17,4,False,3,Aleatório,False,False,0.0,18,17
+1031,17,4,False,0,Busca,False,False,0.0,9,17
+1031,17,4,False,1,Monte Carlo,True,False,1.0,0,17
+1031,17,4,False,2,Aleatório,False,False,0.0,4,17
+1031,17,4,False,3,Guloso,False,False,0.0,18,17
+1032,17,4,False,0,Monte Carlo,False,False,0.0,7,17
+1032,17,4,False,1,Aleatório,True,False,1.0,0,17
+1032,17,4,False,2,Guloso,False,False,0.0,7,17
+1032,17,4,False,3,Busca,False,False,0.0,24,17
+1033,18,4,False,0,Aleatório,False,True,0.5,22,11
+1033,18,4,False,1,Guloso,False,True,0.5,8,11
+1033,18,4,False,2,Busca,False,True,0.5,8,11
+1033,18,4,False,3,Monte Carlo,False,True,0.5,20,11
+1034,18,4,False,0,Guloso,False,False,0.0,9,19
+1034,18,4,False,1,Busca,False,False,0.0,3,19
+1034,18,4,False,2,Monte Carlo,True,False,1.0,0,19
+1034,18,4,False,3,Aleatório,False,False,0.0,6,19
+1035,18,4,False,0,Busca,False,False,0.0,19,20
+1035,18,4,False,1,Monte Carlo,False,False,0.0,27,20
+1035,18,4,False,2,Aleatório,False,False,0.0,6,20
+1035,18,4,False,3,Guloso,True,False,1.0,0,20
+1036,18,4,False,0,Monte Carlo,False,False,0.0,21,20
+1036,18,4,False,1,Aleatório,False,False,0.0,11,20
+1036,18,4,False,2,Guloso,False,False,0.0,6,20
+1036,18,4,False,3,Busca,True,False,1.0,0,20
+1037,19,4,False,0,Aleatório,True,False,1.0,0,19
+1037,19,4,False,1,Guloso,False,False,0.0,5,19
+1037,19,4,False,2,Busca,False,False,0.0,11,19
+1037,19,4,False,3,Monte Carlo,False,False,0.0,4,19
+1038,19,4,False,0,Guloso,False,False,0.0,3,18
+1038,19,4,False,1,Busca,False,False,0.0,10,18
+1038,19,4,False,2,Monte Carlo,False,False,0.0,5,18
+1038,19,4,False,3,Aleatório,True,False,1.0,0,18
+1039,19,4,False,0,Busca,True,False,1.0,0,19
+1039,19,4,False,1,Monte Carlo,False,False,0.0,10,19
+1039,19,4,False,2,Aleatório,False,False,0.0,6,19
+1039,19,4,False,3,Guloso,False,False,0.0,6,19
+1040,19,4,False,0,Monte Carlo,False,False,0.0,13,17
+1040,19,4,False,1,Aleatório,False,False,0.0,3,17
+1040,19,4,False,2,Guloso,True,False,1.0,1,17
+1040,19,4,False,3,Busca,False,False,0.0,4,17
+1041,0,4,True,0,Aleatório,True,False,1.0,4,27
+1041,0,4,True,1,Guloso,False,False,0.0,5,27
+1041,0,4,True,2,Busca,False,False,0.0,11,27
+1041,0,4,True,3,Monte Carlo,False,False,0.0,14,27
+1042,0,4,True,0,Guloso,False,False,0.0,0,40
+1042,0,4,True,1,Busca,False,False,0.0,30,40
+1042,0,4,True,2,Monte Carlo,False,False,0.0,2,40
+1042,0,4,True,3,Aleatório,True,False,1.0,0,40
+1043,0,4,True,0,Busca,True,False,1.0,0,17
+1043,0,4,True,1,Monte Carlo,False,False,0.0,11,17
+1043,0,4,True,2,Aleatório,False,False,0.0,5,17
+1043,0,4,True,3,Guloso,False,False,0.0,10,17
+1044,0,4,True,0,Monte Carlo,False,False,0.0,20,27
+1044,0,4,True,1,Aleatório,False,False,0.0,14,27
+1044,0,4,True,2,Guloso,True,False,1.0,0,27
+1044,0,4,True,3,Busca,False,False,0.0,39,27
+1045,1,4,True,0,Aleatório,False,False,0.0,30,32
+1045,1,4,True,1,Guloso,False,False,0.0,10,32
+1045,1,4,True,2,Busca,True,False,1.0,0,32
+1045,1,4,True,3,Monte Carlo,False,False,0.0,17,32
+1046,1,4,True,0,Guloso,True,False,1.0,0,26
+1046,1,4,True,1,Busca,False,False,0.0,42,26
+1046,1,4,True,2,Monte Carlo,False,False,0.0,4,26
+1046,1,4,True,3,Aleatório,False,False,0.0,23,26
+1047,1,4,True,0,Busca,True,False,1.0,0,26
+1047,1,4,True,1,Monte Carlo,False,False,0.0,24,26
+1047,1,4,True,2,Aleatório,False,False,0.0,10,26
+1047,1,4,True,3,Guloso,False,False,0.0,19,26
+1048,1,4,True,0,Monte Carlo,False,False,0.0,14,35
+1048,1,4,True,1,Aleatório,True,False,1.0,0,35
+1048,1,4,True,2,Guloso,False,False,0.0,5,35
+1048,1,4,True,3,Busca,False,False,0.0,18,35
+1049,2,4,True,0,Aleatório,False,False,0.0,7,27
+1049,2,4,True,1,Guloso,False,False,0.0,11,27
+1049,2,4,True,2,Busca,True,False,1.0,6,27
+1049,2,4,True,3,Monte Carlo,False,False,0.0,18,27
+1050,2,4,True,0,Guloso,False,False,0.0,8,22
+1050,2,4,True,1,Busca,False,False,0.0,11,22
+1050,2,4,True,2,Monte Carlo,True,False,1.0,0,22
+1050,2,4,True,3,Aleatório,False,False,0.0,3,22
+1051,2,4,True,0,Busca,False,False,0.0,8,28
+1051,2,4,True,1,Monte Carlo,True,False,1.0,0,28
+1051,2,4,True,2,Aleatório,False,False,0.0,2,28
+1051,2,4,True,3,Guloso,False,False,0.0,5,28
+1052,2,4,True,0,Monte Carlo,False,False,0.0,12,28
+1052,2,4,True,1,Aleatório,False,False,0.0,19,28
+1052,2,4,True,2,Guloso,False,False,0.0,22,28
+1052,2,4,True,3,Busca,True,False,1.0,0,28
+1053,3,4,True,0,Aleatório,True,False,1.0,5,24
+1053,3,4,True,1,Guloso,False,False,0.0,30,24
+1053,3,4,True,2,Busca,False,False,0.0,23,24
+1053,3,4,True,3,Monte Carlo,False,False,0.0,6,24
+1054,3,4,True,0,Guloso,False,False,0.0,5,21
+1054,3,4,True,1,Busca,False,False,0.0,21,21
+1054,3,4,True,2,Monte Carlo,False,False,0.0,3,21
+1054,3,4,True,3,Aleatório,True,False,1.0,0,21
+1055,3,4,True,0,Busca,False,False,0.0,8,23
+1055,3,4,True,1,Monte Carlo,False,False,0.0,11,23
+1055,3,4,True,2,Aleatório,True,False,1.0,0,23
+1055,3,4,True,3,Guloso,False,False,0.0,41,23
+1056,3,4,True,0,Monte Carlo,False,False,0.0,5,19
+1056,3,4,True,1,Aleatório,False,False,0.0,16,19
+1056,3,4,True,2,Guloso,True,False,1.0,0,19
+1056,3,4,True,3,Busca,False,False,0.0,14,19
+1057,4,4,True,0,Aleatório,False,False,0.0,10,37
+1057,4,4,True,1,Guloso,False,False,0.0,24,37
+1057,4,4,True,2,Busca,True,False,1.0,9,37
+1057,4,4,True,3,Monte Carlo,False,False,0.0,17,37
+1058,4,4,True,0,Guloso,True,False,1.0,0,29
+1058,4,4,True,1,Busca,False,False,0.0,11,29
+1058,4,4,True,2,Monte Carlo,False,False,0.0,2,29
+1058,4,4,True,3,Aleatório,False,False,0.0,11,29
+1059,4,4,True,0,Busca,False,False,0.0,8,36
+1059,4,4,True,1,Monte Carlo,False,False,0.0,4,36
+1059,4,4,True,2,Aleatório,True,False,1.0,0,36
+1059,4,4,True,3,Guloso,False,False,0.0,18,36
+1060,4,4,True,0,Monte Carlo,False,False,0.0,14,18
+1060,4,4,True,1,Aleatório,False,False,0.0,4,18
+1060,4,4,True,2,Guloso,False,False,0.0,3,18
+1060,4,4,True,3,Busca,True,False,1.0,0,18
+1061,5,4,True,0,Aleatório,False,False,0.0,11,17
+1061,5,4,True,1,Guloso,True,False,1.0,0,17
+1061,5,4,True,2,Busca,False,False,0.0,3,17
+1061,5,4,True,3,Monte Carlo,False,False,0.0,2,17
+1062,5,4,True,0,Guloso,True,False,1.0,0,28
+1062,5,4,True,1,Busca,False,False,0.0,7,28
+1062,5,4,True,2,Monte Carlo,False,False,0.0,9,28
+1062,5,4,True,3,Aleatório,False,False,0.0,19,28
+1063,5,4,True,0,Busca,False,False,0.0,4,31
+1063,5,4,True,1,Monte Carlo,False,False,0.0,10,31
+1063,5,4,True,2,Aleatório,False,False,0.0,6,31
+1063,5,4,True,3,Guloso,True,False,1.0,0,31
+1064,5,4,True,0,Monte Carlo,False,True,0.5,67,23
+1064,5,4,True,1,Aleatório,False,True,0.5,6,23
+1064,5,4,True,2,Guloso,False,True,0.5,6,23
+1064,5,4,True,3,Busca,False,True,0.5,7,23
+1065,6,4,True,0,Aleatório,True,False,1.0,0,27
+1065,6,4,True,1,Guloso,False,False,0.0,8,27
+1065,6,4,True,2,Busca,False,False,0.0,22,27
+1065,6,4,True,3,Monte Carlo,False,False,0.0,8,27
+1066,6,4,True,0,Guloso,False,False,0.0,4,24
+1066,6,4,True,1,Busca,False,False,0.0,4,24
+1066,6,4,True,2,Monte Carlo,True,False,1.0,0,24
+1066,6,4,True,3,Aleatório,False,False,0.0,32,24
+1067,6,4,True,0,Busca,False,False,0.0,4,23
+1067,6,4,True,1,Monte Carlo,False,False,0.0,8,23
+1067,6,4,True,2,Aleatório,False,False,0.0,25,23
+1067,6,4,True,3,Guloso,True,False,1.0,0,23
+1068,6,4,True,0,Monte Carlo,False,False,0.0,3,20
+1068,6,4,True,1,Aleatório,False,False,0.0,13,20
+1068,6,4,True,2,Guloso,False,False,0.0,6,20
+1068,6,4,True,3,Busca,True,False,1.0,0,20
+1069,7,4,True,0,Aleatório,False,False,0.0,17,29
+1069,7,4,True,1,Guloso,True,False,1.0,0,29
+1069,7,4,True,2,Busca,False,False,0.0,3,29
+1069,7,4,True,3,Monte Carlo,False,False,0.0,26,29
+1070,7,4,True,0,Guloso,False,False,0.0,4,30
+1070,7,4,True,1,Busca,False,False,0.0,6,30
+1070,7,4,True,2,Monte Carlo,True,False,1.0,0,30
+1070,7,4,True,3,Aleatório,False,False,0.0,16,30
+1071,7,4,True,0,Busca,False,False,0.0,4,29
+1071,7,4,True,1,Monte Carlo,False,False,0.0,1,29
+1071,7,4,True,2,Aleatório,False,False,0.0,2,29
+1071,7,4,True,3,Guloso,True,False,1.0,0,29
+1072,7,4,True,0,Monte Carlo,False,False,0.0,8,27
+1072,7,4,True,1,Aleatório,False,False,0.0,20,27
+1072,7,4,True,2,Guloso,False,False,0.0,36,27
+1072,7,4,True,3,Busca,True,False,1.0,0,27
+1073,8,4,True,0,Aleatório,False,False,0.0,12,28
+1073,8,4,True,1,Guloso,False,False,0.0,32,28
+1073,8,4,True,2,Busca,False,False,0.0,23,28
+1073,8,4,True,3,Monte Carlo,True,False,1.0,0,28
+1074,8,4,True,0,Guloso,False,False,0.0,9,31
+1074,8,4,True,1,Busca,False,False,0.0,22,31
+1074,8,4,True,2,Monte Carlo,True,False,1.0,0,31
+1074,8,4,True,3,Aleatório,False,False,0.0,17,31
+1075,8,4,True,0,Busca,False,False,0.0,7,40
+1075,8,4,True,1,Monte Carlo,False,False,0.0,17,40
+1075,8,4,True,2,Aleatório,False,False,0.0,10,40
+1075,8,4,True,3,Guloso,True,False,1.0,0,40
+1076,8,4,True,0,Monte Carlo,False,False,0.0,6,26
+1076,8,4,True,1,Aleatório,False,False,0.0,18,26
+1076,8,4,True,2,Guloso,True,False,1.0,0,26
+1076,8,4,True,3,Busca,False,False,0.0,8,26
+1077,9,4,True,0,Aleatório,False,False,0.0,57,27
+1077,9,4,True,1,Guloso,False,False,0.0,8,27
+1077,9,4,True,2,Busca,True,False,1.0,0,27
+1077,9,4,True,3,Monte Carlo,False,False,0.0,10,27
+1078,9,4,True,0,Guloso,False,False,0.0,1,31
+1078,9,4,True,1,Busca,False,False,0.0,16,31
+1078,9,4,True,2,Monte Carlo,True,False,1.0,0,31
+1078,9,4,True,3,Aleatório,False,False,0.0,21,31
+1079,9,4,True,0,Busca,True,False,1.0,0,25
+1079,9,4,True,1,Monte Carlo,False,False,0.0,18,25
+1079,9,4,True,2,Aleatório,False,False,0.0,63,25
+1079,9,4,True,3,Guloso,False,False,0.0,11,25
+1080,9,4,True,0,Monte Carlo,False,False,0.0,5,28
+1080,9,4,True,1,Aleatório,False,False,0.0,56,28
+1080,9,4,True,2,Guloso,False,False,0.0,10,28
+1080,9,4,True,3,Busca,True,False,1.0,0,28
+1081,10,4,True,0,Aleatório,False,False,0.0,18,32
+1081,10,4,True,1,Guloso,True,False,1.0,0,32
+1081,10,4,True,2,Busca,False,False,0.0,5,32
+1081,10,4,True,3,Monte Carlo,False,False,0.0,22,32
+1082,10,4,True,0,Guloso,True,False,1.0,0,26
+1082,10,4,True,1,Busca,False,False,0.0,9,26
+1082,10,4,True,2,Monte Carlo,False,False,0.0,28,26
+1082,10,4,True,3,Aleatório,False,False,0.0,6,26
+1083,10,4,True,0,Busca,True,False,1.0,0,27
+1083,10,4,True,1,Monte Carlo,False,False,0.0,8,27
+1083,10,4,True,2,Aleatório,False,False,0.0,39,27
+1083,10,4,True,3,Guloso,False,False,0.0,17,27
+1084,10,4,True,0,Monte Carlo,True,False,1.0,0,25
+1084,10,4,True,1,Aleatório,False,False,0.0,5,25
+1084,10,4,True,2,Guloso,False,False,0.0,1,25
+1084,10,4,True,3,Busca,False,False,0.0,33,25
+1085,11,4,True,0,Aleatório,False,False,0.0,40,28
+1085,11,4,True,1,Guloso,False,False,0.0,7,28
+1085,11,4,True,2,Busca,True,False,1.0,0,28
+1085,11,4,True,3,Monte Carlo,False,False,0.0,11,28
+1086,11,4,True,0,Guloso,True,False,1.0,0,34
+1086,11,4,True,1,Busca,False,False,0.0,7,34
+1086,11,4,True,2,Monte Carlo,False,False,0.0,8,34
+1086,11,4,True,3,Aleatório,False,False,0.0,16,34
+1087,11,4,True,0,Busca,False,False,0.0,23,36
+1087,11,4,True,1,Monte Carlo,False,False,0.0,5,36
+1087,11,4,True,2,Aleatório,True,False,1.0,0,36
+1087,11,4,True,3,Guloso,False,False,0.0,0,36
+1088,11,4,True,0,Monte Carlo,False,False,0.0,15,43
+1088,11,4,True,1,Aleatório,True,False,1.0,0,43
+1088,11,4,True,2,Guloso,False,False,0.0,1,43
+1088,11,4,True,3,Busca,False,False,0.0,0,43
+1089,12,4,True,0,Aleatório,False,False,0.0,6,20
+1089,12,4,True,1,Guloso,False,False,0.0,5,20
+1089,12,4,True,2,Busca,True,False,1.0,0,20
+1089,12,4,True,3,Monte Carlo,False,False,0.0,21,20
+1090,12,4,True,0,Guloso,False,False,0.0,5,17
+1090,12,4,True,1,Busca,False,False,0.0,10,17
+1090,12,4,True,2,Monte Carlo,True,False,1.0,0,17
+1090,12,4,True,3,Aleatório,False,False,0.0,4,17
+1091,12,4,True,0,Busca,False,True,0.5,10,28
+1091,12,4,True,1,Monte Carlo,False,True,0.5,18,28
+1091,12,4,True,2,Aleatório,False,True,0.5,12,28
+1091,12,4,True,3,Guloso,False,True,0.5,10,28
+1092,12,4,True,0,Monte Carlo,False,False,0.0,6,19
+1092,12,4,True,1,Aleatório,False,False,0.0,10,19
+1092,12,4,True,2,Guloso,False,False,0.0,5,19
+1092,12,4,True,3,Busca,True,False,1.0,0,19
+1093,13,4,True,0,Aleatório,False,False,0.0,7,24
+1093,13,4,True,1,Guloso,True,False,1.0,1,24
+1093,13,4,True,2,Busca,False,False,0.0,42,24
+1093,13,4,True,3,Monte Carlo,False,False,0.0,2,24
+1094,13,4,True,0,Guloso,True,False,1.0,0,26
+1094,13,4,True,1,Busca,False,False,0.0,5,26
+1094,13,4,True,2,Monte Carlo,False,False,0.0,18,26
+1094,13,4,True,3,Aleatório,False,False,0.0,22,26
+1095,13,4,True,0,Busca,False,False,0.0,20,24
+1095,13,4,True,1,Monte Carlo,False,False,0.0,4,24
+1095,13,4,True,2,Aleatório,False,False,0.0,30,24
+1095,13,4,True,3,Guloso,True,False,1.0,0,24
+1096,13,4,True,0,Monte Carlo,False,False,0.0,8,32
+1096,13,4,True,1,Aleatório,True,False,1.0,0,32
+1096,13,4,True,2,Guloso,False,False,0.0,11,32
+1096,13,4,True,3,Busca,False,False,0.0,7,32
+1097,14,4,True,0,Aleatório,False,False,0.0,25,32
+1097,14,4,True,1,Guloso,False,False,0.0,5,32
+1097,14,4,True,2,Busca,True,False,1.0,0,32
+1097,14,4,True,3,Monte Carlo,False,False,0.0,9,32
+1098,14,4,True,0,Guloso,False,False,0.0,11,24
+1098,14,4,True,1,Busca,False,False,0.0,5,24
+1098,14,4,True,2,Monte Carlo,True,False,1.0,0,24
+1098,14,4,True,3,Aleatório,False,False,0.0,12,24
+1099,14,4,True,0,Busca,False,False,0.0,14,36
+1099,14,4,True,1,Monte Carlo,False,False,0.0,0,36
+1099,14,4,True,2,Aleatório,True,False,1.0,0,36
+1099,14,4,True,3,Guloso,False,False,0.0,7,36
+1100,14,4,True,0,Monte Carlo,True,False,1.0,0,42
+1100,14,4,True,1,Aleatório,False,False,0.0,10,42
+1100,14,4,True,2,Guloso,False,False,0.0,6,42
+1100,14,4,True,3,Busca,False,False,0.0,14,42
+1101,15,4,True,0,Aleatório,False,False,0.0,11,29
+1101,15,4,True,1,Guloso,False,False,0.0,11,29
+1101,15,4,True,2,Busca,True,False,1.0,6,29
+1101,15,4,True,3,Monte Carlo,False,False,0.0,18,29
+1102,15,4,True,0,Guloso,True,False,1.0,0,38
+1102,15,4,True,1,Busca,False,False,0.0,6,38
+1102,15,4,True,2,Monte Carlo,False,False,0.0,0,38
+1102,15,4,True,3,Aleatório,False,False,0.0,9,38
+1103,15,4,True,0,Busca,False,False,0.0,2,23
+1103,15,4,True,1,Monte Carlo,False,False,0.0,25,23
+1103,15,4,True,2,Aleatório,False,False,0.0,12,23
+1103,15,4,True,3,Guloso,True,False,1.0,0,23
+1104,15,4,True,0,Monte Carlo,False,False,0.0,3,29
+1104,15,4,True,1,Aleatório,False,False,0.0,24,29
+1104,15,4,True,2,Guloso,False,False,0.0,6,29
+1104,15,4,True,3,Busca,True,False,1.0,0,29
+1105,16,4,True,0,Aleatório,False,False,0.0,5,18
+1105,16,4,True,1,Guloso,False,False,0.0,8,18
+1105,16,4,True,2,Busca,True,False,1.0,0,18
+1105,16,4,True,3,Monte Carlo,False,False,0.0,11,18
+1106,16,4,True,0,Guloso,True,False,1.0,1,24
+1106,16,4,True,1,Busca,False,False,0.0,12,24
+1106,16,4,True,2,Monte Carlo,False,False,0.0,36,24
+1106,16,4,True,3,Aleatório,False,False,0.0,11,24
+1107,16,4,True,0,Busca,True,False,1.0,0,27
+1107,16,4,True,1,Monte Carlo,False,False,0.0,2,27
+1107,16,4,True,2,Aleatório,False,False,0.0,18,27
+1107,16,4,True,3,Guloso,False,False,0.0,26,27
+1108,16,4,True,0,Monte Carlo,False,False,0.0,11,19
+1108,16,4,True,1,Aleatório,False,False,0.0,22,19
+1108,16,4,True,2,Guloso,True,False,1.0,0,19
+1108,16,4,True,3,Busca,False,False,0.0,3,19
+1109,17,4,True,0,Aleatório,True,False,1.0,8,27
+1109,17,4,True,1,Guloso,False,False,0.0,17,27
+1109,17,4,True,2,Busca,False,False,0.0,19,27
+1109,17,4,True,3,Monte Carlo,False,False,0.0,22,27
+1110,17,4,True,0,Guloso,False,False,0.0,6,29
+1110,17,4,True,1,Busca,True,False,1.0,0,29
+1110,17,4,True,2,Monte Carlo,False,False,0.0,11,29
+1110,17,4,True,3,Aleatório,False,False,0.0,22,29
+1111,17,4,True,0,Busca,False,False,0.0,2,29
+1111,17,4,True,1,Monte Carlo,True,False,1.0,0,29
+1111,17,4,True,2,Aleatório,False,False,0.0,13,29
+1111,17,4,True,3,Guloso,False,False,0.0,16,29
+1112,17,4,True,0,Monte Carlo,True,False,1.0,0,32
+1112,17,4,True,1,Aleatório,False,False,0.0,17,32
+1112,17,4,True,2,Guloso,False,False,0.0,7,32
+1112,17,4,True,3,Busca,False,False,0.0,6,32
+1113,18,4,True,0,Aleatório,False,False,0.0,22,28
+1113,18,4,True,1,Guloso,False,False,0.0,3,28
+1113,18,4,True,2,Busca,False,False,0.0,17,28
+1113,18,4,True,3,Monte Carlo,True,False,1.0,0,28
+1114,18,4,True,0,Guloso,False,False,0.0,8,27
+1114,18,4,True,1,Busca,True,False,1.0,5,27
+1114,18,4,True,2,Monte Carlo,False,False,0.0,14,27
+1114,18,4,True,3,Aleatório,False,False,0.0,21,27
+1115,18,4,True,0,Busca,True,False,1.0,0,29
+1115,18,4,True,1,Monte Carlo,False,False,0.0,18,29
+1115,18,4,True,2,Aleatório,False,False,0.0,23,29
+1115,18,4,True,3,Guloso,False,False,0.0,5,29
+1116,18,4,True,0,Monte Carlo,False,False,0.0,9,26
+1116,18,4,True,1,Aleatório,False,False,0.0,5,26
+1116,18,4,True,2,Guloso,False,False,0.0,12,26
+1116,18,4,True,3,Busca,True,False,1.0,0,26
+1117,19,4,True,0,Aleatório,False,False,0.0,43,26
+1117,19,4,True,1,Guloso,False,False,0.0,5,26
+1117,19,4,True,2,Busca,False,False,0.0,1,26
+1117,19,4,True,3,Monte Carlo,True,False,1.0,0,26
+1118,19,4,True,0,Guloso,True,False,1.0,0,24
+1118,19,4,True,1,Busca,False,False,0.0,0,24
+1118,19,4,True,2,Monte Carlo,False,False,0.0,23,24
+1118,19,4,True,3,Aleatório,False,False,0.0,10,24
+1119,19,4,True,0,Busca,False,False,0.0,9,20
+1119,19,4,True,1,Monte Carlo,False,False,0.0,3,20
+1119,19,4,True,2,Aleatório,False,False,0.0,6,20
+1119,19,4,True,3,Guloso,True,False,1.0,0,20
+1120,19,4,True,0,Monte Carlo,False,False,0.0,10,20
+1120,19,4,True,1,Aleatório,False,False,0.0,0,20
+1120,19,4,True,2,Guloso,False,False,0.0,5,20
+1120,19,4,True,3,Busca,True,False,1.0,0,20

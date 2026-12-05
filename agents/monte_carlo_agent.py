@@ -4,6 +4,7 @@ import random
 from time import perf_counter
 
 from agents.base import BaseAgent
+from agents.sampling import SamplingLimit, distribute_tiles
 from domino import rules
 from domino.actions import DrawAction, PassAction, PlayAction
 from domino.game import Game
@@ -16,20 +17,38 @@ class MonteCarloAgent(BaseAgent):
     pelo histórico público, rollout semi-guloso e construção leve de estado.
     """
 
-    def __init__(self, simulations: int = 50, rollout_greedy_prob: float = 0.8, seed: int | None = None):
+    def __init__(self, simulations: int = 50, rollout_greedy_prob: float = 0.8,
+                 seed: int | None = None, time_limit: float = 0.2):
         """
         :param simulations: Número de partidas simuladas para cada jogada candidata.
         :param rollout_greedy_prob: Probabilidade de usar escolha heurística no rollout.
         :param seed: Semente opcional para reprodutibilidade.
         """
         super().__init__()
+        if not isinstance(simulations, int) or simulations < 1:
+            raise ValueError("simulations deve ser um inteiro positivo.")
+        if not 0 <= rollout_greedy_prob <= 1 or time_limit <= 0:
+            raise ValueError("Probabilidade deve estar entre 0 e 1 e tempo deve ser positivo.")
         self.simulations = simulations
         self.rollout_greedy_prob = rollout_greedy_prob
         self.rng = random.Random(seed)
         self.last_stats: dict = {}
+        self.time_limit = time_limit
+
+    def choose_action(self, game: Game):
+        if game.round_over:
+            raise ValueError("A rodada já terminou.")
+        start = perf_counter()
+        self.last_stats = {"rollouts": 0, "nodes": 0, "win_rate": None,
+                           "seconds": 0.0, "batches": 0, "limited": False}
+        action = super().choose_action(game)
+        self.last_stats["seconds"] = perf_counter() - start
+        return action
 
     def choose_play(self, game: Game, playable: list[int]) -> PlayAction:
         start = perf_counter()
+        self._deadline = start + self.time_limit
+        self._rollout_nodes = 0
         player = game.current_player
         my_index = game.current_player_index
         n_players = len(game.players)
@@ -49,8 +68,10 @@ class MonteCarloAgent(BaseAgent):
             self.last_stats = {
                 "rollouts": 0,
                 "nodes": 0,
-                "win_rate": 1.0,
+                "win_rate": None,
                 "seconds": perf_counter() - start,
+                "batches": 0,
+                "limited": False,
             }
             return candidate_actions[0]
 
@@ -69,53 +90,51 @@ class MonteCarloAgent(BaseAgent):
             if idx != my_index
         }
 
-        best_action = candidate_actions[0]
+        best_action = max(candidate_actions,
+                          key=lambda a: (player.tiles[a.tile_index].is_double,
+                                         sum(player.tiles[a.tile_index])))
         best_score = (-1.0, float("-inf"))
         total_rollouts = 0
         total_steps = 0
 
-        for action in candidate_actions:
-            wins = 0.0
-            point_margin_sum = 0.0
-
+        totals = [[0.0, 0.0] for _ in candidate_actions]
+        batches = 0
+        limited = False
+        try:
+            # Cada lote avalia todas as ações; lotes parciais não favorecem
+            # ações que por acaso receberam mais simulações que as demais.
             for _ in range(self.simulations):
-                sim_game = self._determinize_light_game(
-                    game, my_index, unknown_tuples, constraints
-                )
-                sim_game.apply_action(action)
-                steps = self._rollout(sim_game)
-
-                total_rollouts += 1
-                total_steps += steps
-
-                my_pts = sim_game.players[my_index].get_tile_points()
-                min_opp_pts = min(
-                    p.get_tile_points()
-                    for i, p in enumerate(sim_game.players)
-                    if i != my_index
-                )
-                point_margin_sum += (min_opp_pts - my_pts)
-
-                if sim_game.winner is not None:
-                    if sim_game.players.index(sim_game.winner) == my_index:
-                        wins += 1.0
-                else:
-                    #meia vitória quando empata
-                    wins += 0.5
-
-            win_rate = wins / self.simulations
-            avg_margin = point_margin_sum / self.simulations
-            score = (win_rate, avg_margin)
-
-            if score > best_score:
-                best_score = score
-                best_action = action
+                scores = []
+                for action in candidate_actions:
+                    if perf_counter() >= self._deadline:
+                        raise SamplingLimit
+                    sim_game = self._determinize_light_game(game, my_index, unknown_tuples, constraints)
+                    sim_game.apply_action(action)
+                    steps = self._rollout(sim_game)
+                    total_rollouts += 1
+                    total_steps += steps
+                    my_pts = sim_game.players[my_index].get_tile_points()
+                    min_opp_pts = min(p.get_tile_points() for i, p in enumerate(sim_game.players) if i != my_index)
+                    win = (0.5 if sim_game.winner is None else
+                           1.0 if sim_game.winner is sim_game.players[my_index] else 0.0)
+                    scores.append((win, min_opp_pts - my_pts))
+                batches += 1
+                for total, score in zip(totals, scores):
+                    total[0] += score[0]
+                    total[1] += score[1]
+                best_index = max(range(len(totals)), key=lambda i: tuple(totals[i]))
+                best_action = candidate_actions[best_index]
+                best_score = tuple(value / batches for value in totals[best_index])
+        except SamplingLimit:
+            limited = True
 
         self.last_stats = {
             "rollouts": total_rollouts,
-            "nodes": total_steps,
-            "win_rate": best_score[0],
+            "nodes": self._rollout_nodes,
+            "win_rate": best_score[0] if batches else None,
             "seconds": perf_counter() - start,
+            "batches": batches,
+            "limited": limited,
         }
         return best_action
 
@@ -152,47 +171,15 @@ class MonteCarloAgent(BaseAgent):
     ) -> Game:
         """Constrói uma cópia leve do jogo respeitando as restrições deduzidas."""
         pool = unknown_tuples.copy()
+        self.rng.shuffle(pool)
         n_players = len(game.players)
         opp_indices = [i for i in range(n_players) if i != my_index]
 
-        def valid_hand(hand: list[tuple[int, int]], restrictions: list[tuple[frozenset[int], int]]) -> bool:
-            return all(
-                sum(bool(nums.intersection(t)) for t in hand) <= lim
-                for nums, lim in restrictions
-            )
-
-        assigned: dict[int, list[tuple[int, int]]] = {}
-        rest_pool: list[tuple[int, int]] = []
-
-        # amostragem por rejeição rápida
-        for _ in range(48):
-            self.rng.shuffle(pool)
-            cursor = 0
-            ok = True
-            temp_assigned: dict[int, list[tuple[int, int]]] = {}
-
-            for idx in opp_indices:
-                size = len(game.players[idx].tiles)
-                hand = pool[cursor : cursor + size]
-                cursor += size
-                if not valid_hand(hand, constraints[idx]):
-                    ok = False
-                    break
-                temp_assigned[idx] = hand
-
-            if ok:
-                assigned = temp_assigned
-                rest_pool = pool[cursor:]
-                break
-        else:
-            # fallback uniforme caso restrições sejam muito apertadas
-            self.rng.shuffle(pool)
-            cursor = 0
-            for idx in opp_indices:
-                size = len(game.players[idx].tiles)
-                assigned[idx] = pool[cursor : cursor + size]
-                cursor += size
-            rest_pool = pool[cursor:]
+        counts = tuple(len(game.players[i].tiles) for i in opp_indices)
+        restrictions = [constraints[i] for i in opp_indices]
+        hands, rest_pool = distribute_tiles(pool, counts, restrictions, self.rng,
+                                            getattr(self, "_deadline", float("inf")))
+        assigned = dict(zip(opp_indices, hands))
 
         sim = Game()
         sim.has_stock = game.has_stock
@@ -209,6 +196,7 @@ class MonteCarloAgent(BaseAgent):
 
         stock_size = len(game.stock)
         sim.stock = [Tile(tup) for tup in rest_pool[:stock_size]]
+        sim.tiles = [Tile(tup) for tup in rest_pool[stock_size:]]
 
         sim.table.tiles_deque.extend(
             Tile((t.left_side, t.right_side)) for t in game.table.tiles_deque
@@ -222,6 +210,8 @@ class MonteCarloAgent(BaseAgent):
         """Simula a partida até o término usando política semi-gulosa (ε-greedy)."""
         steps = 0
         while not sim_game.round_over:
+            if steps >= 200 or perf_counter() >= getattr(self, "_deadline", float("inf")):
+                raise SamplingLimit
             steps += 1
             curr_player = sim_game.current_player
             playable = rules.get_playable_indices(curr_player, sim_game.table)
@@ -257,6 +247,7 @@ class MonteCarloAgent(BaseAgent):
                 action = PlayAction(tile_index=idx, side=side)
 
             sim_game.apply_action(action)
+            self._rollout_nodes = getattr(self, "_rollout_nodes", 0) + 1
 
         return steps
 
