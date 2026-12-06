@@ -112,7 +112,9 @@ O benchmark final é o caminho recomendado para a apresentação desta entrega.
 - `tests/`: regressões automatizadas.
 - `MINIMAX.md`, `MONTE_CARLO.md`: detalhes dos algoritmos.
 - `reports/final/ANALISE.md`: interpretação dos resultados finais.
-- `presentation/ROTEIRO_10_MIN.md`: roteiro de fala e demonstração.
+
+A apresentação e o roteiro de fala são materiais complementares compartilhados
+separadamente com o grupo; não fazem parte dos arquivos necessários para executar o jogo.
 
 Limitações: informação oculta aproximada por determinização; inferências são
 restrições necessárias, não uma reconstrução exata das mãos. Busca com horizonte

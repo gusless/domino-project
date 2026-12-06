@@ -158,6 +158,7 @@ def gui_stub():
     ui.agents=[RandomAgent(),RandomAgent()];ui.paused=False;ui.after_id="pending"
     ui.poll_id=None;ui._ai_future=None;ui._generation=0
     ui.btn_pause=SimpleNamespace(config=lambda **kwargs:None)
+    ui.turn_banner=SimpleNamespace(config=lambda **kwargs:None)
     ui.delay_ms=SimpleNamespace(get=lambda:50)
     ui._redraw=lambda:None;ui._on_round_over=lambda:None
     ui._extract_agent_metrics=lambda agent,action:(0,0,0.0,"test")
