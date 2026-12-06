@@ -5,6 +5,8 @@ Partidas **individuais de 2 a 4 jogadores**, com interface Tkinter e terminal.
 O professor informado pelo grupo é André Fonseca. A apresentação foi preparada
 para 10 minutos; a rubrica detalhada da disciplina não foi fornecida.
 
+---
+
 ## Executar no Windows
 
 Requer Python 3.10+ com Tkinter (incluído no instalador usual do Python no Windows).
@@ -29,6 +31,8 @@ repetida. Com quatro jogadores e sete peças não sobra monte. Nesta entrega
 não há duplas. Pausar congela a aplicação de ações de IA; Passo executa uma
 única ação e permanece pausado. Nova Rodada preserva o placar da mesma mesa.
 
+---
+
 ## Estratégias
 
 | Agente | Decisão |
@@ -49,6 +53,19 @@ O Monte Carlo usa probabilidade 0,8 de escolha gulosa nos rollouts e atribui
 0,5 a um empate simulado. Isso não altera o placar real nem garante 80% de
 vitórias. Orçamento cooperativo padrão de 0,2 segundo, sem garantia de tempo real.
 Paranoid continua apenas como referência interna para os experimentos históricos.
+
+---
+
+## Modelagem PEAS do Ambiente
+
+| Componente | Descrição no Domínio do Dominó |
+| :--- | :--- |
+| **P (Performance Measure)** | Vencer a rodada esvaziando a mão primeiro ou possuir a menor soma de pontos em caso de jogo trancado; minimizar a latência de decisão por jogada. |
+| **E (Environment)** | Mesa de dominó com 28 peças ($[0|0]$ a $[6|6]$), monte de compras opcional, 2 a 4 jogadores. Ambiente **parcialmente observável** (mãos adversárias ocultas), **estocástico**, **sequencial**, **discreto** e **multiagente**. |
+| **A (Actuators)** | Jogar uma peça válida na extremidade esquerda ou direita da mesa (`PlayAction`), comprar peça do monte (`DrawAction`) ou passar a vez (`PassAction`). |
+| **S (Sensors)** | Peças na própria mão, sequência de peças abertas na mesa, quantidade de peças restantes na mão de cada oponente, tamanho do monte e histórico de jogadas/passes. |
+
+---
 
 ## Testes
 
