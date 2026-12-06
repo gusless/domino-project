@@ -97,7 +97,7 @@ class DominoGUI:
 
         # Variáveis de configuração (espelhando cli.py)
         self.cfg_n_players = tk.IntVar(value=4)
-        self.cfg_tile_count = tk.IntVar(value=7)
+        self.cfg_tile_count = tk.StringVar(value="7")
         self.cfg_has_stock = tk.BooleanVar(value=True)
         self.cfg_pull_one = tk.BooleanVar(value=False)
         self.cfg_mode = tk.StringVar(value="ai_vs_ai")  # 'human' ou 'ai_vs_ai'
@@ -339,8 +339,14 @@ class DominoGUI:
         n = self.cfg_n_players.get()
         max_tiles = 28 // n
         self.tile_spin.config(to=max_tiles)
-        if self.cfg_tile_count.get() > max_tiles:
-            self.cfg_tile_count.set(max_tiles)
+        try:
+            tile_count = int(self.cfg_tile_count.get())
+        except (ValueError, tk.TclError):
+            # O campo pode estar vazio enquanto o usuário edita.
+            pass
+        else:
+            if tile_count > max_tiles:
+                self.cfg_tile_count.set(str(max_tiles))
         self._refresh_agent_selectors()
 
     def _refresh_agent_selectors(self) -> None:
@@ -401,17 +407,23 @@ class DominoGUI:
                         width=26,
                     ).pack(side="left")
 
-    def _start_match_from_setup(self) -> None:
-        n_players = self.cfg_n_players.get()
-        tile_count = self.cfg_tile_count.get()
-        has_stock = self.cfg_has_stock.get()
-        pull_one = self.cfg_pull_one.get()
-
+    def _read_match_configuration(self) -> tuple[int, int, bool, bool]:
+        try:
+            n_players = int(self.cfg_n_players.get())
+            tile_count = int(self.cfg_tile_count.get())
+        except (ValueError, TypeError, tk.TclError):
+            raise ValueError("Informe um número inteiro de peças por jogador.") from None
         if not 2 <= n_players <= 4:
-            messagebox.showerror("Configuração inválida", "Só são permitidos de 2 a 4 jogadores.")
-            return
+            raise ValueError("Só são permitidos de 2 a 4 jogadores.")
         if tile_count < 5 or tile_count * n_players > 28:
-            messagebox.showerror("Configuração inválida", "Quantidade de peças por jogador inválida.")
+            raise ValueError(f"Para {n_players} jogadores, informe de 5 a {28 // n_players} peças por jogador.")
+        return n_players, tile_count, self.cfg_has_stock.get(), self.cfg_pull_one.get()
+
+    def _start_match_from_setup(self) -> None:
+        try:
+            n_players, _, _, _ = self._read_match_configuration()
+        except ValueError as error:
+            messagebox.showerror("Configuração inválida", str(error))
             return
 
         self.is_ai_vs_ai = self.cfg_mode.get() == "ai_vs_ai"
@@ -672,6 +684,11 @@ class DominoGUI:
             })
 
     def _start_new_round(self) -> None:
+            try:
+                n_players, tile_count, has_stock, pull_one = self._read_match_configuration()
+            except ValueError as error:
+                messagebox.showerror("Configuração inválida", str(error))
+                return
             self._cancel_ai_work()
             if self.after_id is not None:
                 self.root.after_cancel(self.after_id)
@@ -683,10 +700,10 @@ class DominoGUI:
             self.selected_tile_idx = None
 
             self.game.start_round(
-                n_players=self.cfg_n_players.get(),
-                tile_count=self.cfg_tile_count.get(),
-                has_stock=self.cfg_has_stock.get(),
-                pull_one=self.cfg_pull_one.get(),
+                n_players=n_players,
+                tile_count=tile_count,
+                has_stock=has_stock,
+                pull_one=pull_one,
             )
 
             for i, p in enumerate(self.game.players):
@@ -702,7 +719,7 @@ class DominoGUI:
             self.last_move_summary = f"Nova rodada iniciada! {starter} começa."
 
             self._append_segments([
-                (f"◆ NOVA RODADA ({len(self.game.players)}P • {self.cfg_tile_count.get()} peças)", "banner"),
+                (f"◆ NOVA RODADA ({len(self.game.players)}P • {tile_count} peças)", "banner"),
             ])
             self._append_segments([
                 ("  Quem começa: ", "metric_key"),
@@ -724,6 +741,8 @@ class DominoGUI:
             self.after_id = None
         if not self.paused:
             self._schedule_next_turn()
+        else:
+            self._update_turn_banner()
 
     def _step_ai_once(self) -> None:
         if self.game.round_over:
@@ -738,6 +757,7 @@ class DominoGUI:
             if self._ai_future is not None:
                 if self.poll_id is not None:
                     self.root.after_cancel(self.poll_id)
+                self._update_turn_banner(single_step=True)
                 self._poll_ai_turn(self._generation, idx, True)
                 return
             self._execute_ai_turn(single_step=True)
@@ -751,6 +771,7 @@ class DominoGUI:
             self._on_round_over()
             return
 
+        self._update_turn_banner()
         if self._ai_future is not None:
             return
 
@@ -759,7 +780,6 @@ class DominoGUI:
 
         if agent is None:
             # turno do Humano (P1)
-            self._check_human_auto_options()
             self._redraw()
             return
 
@@ -769,17 +789,34 @@ class DominoGUI:
         delay = max(30, int(self.delay_ms.get()))
         self.after_id = self.root.after(delay, self._execute_ai_turn)
 
+    def _update_turn_banner(self, single_step: bool = False) -> None:
+        if self.game.round_over:
+            return  # Preserva o resultado mostrado por _on_round_over.
+        idx = self.game.current_player_index
+        name = f"P{idx + 1}"
+        if self.agents[idx] is None:
+            self._check_human_auto_options()
+        elif single_step and self._ai_future is not None:
+            self.turn_banner.config(text=f"Executando um passo de {name}...")
+        elif self.paused:
+            self.turn_banner.config(text=f"IA pausada — vez de {name}.")
+        elif self._ai_future is not None:
+            self.turn_banner.config(text=f"{name} está calculando a jogada...")
+        else:
+            self.turn_banner.config(text=f"Vez de {name}.")
+
     def _check_human_auto_options(self) -> None:
         """Se o humano não tem peças jogáveis, informa claramente na barra."""
         player = self.game.current_player
         playable = self.game.get_playable_indices(player)
         if not playable:
             if self.game.has_stock and self.game.stock:
-                self.turn_banner.config(text="Sua vez: sem encaixe — clique no MONTE para comprar!")
+                message = "Sua vez: sem encaixe — clique no MONTE para comprar!"
             else:
-                self.turn_banner.config(text="Sua vez: sem jogadas — clique em PASSAR VEZ!")
+                message = "Sua vez: sem jogadas — clique em PASSAR VEZ!"
         else:
-            self.turn_banner.config(text="Sua vez (P1): selecione uma peça destacada.")
+            message = "Sua vez (P1): selecione uma peça destacada."
+        self.turn_banner.config(text=("IA pausada. " if self.paused else "") + message)
 
     def _execute_ai_turn(self, single_step: bool = False) -> None:
         self.after_id = None
@@ -799,6 +836,7 @@ class DominoGUI:
             action = agent.choose_action(snapshot)
             return action, (perf_counter() - t0) * 1000.0
         self._ai_future = self._executor.submit(decide)
+        self._update_turn_banner(single_step=single_step)
         self.poll_id = self.root.after(20, lambda: self._poll_ai_turn(generation, idx, single_step))
 
     def _poll_ai_turn(self, generation: int, idx: int, single_step: bool) -> None:
@@ -815,6 +853,7 @@ class DominoGUI:
         except Exception as exc:
             self.paused = True
             self.btn_pause.config(text="Retomar IA")
+            self._update_turn_banner()
             messagebox.showerror("Erro do agente", str(exc))
             return
         player = self.game.current_player
