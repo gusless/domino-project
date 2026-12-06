@@ -30,7 +30,7 @@ def test_main_creates_one_agent_per_bot(monkeypatch, players, all_ai, agent_clas
             return False
 
     monkeypatch.setattr(entrypoint, "CLI", FakeCLI)
-    entrypoint.main()
+    entrypoint.run_cli()
 
     assert len(captured) == players
     if not all_ai:
@@ -69,4 +69,4 @@ def test_main_bot_decision_does_not_change_other_bots_state(monkeypatch):
             return False
 
     monkeypatch.setattr(entrypoint, "CLI", FakeCLI)
-    entrypoint.main()
+    entrypoint.run_cli()

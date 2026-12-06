@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import math
 import random
+from concurrent.futures import ThreadPoolExecutor
+from copy import deepcopy
 from time import perf_counter
 import tkinter as tk
 from tkinter import messagebox, ttk
@@ -83,6 +85,11 @@ class DominoGUI:
         self.reveal_all_var = tk.BooleanVar(value=False)
         self.paused = False
         self.after_id: str | None = None
+        self.poll_id = None
+        self._ai_future = None
+        self._generation = 0
+        self._executor = ThreadPoolExecutor(max_workers=1, thread_name_prefix="domino-ai")
+        self.root.protocol("WM_DELETE_WINDOW", self._close)
 
         # Métricas por jogador
         self.metrics: list[dict] = []
@@ -114,11 +121,28 @@ class DominoGUI:
 
     # TELA DE CONFIGURAÇÃO (ESPELHANDO A CLI + OPÇÕES DE SIMULAÇÃO)
     def _clear_container(self) -> None:
+        self._cancel_ai_work()
         if self.after_id is not None:
             self.root.after_cancel(self.after_id)
             self.after_id = None
         for widget in self.container.winfo_children():
             widget.destroy()
+
+    def _cancel_ai_work(self) -> None:
+        self._generation += 1
+        if self.poll_id is not None:
+            self.root.after_cancel(self.poll_id)
+            self.poll_id = None
+        if self._ai_future is not None:
+            self._ai_future.cancel()
+            self._ai_future = None
+
+    def _close(self) -> None:
+        self._cancel_ai_work()
+        if self.after_id is not None:
+            self.root.after_cancel(self.after_id)
+        self._executor.shutdown(wait=False, cancel_futures=True)
+        self.root.destroy()
 
     def _show_setup_screen(self) -> None:
         self._clear_container()
@@ -489,7 +513,7 @@ class DominoGUI:
             troughcolor="#0f172a",
         ).pack(side="left", padx=(4, 14))
 
-        tk.Checkbutton(
+        self.reveal_check = tk.Checkbutton(
             topbar,
             text="Mostrar todas as peças",
             variable=self.reveal_all_var,
@@ -499,7 +523,10 @@ class DominoGUI:
             selectcolor="#0f172a",
             activebackground=self.PANEL_BG,
             activeforeground=self.ACCENT,
-        ).pack(side="left")
+        )
+        self.reveal_check.pack(side="left")
+        if not self.is_ai_vs_ai:
+            self.reveal_check.configure(state="disabled")
 
         self.turn_banner = tk.Label(
             topbar,
@@ -645,12 +672,14 @@ class DominoGUI:
             })
 
     def _start_new_round(self) -> None:
+            self._cancel_ai_work()
             if self.after_id is not None:
                 self.root.after_cancel(self.after_id)
                 self.after_id = None
 
             self.paused = False
             self.btn_pause.config(text="Pausar IA")
+            self.turn_banner.config(text="Rodada em andamento.")
             self.selected_tile_idx = None
 
             self.game.start_round(
@@ -690,6 +719,9 @@ class DominoGUI:
     def _toggle_pause(self) -> None:
         self.paused = not self.paused
         self.btn_pause.config(text="Retomar IA" if self.paused else "Pausar IA")
+        if self.paused and self.after_id is not None:
+            self.root.after_cancel(self.after_id)
+            self.after_id = None
         if not self.paused:
             self._schedule_next_turn()
 
@@ -698,7 +730,17 @@ class DominoGUI:
             return
         idx = self.game.current_player_index
         if self.agents[idx] is not None:
-            self._execute_ai_turn()
+            self.paused = True
+            self.btn_pause.config(text="Retomar IA")
+            if self.after_id is not None:
+                self.root.after_cancel(self.after_id)
+                self.after_id = None
+            if self._ai_future is not None:
+                if self.poll_id is not None:
+                    self.root.after_cancel(self.poll_id)
+                self._poll_ai_turn(self._generation, idx, True)
+                return
+            self._execute_ai_turn(single_step=True)
 
     def _schedule_next_turn(self) -> None:
         if self.after_id is not None:
@@ -707,6 +749,9 @@ class DominoGUI:
 
         if self.game.round_over:
             self._on_round_over()
+            return
+
+        if self._ai_future is not None:
             return
 
         idx = self.game.current_player_index
@@ -736,9 +781,9 @@ class DominoGUI:
         else:
             self.turn_banner.config(text="Sua vez (P1): selecione uma peça destacada.")
 
-    def _execute_ai_turn(self) -> None:
+    def _execute_ai_turn(self, single_step: bool = False) -> None:
         self.after_id = None
-        if self.game.round_over:
+        if self.game.round_over or (self.paused and not single_step) or self._ai_future is not None:
             return
 
         idx = self.game.current_player_index
@@ -747,11 +792,33 @@ class DominoGUI:
         if agent is None:
             return
 
-        # mede tempo e extrai métricas de busca/qualidade sem alterar visão oculta
-        t0 = perf_counter()
-        action = agent.choose_action(self.game)
-        elapsed_ms = (perf_counter() - t0) * 1000.0
+        snapshot = deepcopy(self.game)
+        generation = self._generation
+        def decide():
+            t0 = perf_counter()
+            action = agent.choose_action(snapshot)
+            return action, (perf_counter() - t0) * 1000.0
+        self._ai_future = self._executor.submit(decide)
+        self.poll_id = self.root.after(20, lambda: self._poll_ai_turn(generation, idx, single_step))
 
+    def _poll_ai_turn(self, generation: int, idx: int, single_step: bool) -> None:
+        self.poll_id = None
+        if generation != self._generation or self._ai_future is None:
+            return
+        if not self._ai_future.done() or (self.paused and not single_step):
+            self.poll_id = self.root.after(20, lambda: self._poll_ai_turn(generation, idx, single_step))
+            return
+        future = self._ai_future
+        self._ai_future = None
+        try:
+            action, elapsed_ms = future.result()
+        except Exception as exc:
+            self.paused = True
+            self.btn_pause.config(text="Retomar IA")
+            messagebox.showerror("Erro do agente", str(exc))
+            return
+        player = self.game.current_player
+        agent = self.agents[idx]
         nodes, cutoffs, eval_cost, strategy_label = self._extract_agent_metrics(agent, action)
 
         self._apply_and_record(idx, player, action, elapsed_ms, nodes, cutoffs, eval_cost, strategy_label)
@@ -780,18 +847,7 @@ class DominoGUI:
             return nodes, cutoffs, eval_cost, f"{strat} ({samples} smp)"
 
         if isinstance(agent, MonteCarloAgent):
-            playable = rules.get_playable_indices(player, self.game.table)
-            n_cand = 0
-            for i in playable:
-                t = player.tiles[i]
-                if not self.game.table.tiles_deque:
-                    n_cand += 1
-                else:
-                    if rules.can_place(t, self.game.table, "left"):
-                        n_cand += 1
-                    if rules.can_place(t, self.game.table, "right"):
-                        n_cand += 1
-            rollouts = agent.simulations * n_cand if n_cand > 1 else 0
+            rollouts = int(agent.last_stats.get("rollouts", 0))
             return rollouts, 0, float(player.get_tile_points()), f"MC ({agent.simulations} sim)"
 
         if isinstance(agent, GreedyAgent):
@@ -882,12 +938,13 @@ class DominoGUI:
                 ])
             metric_segments.extend([
                 (" | Mão: ", "metric_key"),
-                (f"{hand_pts} pts", "metric_val"),
+                (f"{hand_pts} pts" if self._can_reveal_hand(idx) else f"{len(player.tiles)} peças", "metric_val"),
                 (" | Tempo: ", "metric_key"),
                 (f"{elapsed_ms:.2f} ms", time_tag),
             ])
             self._append_segments(metric_segments)
-            extra = f" | {search_label}: {nodes} | Mão: {hand_pts} pts | {elapsed_ms:.2f} ms"
+            hand_label = f"{hand_pts} pts" if self._can_reveal_hand(idx) else f"{len(player.tiles)} peças"
+            extra = f" | {search_label}: {nodes} | Mão: {hand_label} | {elapsed_ms:.2f} ms"
         else:
             self._append_segments([
                 ("    ↳ Mão restante: ", "metric_key"),
@@ -956,7 +1013,8 @@ class DominoGUI:
             ).pack(side="left")
             tk.Label(
                 header,
-                text=f"Vitórias: {p.wins} | Mão: {len(p.tiles)} ({p.get_tile_points()} pts)",
+                text=(f"Vitórias: {p.wins} | Mão: {len(p.tiles)}"
+                      + (f" ({p.get_tile_points()} pts)" if self._can_reveal_hand(i) else " peças")),
                 font=("Segoe UI", 8, "bold"),
                 fg=self.ACCENT,
                 bg=self.CARD_BG,
@@ -1104,13 +1162,17 @@ class DominoGUI:
         # desenha a cadeia de peças jogadas no centro da mesa
         self._draw_board_chain(tx1 + 125, ty1 + 125, tx2 - 125, ty2 - 125)
 
+    def _can_reveal_hand(self, player_idx: int) -> bool:
+        return (self.game.round_over or self.agents[player_idx] is None
+                or (self.is_ai_vs_ai and self.reveal_all_var.get()))
+
     def _draw_player_seat(
         self, player_idx: int, pos: str, tx1: float, ty1: float, tx2: float, ty2: float
     ) -> None:
         player = self.game.players[player_idx]
         is_turn = (not self.game.round_over) and (player_idx == self.game.current_player_index)
         is_human_seat = (player_idx == 0) and (self.agents[0] is None)
-        show_faces = is_human_seat or self.reveal_all_var.get() or self.game.round_over
+        show_faces = self._can_reveal_hand(player_idx)
 
         playable = (
             self.game.get_playable_indices(player)

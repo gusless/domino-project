@@ -1,24 +1,62 @@
-# 🁣 Agentes Inteligentes para Dominó — IMD3001
+# Agentes inteligentes para dominó
 
-Projeto desenvolvido para a disciplina **Introdução à Inteligência Artificial (IMD3001)** do Instituto Metrópole Digital (IMD/UFRN), ministrada pelo Prof. Dr. André Fonseca.
-
-O sistema implementa um simulador completo de Dominó em Python com arquitetura desacoplada entre ambiente, controladores e agentes autônomos, permitindo avaliar diferentes paradigmas de Inteligência Artificial (heurísticas, busca competitiva e simulação probabilística) em partidas de 2 a 4 jogadores.
-
----
-
-## 📋 Sumário
-
-- [Modelagem PEAS do Ambiente](#-modelagem-peas-do-ambiente)
-- [Arquitetura do Projeto](#-arquitetura-do-projeto)
-- [Agentes Implementados](#-agentes-implementados)
-- [Como Executar](#-como-executar)
-- [Benchmarks e Métricas de Performance](#-benchmarks-e-métricas-de-performance)
-- [Testes Automatizados](#-testes-automatizados)
-- [Limitações e Trabalhos Futuros](#-limitações-e-trabalhos-futuros)
+Projeto de Introdução à Inteligência Artificial (IMD3001, IMD/UFRN).
+Partidas **individuais de 2 a 4 jogadores**, com interface Tkinter e terminal.
+O professor informado pelo grupo é André Fonseca. A apresentação foi preparada
+para 10 minutos; a rubrica detalhada da disciplina não foi fornecida.
 
 ---
 
-## 🧠 Modelagem PEAS do Ambiente
+## Executar no Windows
+
+Requer Python 3.10+ com Tkinter (incluído no instalador usual do Python no Windows).
+Na raiz do repositório:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install .
+.\.venv\Scripts\python.exe main.py
+```
+
+Escolha 1 ou Enter para a interface gráfica, ou 2 para o terminal. Na interface,
+configure de 2 a 4 jogadores, ao menos 5 peças por mão e no máximo `28 // jogadores`.
+No modo humano, P1 é humano e os demais são bots independentes. No modo de
+observação IA vs IA, é possível mostrar todas as peças. No modo humano, mãos
+e pontuações adversárias permanecem ocultas até o fim da rodada.
+
+Na sua vez, selecione uma peça destacada e, quando necessário, escolha uma ponta.
+Sem encaixe, compre até encontrar uma peça jogável ou esgotar o monte. A opção
+avançada `pull_one` mantém compatibilidade com o motor, mas o padrão é compra
+repetida. Com quatro jogadores e sete peças não sobra monte. Nesta entrega
+não há duplas. Pausar congela a aplicação de ações de IA; Passo executa uma
+única ação e permanece pausado. Nova Rodada preserva o placar da mesma mesa.
+
+---
+
+## Estratégias
+
+| Agente | Decisão |
+| --- | --- |
+| Aleatório | Sorteia peça jogável e lado válido |
+| Guloso | Prioriza duplas e, depois, maior soma de pontos |
+| Busca | Minimax/Alfa-Beta com 2 jogadores; Max-n com 3/4 |
+| Monte Carlo | PIMC, hipóteses de mãos e rollouts semigulosos |
+
+Busca e Monte Carlo consultam somente mão própria e dados públicos. As mãos
+simuladas não são as reais. Ambos usam pistas de compras/passes, com limite
+de construção de hipóteses. Nenhum fallback aceita uma hipótese que viole as
+restrições. Se não houver análise completa dentro do orçamento, retornam uma
+ação legal de reserva. A interface usa uma cópia da partida em um trabalhador
+separado e aplica resultados na thread do Tkinter, descartando resultados antigos.
+
+O Monte Carlo usa probabilidade 0,8 de escolha gulosa nos rollouts e atribui
+0,5 a um empate simulado. Isso não altera o placar real nem garante 80% de
+vitórias. Orçamento cooperativo padrão de 0,2 segundo, sem garantia de tempo real.
+Paranoid continua apenas como referência interna para os experimentos históricos.
+
+---
+
+## Modelagem PEAS do Ambiente
 
 | Componente | Descrição no Domínio do Dominó |
 | :--- | :--- |
@@ -29,118 +67,54 @@ O sistema implementa um simulador completo de Dominó em Python com arquitetura 
 
 ---
 
-## 🏗️ Arquitetura do Projeto
+## Testes
 
-A estrutura separa estritamente a lógica das regras do jogo, a interface com o usuário e a tomada de decisão dos agentes:
-
-```text
-domino-project/
-├── agents/                     # Implementações dos agentes de IA
-│   ├── base.py                 # Classe abstrata BaseAgent (contrato de decisão)
-│   ├── random_agent.py         # Baseline: seleção aleatória uniforme
-│   ├── greedy_agent.py         # Heurística gulosa (descarte de maior peso)
-│   ├── minimax_agent.py        # Busca competitiva (Minimax / MaxN / Paranoid)
-│   └── monte_carlo_agent.py    # Simulação probabilística (PIMC / Rollouts)
-├── controllers/                # Ponte entre ambiente e jogadores (Humano vs. IA)
-├── domino/                     # Núcleo do ambiente e regras do jogo
-│   ├── actions.py              # Definição imutável das ações (Play, Draw, Pass)
-│   ├── game.py                 # Máquina de estados da partida
-│   ├── history.py              # Registro de eventos e histórico de turnos
-│   ├── player.py               # Estado e mão de cada jogador
-│   ├── rules.py                # Validação de jogadas e condição de fim/tranca
-│   ├── table.py                # Estrutura deque das extremidades da mesa
-│   └── tile.py                 # Representação das peças de dominó
-├── interfaces/                 # Interface de linha de comando (CLI)
-├── tools/                      # Scripts de benchmark e comparação de algoritmos
-├── tests/                      # Testes unitários e de isolamento de agentes
-├── reports/                    # Relatórios JSON gerados pelos benchmarks
-├── main.py                     # Ponto de entrada interativo (Humano vs. IA / IA vs. IA)
-├── metrics_test.py             # Avaliação comparativa (assentos fixos e aleatórios)
-├── MINIMAX.md                  # Documentação técnica detalhada do agente Minimax
-└── SEARCH_COMPARISON.md        # Análise comparativa entre os métodos de busca
+```powershell
+.\.venv\Scripts\python.exe -m pip install ".[dev]"
+.\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider tests
 ```
 
----
+A suíte usa **pytest**; `unittest discover` não é uma substituição. Os testes
+cobrem motor, informação oculta, amostragem, buscas, Monte Carlo, CLI, isolamento
+de bots e lógica de pausa/gerações/privacidade da GUI. A verificação visual
+complementa esses testes e não equivale a testar todo o comportamento de toda máquina.
 
-## 🤖 Agentes Implementados
+## Comparação final e gráficos
 
-1. **Agente Aleatório (`RandomAgent`):**
-   - **Abordagem:** Baseline estocástico.
-   - **Funcionamento:** Escolhe uniformemente ao acaso entre as jogadas válidas disponíveis no turno. Serve como referência mínima de desempenho.
-
-2. **Agente Guloso (`GreedyAgent`):**
-   - **Abordagem:** Agente reativo baseado em heurística local.
-   - **Funcionamento:** Avalia todas as peças jogáveis e seleciona aquela com maior soma de pontos (`left_side + right_side`), visando reduzir o risco de acumular pontos altos caso a partida seja trancada.
-
-3. **Agente Minimax (`MinimaxAgent`):**
-   - **Abordagem:** Busca competitiva em árvore de jogos com poda e adaptações para múltiplos jogadores (modos *MaxN* e *Paranoid*).
-   - **Funcionamento:** Explora estados futuros avaliando utilidade por diferença de pontos e controle de pontas da mesa (detalhes adicionais em `MINIMAX.md`).
-
-4. **Agente Monte Carlo (`MonteCarloAgent`):**
-   - **Abordagem:** *Perfect Information Monte Carlo (PIMC)* — busca baseada em simulação probabilística.
-   - **Funcionamento:** Como as mãos adversárias são ocultas, o agente identifica as peças desconhecidas, gera $N$ cenários hipotéticos válidos (*determinizações*) distribuindo essas peças entre os oponentes e executa simulações rápidas (*rollouts*) até o fim da rodada para escolher a ação com maior taxa de vitória.
-
----
-
-## 🚀 Como Executar
-
-### Pré-requisitos
-- Python **3.10+** instalado (nenhuma biblioteca externa pesada é obrigatória para executar o núcleo do projeto).
-
-### 1. Modo Interativo (Jogar contra a IA ou assistir partidas)
-Execute o arquivo principal e siga as instruções no terminal para configurar número de jogadores, regras de compra e tipo de agente:
-
-```bash
-python main.py
+```powershell
+.\.venv\Scripts\python.exe -m pip install ".[analysis]"
+.\.venv\Scripts\python.exe tools\final_benchmark.py --seeds 20
+.\.venv\Scripts\python.exe tools\plot_final_benchmark.py
 ```
 
-### 2. Executar Avaliação Comparativa de Métricas
-Para rodar o torneio automatizado comparando taxa de vitória e latência média por jogada (em milissegundos) entre os quatro agentes:
+Saídas em `reports/final/`: dados por partida/ação em CSV, resumo JSON e gráficos
+PNG/SVG. O experimento final tem 1120 partidas, 20 seeds, 5 peças iniciais,
+com/sem monte, 2/3/4 jogadores e rotações cíclicas das combinações de agentes
+distintos. As posições são balanceadas, mas não testamos todas as permutações.
+Tempos e resultados podem variar, sobretudo quando o orçamento de tempo é atingido.
 
-```bash
-python metrics_test.py
-```
+Os gráficos incluem taxa de vitória, tempo médio por ação e score com intervalo
+exploratório em blocos de seed. Score é 1 por vitória, 0,5 por empate e 0 por
+derrota. Não somamos scores como se fossem vitórias nem afirmamos um vencedor
+universal. Nós da árvore e passos de rollout são unidades diferentes.
 
-O script executa duas baterias de avaliação:
-1. **Assentos Fixos:** 100 partidas com exatamente um representante de cada algoritmo na mesa.
-2. **Mesas Aleatórias com Reposição:** 200 partidas sorteando os 4 assentos via `random.choices`, eliminando o viés de posição na ordem dos turnos.
+`tools/metrics_test.py` e os demais scripts antigos permanecem como históricos
+de experimentos específicos. Os CSV/JSON anteriores não foram sobrescritos.
+O benchmark final é o caminho recomendado para a apresentação desta entrega.
 
-### 3. Ferramentas de Benchmark Específicas
-Scripts adicionais disponíveis na pasta `tools/`:
+## Arquitetura e material de apoio
 
-```bash
-python tools/compare_searches.py
-python tools/compare_minimax.py
-python tools/benchmark_multiplayer.py
-```
+- `domino/`: regras, estado, ações e histórico público.
+- `agents/`: estratégias e distribuição conjunta de hipóteses.
+- `controllers/`: seleção de ações humanas ou de agentes no terminal.
+- `interfaces/`: Tkinter e CLI.
+- `tools/`: experimentos e gráficos.
+- `tests/`: regressões automatizadas.
+- `MINIMAX.md`, `MONTE_CARLO.md`: detalhes dos algoritmos.
+- `reports/final/ANALISE.md`: interpretação dos resultados finais.
+- `presentation/ROTEIRO_10_MIN.md`: roteiro de fala e demonstração.
 
----
-
-## 📊 Benchmarks e Métricas de Performance
-
-As métricas coletadas pelo projeto avaliam o *trade-off* entre **eficácia estratégica (Taxa de Vitória)** e **custo computacional (Tempo médio por jogada)**:
-
-- **Agente Aleatório / Guloso:** Execução instantânea ($< 0.05\text{ ms}$ por jogada), porém limitados pela ausência de previsão de turnos futuros.
-- **Agente Minimax / Monte Carlo:** Aumento expressivo na taxa de vitória em partidas de 4 jogadores, com custo computacional proporcional à profundidade da árvore (`depth`) ou ao número de simulações (`simulations`).
-
-*(Para consultar os dados brutos das execuções anteriores, verifique os arquivos em `reports/` e a análise em `SEARCH_COMPARISON.md`.)*
-
----
-
-## 🧪 Testes Automatizados
-
-O repositório conta com uma suíte de testes em `tests/` verificando regras do jogo, histórico, CLI, independência de estado dos agentes (garantindo que simulações não alterem o estado real da partida) e algoritmos de busca:
-
-```bash
-pytest
-```
-
-*(Caso não tenha o `pytest` instalado, utilize `python -m unittest discover tests`.)*
-
----
-
-## ⚠️ Limitações e Trabalhos Futuros
-
-- **Determinização Uniforme no Monte Carlo:** Atualmente, o `MonteCarloAgent` redistribui peças desconhecidas com probabilidade uniforme. Uma evolução natural é integrar o módulo `domino/history.py` para zerar a probabilidade de um oponente possuir determinado naipe após passar ou comprar naquela ponta (*inferência bayesiana/lógica*).
-- **Rollouts Heurísticos (*Heavy Playouts*):** Substituir a política aleatória durante a fase de simulação do Monte Carlo pela heurística do `GreedyAgent` para tornar as partidas simuladas mais realistas.
-- **Interface Gráfica:** Expandir a camada `interfaces/` com visualização gráfica (ex: Pygame ou interface Web) mostrando em tempo real as probabilidades estimadas e os nós avaliados pelos agentes.
+Limitações: informação oculta aproximada por determinização; inferências são
+restrições necessárias, não uma reconstrução exata das mãos. Busca com horizonte
+curto. Nenhum treinamento offline, pesos aprendidos ou garantia de melhor jogada.
+A aceitação de Max-n no escopo acadêmico cabe ao grupo/professor.

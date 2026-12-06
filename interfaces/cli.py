@@ -172,6 +172,7 @@ class CLI:
                     + "- (2) GreedyAgent\n"
                     + ("- (3) Minimax com Alfa-Beta (mão adversária oculta)\n" if n_players == 2
                        else "- (3) Max-n (mãos adversárias ocultas)\n")
+                    + "- (4) Monte Carlo (mãos adversárias ocultas)\n"
                     ))
                 
                 match agent_str:
@@ -186,6 +187,8 @@ class CLI:
                         return GreedyAgent()
                     case 3:
                         return MinimaxAgent()
+                    case 4:
+                        return MonteCarloAgent()
                     case _:
                         raise(ValueError("Escolha um valor válido"))
             except ValueError as error:
